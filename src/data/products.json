@@ -1,0 +1,113 @@
+[
+  {
+    "id": "prod-siska",
+    "code": "SISKA",
+    "name": "SISKA",
+    "fullName": "Sistem Komunikasi (Connectivity)",
+    "lineOfBusiness": "Connectivity",
+    "category": "Connectivity",
+    "subProducts": [
+      "IPLC",
+      "DPLC",
+      "IPTR",
+      "PGas-SIX",
+      "IEPL",
+      "DEPL",
+      "IP Standard"
+    ],
+    "description": "Enterprise connectivity services: leased lines, IP transit, Ethernet Private Line",
+    "unit": "Mbps",
+    "totalRevenue2026": 112077477287,
+    "contractCount": 129,
+    "activeCustomerCount": 44
+  },
+  {
+    "id": "prod-sinta",
+    "code": "SINTA",
+    "name": "Sinta",
+    "fullName": "Sistem Infrastruktur Teknologi Informasi",
+    "lineOfBusiness": "Professional Services",
+    "category": "IT Infrastructure",
+    "subProducts": [
+      "Server & Network Lease",
+      "Managed Print",
+      "UPS System"
+    ],
+    "description": "IT infrastructure managed services: server/network rental, printing, UPS",
+    "unit": "Contract",
+    "totalRevenue2026": 13937167094,
+    "contractCount": 23,
+    "activeCustomerCount": 9
+  },
+  {
+    "id": "prod-amber",
+    "code": "AMBER",
+    "name": "Amber",
+    "fullName": "Amber Cybersecurity Services",
+    "lineOfBusiness": "Professional Services",
+    "category": "Cybersecurity",
+    "subProducts": [
+      "SOC",
+      "Pentest",
+      "Cyber Operations",
+      "SIEM"
+    ],
+    "description": "Cybersecurity operations: SOC, penetration testing, security monitoring",
+    "unit": "Contract",
+    "totalRevenue2026": 47499607962,
+    "contractCount": 16,
+    "activeCustomerCount": 9
+  },
+  {
+    "id": "prod-gita",
+    "code": "GITA",
+    "name": "Gita",
+    "fullName": "Gita HR & Attendance Platform",
+    "lineOfBusiness": "Professional Services",
+    "category": "HRM Platform",
+    "subProducts": [
+      "Attendance Online",
+      "HR Analytics",
+      "Payroll Integration"
+    ],
+    "description": "Cloud-based HR and attendance management system",
+    "unit": "User/Year",
+    "totalRevenue2026": 219751635,
+    "contractCount": 9,
+    "activeCustomerCount": 5
+  },
+  {
+    "id": "prod-soraia",
+    "code": "SORAIA",
+    "name": "Soraia",
+    "fullName": "Soraia Professional Services",
+    "lineOfBusiness": "Professional Services",
+    "category": "Managed Services",
+    "subProducts": [
+      "IT Consulting",
+      "System Integration"
+    ],
+    "description": "Professional IT consulting and system integration services",
+    "unit": "Contract",
+    "totalRevenue2026": 3637591416,
+    "contractCount": 6,
+    "activeCustomerCount": 5
+  },
+  {
+    "id": "prod-sinatra",
+    "code": "SINATRA",
+    "name": "Sinatra",
+    "fullName": "Sinatra Managed Services",
+    "lineOfBusiness": "Professional Services",
+    "category": "Managed Services",
+    "subProducts": [
+      "Network Management",
+      "IT Operations"
+    ],
+    "description": "Managed IT services and network operations",
+    "unit": "Contract",
+    "totalRevenue2026": 25366008226,
+    "contractCount": 9,
+    "activeCustomerCount": 7
+  }
+]

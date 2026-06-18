@@ -1,0 +1,970 @@
+[
+  {
+    "id": "xsell-cust-0001",
+    "customerId": "cust-0001",
+    "customerName": "HANASTA DAKARA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 286895,
+    "priority": "Low",
+    "accountManagerId": "am-ega"
+  },
+  {
+    "id": "xsell-cust-0003",
+    "customerId": "cust-0003",
+    "customerName": "INOVA DUAPULUH DUAPULUH",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 2237500,
+    "priority": "Medium",
+    "accountManagerId": "am-ega"
+  },
+  {
+    "id": "xsell-cust-0004",
+    "customerId": "cust-0004",
+    "customerName": "INDONESIAN CLOUD",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 1250000,
+    "priority": "Low",
+    "accountManagerId": "am-ega"
+  },
+  {
+    "id": "xsell-cust-0005",
+    "customerId": "cust-0005",
+    "customerName": "SAMUDERA KILAT INDONESIA (ZEUSS)",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 750000,
+    "priority": "Low",
+    "accountManagerId": "am-ega"
+  },
+  {
+    "id": "xsell-cust-0007",
+    "customerId": "cust-0007",
+    "customerName": "AWAN DATA INDONESIA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 625000,
+    "priority": "Low",
+    "accountManagerId": "am-ega"
+  },
+  {
+    "id": "xsell-cust-0008",
+    "customerId": "cust-0008",
+    "customerName": "MEGA AKSES PERSADA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 34893145,
+    "priority": "High",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0009",
+    "customerId": "cust-0009",
+    "customerName": "CYBERINDO ADITAMA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 19274583,
+    "priority": "High",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0010",
+    "customerId": "cust-0010",
+    "customerName": "SUPRA PRIMATAMA NUSANTARA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 120717699,
+    "priority": "High",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0011",
+    "customerId": "cust-0011",
+    "customerName": "ARUPA CLOUD NUSANTARA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 1035665,
+    "priority": "Low",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0013",
+    "customerId": "cust-0013",
+    "customerName": "DIGITAL KOMUNIKASI LINTAS SARANA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 750000,
+    "priority": "Low",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0014",
+    "customerId": "cust-0014",
+    "customerName": "DIGITAL SATELITE INDONESIA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 6250000,
+    "priority": "Medium",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0015",
+    "customerId": "cust-0015",
+    "customerName": "JELAJAH DATA SEMESTA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 7500000,
+    "priority": "High",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0016",
+    "customerId": "cust-0016",
+    "customerName": "NAP INFO LINTAS NUSA (MATRIX NAP INFO)",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 171875,
+    "priority": "Low",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0017",
+    "customerId": "cust-0017",
+    "customerName": "JAKARTA INFRASTRUKTUR PROPERTINDO",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 1687500,
+    "priority": "Medium",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0018",
+    "customerId": "cust-0018",
+    "customerName": "BALI TOWERINDO SENTRA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 14062500,
+    "priority": "High",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0019",
+    "customerId": "cust-0019",
+    "customerName": "TRANS HYBRID COMMUNICATION",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 11250000,
+    "priority": "High",
+    "accountManagerId": "am-habib"
+  },
+  {
+    "id": "xsell-cust-0020",
+    "customerId": "cust-0020",
+    "customerName": "ANGKASA KOMUNIKASI GLOBAL UTAMA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 3160081,
+    "priority": "Medium",
+    "accountManagerId": "am-ivan"
+  },
+  {
+    "id": "xsell-cust-0021",
+    "customerId": "cust-0021",
+    "customerName": "APLIKANUSA LINTAS ARTA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 56842607,
+    "priority": "High",
+    "accountManagerId": "am-ivan"
+  },
+  {
+    "id": "xsell-cust-0022",
+    "customerId": "cust-0022",
+    "customerName": "INDONESIA COMNET PLUS",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 47800000,
+    "priority": "High",
+    "accountManagerId": "am-ivan"
+  },
+  {
+    "id": "xsell-cust-0023",
+    "customerId": "cust-0023",
+    "customerName": "EKA MAS REPUBLIK",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 113312500,
+    "priority": "High",
+    "accountManagerId": "am-ivan"
+  },
+  {
+    "id": "xsell-cust-0024",
+    "customerId": "cust-0024",
+    "customerName": "INDO INTERNET",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 8593750,
+    "priority": "High",
+    "accountManagerId": "am-ivan"
+  },
+  {
+    "id": "xsell-cust-0025",
+    "customerId": "cust-0025",
+    "customerName": "INDOSAT (TBK)",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 625000,
+    "priority": "Low",
+    "accountManagerId": "am-ivan"
+  },
+  {
+    "id": "xsell-cust-0026",
+    "customerId": "cust-0026",
+    "customerName": "INDOSAT SINGAPORE PTE LTD",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 3384686,
+    "priority": "Medium",
+    "accountManagerId": "am-ivan"
+  },
+  {
+    "id": "xsell-cust-0027",
+    "customerId": "cust-0027",
+    "customerName": "MORA TELEMATIKA INDONESIA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 55876210,
+    "priority": "High",
+    "accountManagerId": "am-ivan"
+  },
+  {
+    "id": "xsell-cust-0028",
+    "customerId": "cust-0028",
+    "customerName": "DWI TUNGGAL PUTRA (DTP)",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 7820000,
+    "priority": "High",
+    "accountManagerId": "am-ivan"
+  },
+  {
+    "id": "xsell-cust-0029",
+    "customerId": "cust-0029",
+    "customerName": "TELEKOMUNIKASI INDONESIA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 3500000,
+    "priority": "Medium",
+    "accountManagerId": "am-ega"
+  },
+  {
+    "id": "xsell-cust-0030",
+    "customerId": "cust-0030",
+    "customerName": "TANGARA MITRAKOM",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 302218,
+    "priority": "Low",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0031",
+    "customerId": "cust-0031",
+    "customerName": "INTEGRA KREASITAMA SOLUSIINDO",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 1343750,
+    "priority": "Medium",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0032",
+    "customerId": "cust-0032",
+    "customerName": "ANDALAN DINAMIKA INFORMATIKA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 937500,
+    "priority": "Low",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0033",
+    "customerId": "cust-0033",
+    "customerName": "VARNION TECHNOLOGY SEMESTA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 562500,
+    "priority": "Low",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0034",
+    "customerId": "cust-0034",
+    "customerName": "IFORTE SOLUSI INFOTEK",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 500000,
+    "priority": "Low",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0035",
+    "customerId": "cust-0035",
+    "customerName": "GLOBAL MEDIA DATA PRIMA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 171875,
+    "priority": "Low",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0036",
+    "customerId": "cust-0036",
+    "customerName": "INTI BANGUN SEJAHTERA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 3687500,
+    "priority": "Medium",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0037",
+    "customerId": "cust-0037",
+    "customerName": "BANK SMBC INDONESIA TBK",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 3169750,
+    "priority": "Medium",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0038",
+    "customerId": "cust-0038",
+    "customerName": "ENSEVAL PUTRA MEGATRADING",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 1218750,
+    "priority": "Low",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0039",
+    "customerId": "cust-0039",
+    "customerName": "ALIANSI TEKNOLOGI INDONESIA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 520833,
+    "priority": "Low",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0040",
+    "customerId": "cust-0040",
+    "customerName": "NETTOCYBER INDONESIA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 2117252,
+    "priority": "Medium",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0041",
+    "customerId": "cust-0041",
+    "customerName": "JADESTONE",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 3375000,
+    "priority": "Medium",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0042",
+    "customerId": "cust-0042",
+    "customerName": "JAVA ONLINE",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 281552,
+    "priority": "Low",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0043",
+    "customerId": "cust-0043",
+    "customerName": "ANDAL CIPTAMEDIA SARANA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 4104911,
+    "priority": "Medium",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0044",
+    "customerId": "cust-0044",
+    "customerName": "SARANA MUKTI ADIDAYA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 531250,
+    "priority": "Low",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell-cust-0045",
+    "customerId": "cust-0045",
+    "customerName": "MEDIA AKSES PRIMA",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 54839,
+    "priority": "Low",
+    "accountManagerId": "am-juangga"
+  },
+  {
+    "id": "xsell2-cust-0047",
+    "customerId": "cust-0047",
+    "customerName": "PERTAMINA GAS",
+    "currentProductIds": [
+      "prod-sinta",
+      "prod-soraia",
+      "prod-sinatra"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 18447435,
+    "priority": "High",
+    "accountManagerId": "am-claras"
+  },
+  {
+    "id": "xsell2-cust-0048",
+    "customerId": "cust-0048",
+    "customerName": "PERTAMINA INTERNATIONAL SHIPPING",
+    "currentProductIds": [
+      "prod-sinta",
+      "prod-sinatra"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 5448214,
+    "priority": "Medium",
+    "accountManagerId": "am-claras"
+  },
+  {
+    "id": "xsell2-cust-0049",
+    "customerId": "cust-0049",
+    "customerName": "PERTAGAS NIAGA",
+    "currentProductIds": [
+      "prod-amber"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 0,
+    "priority": "Low",
+    "accountManagerId": "am-claras"
+  },
+  {
+    "id": "xsell2-cust-0050",
+    "customerId": "cust-0050",
+    "customerName": "PELITA AIR SERVICE",
+    "currentProductIds": [
+      "prod-amber"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 0,
+    "priority": "Low",
+    "accountManagerId": "am-claras"
+  },
+  {
+    "id": "xsell2-cust-0051",
+    "customerId": "cust-0051",
+    "customerName": "PERTAMINA PERSERO",
+    "currentProductIds": [
+      "prod-amber",
+      "prod-sinatra",
+      "prod-sinta"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 399215005,
+    "priority": "High",
+    "accountManagerId": "am-claras"
+  },
+  {
+    "id": "xsell2-cust-0052",
+    "customerId": "cust-0052",
+    "customerName": "NUSANTARA REGAS",
+    "currentProductIds": [
+      "prod-sinatra",
+      "prod-amber"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 3396420,
+    "priority": "Medium",
+    "accountManagerId": "am-junita"
+  },
+  {
+    "id": "xsell2-cust-0053",
+    "customerId": "cust-0053",
+    "customerName": "TRANSPORTASI GAS INDONESIA",
+    "currentProductIds": [
+      "prod-sinta"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 14787623,
+    "priority": "High",
+    "accountManagerId": "am-haryoso putro"
+  },
+  {
+    "id": "xsell2-cust-0054",
+    "customerId": "cust-0054",
+    "customerName": "GAGAS ENERGI INDONESIA",
+    "currentProductIds": [
+      "prod-sinta",
+      "prod-gita"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 848864,
+    "priority": "Low",
+    "accountManagerId": "am-argya"
+  },
+  {
+    "id": "xsell2-cust-0055",
+    "customerId": "cust-0055",
+    "customerName": "PGAS SOLUTION",
+    "currentProductIds": [
+      "prod-sinta",
+      "prod-amber"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 4291667,
+    "priority": "Medium",
+    "accountManagerId": "am-khairunnisa"
+  },
+  {
+    "id": "xsell2-cust-0059",
+    "customerId": "cust-0059",
+    "customerName": "PERUSAHAAN GAS NEGARA - IOGM",
+    "currentProductIds": [
+      "prod-sinatra",
+      "prod-sinta"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 192745056,
+    "priority": "High",
+    "accountManagerId": "am-khairunnisa"
+  },
+  {
+    "id": "xsell2-cust-0061",
+    "customerId": "cust-0061",
+    "customerName": "PERUSAHAAN GAS NEGARA - ICT",
+    "currentProductIds": [
+      "prod-sinta",
+      "prod-amber"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 66449417,
+    "priority": "High",
+    "accountManagerId": "am-kelvin"
+  },
+  {
+    "id": "xsell2-cust-0062",
+    "customerId": "cust-0062",
+    "customerName": "PERUSAHAAN GAS NEGARA - LEGAL",
+    "currentProductIds": [
+      "prod-gita"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 0,
+    "priority": "Low",
+    "accountManagerId": "am-kelvin"
+  },
+  {
+    "id": "xsell2-cust-0063",
+    "customerId": "cust-0063",
+    "customerName": "PERUSAHAAN GAS NEGARA - AFM",
+    "currentProductIds": [
+      "prod-gita"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 0,
+    "priority": "Low",
+    "accountManagerId": "am-khairunnisa"
+  },
+  {
+    "id": "xsell2-cust-0064",
+    "customerId": "cust-0064",
+    "customerName": "PERUSAHAAN GAS NEGARA - FINANCE",
+    "currentProductIds": [
+      "prod-gita"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 1717500,
+    "priority": "Medium",
+    "accountManagerId": "am-haryoso putro"
+  },
+  {
+    "id": "xsell2-cust-0066",
+    "customerId": "cust-0066",
+    "customerName": "PERUSAHAAN GAS NEGARA - GSLT",
+    "currentProductIds": [
+      "prod-sinta"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 608333,
+    "priority": "Low",
+    "accountManagerId": "am-junita"
+  },
+  {
+    "id": "xsell2-cust-0070",
+    "customerId": "cust-0070",
+    "customerName": "PERTAMINA PATRA NIAGA",
+    "currentProductIds": [
+      "prod-amber"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 0,
+    "priority": "Low",
+    "accountManagerId": "am-khairunnisa"
+  },
+  {
+    "id": "xsell2-cust-0071",
+    "customerId": "cust-0071",
+    "customerName": "YAYASAN KESEHATAN PERTAMINA",
+    "currentProductIds": [
+      "prod-amber"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 0,
+    "priority": "Low",
+    "accountManagerId": "am-junita"
+  },
+  {
+    "id": "xsell2-cust-0072",
+    "customerId": "cust-0072",
+    "customerName": "SAKA PANGKAH INDONESIA",
+    "currentProductIds": [
+      "prod-gita"
+    ],
+    "recommendedProductIds": [
+      "prod-siska"
+    ],
+    "opportunity": "Cross-sell SISKA Connectivity (DPLC/IPLC) to existing Pro Services customer",
+    "estimatedMRCUplift": 0,
+    "priority": "Low",
+    "accountManagerId": "am-rasyid"
+  },
+  {
+    "id": "xsell-cust-0073",
+    "customerId": "cust-0073",
+    "customerName": "PGAS INTERNATIONAL",
+    "currentProductIds": [
+      "prod-siska"
+    ],
+    "recommendedProductIds": [
+      "prod-amber",
+      "prod-sinta"
+    ],
+    "opportunity": "Upsell to Cybersecurity (Amber) or IT Infrastructure (Sinta)",
+    "estimatedMRCUplift": 844212245,
+    "priority": "High",
+    "accountManagerId": "am-ega"
+  }
+]

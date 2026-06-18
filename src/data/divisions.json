@@ -1,0 +1,38 @@
+[
+  {
+    "id": "div-eam",
+    "code": "EAM",
+    "name": "SCS HO Corporate Non Pertamina",
+    "shortName": "CNP / EAM",
+    "entityLabel": "SCS HO Corporate Non Pertamina ( CNP)",
+    "lineOfBusiness": "Connectivity",
+    "targetSegment": "External - Telco / ISP"
+  },
+  {
+    "id": "div-gsam",
+    "code": "GSAM",
+    "name": "SCS HO Corporate Pertamina",
+    "shortName": "CP / GSAM",
+    "entityLabel": "SCS HO Corporate Pertamina (CP)",
+    "lineOfBusiness": "Professional Services",
+    "targetSegment": "Internal - PGN / Pertamina Group"
+  },
+  {
+    "id": "div-tds",
+    "code": "TDS",
+    "name": "Telemedia Dinamika Sarana Accounts",
+    "shortName": "TDS",
+    "entityLabel": "PGNCOM",
+    "lineOfBusiness": "Connectivity",
+    "targetSegment": "Internal - PGNCOM"
+  },
+  {
+    "id": "div-pti",
+    "code": "PTI",
+    "name": "Pertamina Group Internal",
+    "shortName": "PTI",
+    "entityLabel": "PGNCOM",
+    "lineOfBusiness": "Connectivity",
+    "targetSegment": "Internal - Pertamina Group"
+  }
+]

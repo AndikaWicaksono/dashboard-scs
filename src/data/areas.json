@@ -1,0 +1,38 @@
+[
+  {
+    "id": "area-hq",
+    "code": "HQ",
+    "name": "Head Office",
+    "region": "DKI Jakarta"
+  },
+  {
+    "id": "area-jkt",
+    "code": "JKT",
+    "name": "Jakarta",
+    "region": "DKI Jakarta"
+  },
+  {
+    "id": "area-sum",
+    "code": "SUM",
+    "name": "Sumatera",
+    "region": "Sumatera"
+  },
+  {
+    "id": "area-kal",
+    "code": "KAL",
+    "name": "Kalimantan",
+    "region": "Kalimantan"
+  },
+  {
+    "id": "area-jaw",
+    "code": "JAW",
+    "name": "Jawa",
+    "region": "Jawa"
+  },
+  {
+    "id": "area-bat",
+    "code": "BAT",
+    "name": "Batam",
+    "region": "Kepulauan Riau"
+  }
+]

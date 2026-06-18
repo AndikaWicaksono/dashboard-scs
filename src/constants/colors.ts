@@ -1,0 +1,78 @@
+export const COLORS = {
+  primary: '#9333EA',
+  primaryLight: '#A855F7',
+  primaryDark: '#7C3AED',
+  secondary: '#EC4899',
+  secondaryLight: '#F472B6',
+  secondaryDark: '#DB2777',
+  accent: '#C084FC',
+  success: '#22C55E',
+  warning: '#F59E0B',
+  danger: '#EF4444',
+  bg: '#0F0F23',
+  card: '#18181B',
+  cardHover: '#1F1F28',
+  border: '#27272A',
+  borderSubtle: '#3F3F46',
+  textPrimary: '#FFFFFF',
+  textSecondary: '#A1A1AA',
+  textMuted: '#71717A',
+} as const
+
+export const CHART_COLORS = [
+  '#9333EA',
+  '#EC4899',
+  '#22C55E',
+  '#F59E0B',
+  '#3B82F6',
+  '#06B6D4',
+  '#C084FC',
+  '#F472B6',
+  '#4ADE80',
+  '#FCD34D',
+] as const
+
+export const COLOR_VARIANTS = {
+  primary: {
+    bg: 'bg-primary/10',
+    text: 'text-primary',
+    border: 'border-primary/20',
+    glow: 'shadow-[0_0_20px_rgba(147,51,234,0.3)]',
+    solid: 'bg-primary',
+  },
+  secondary: {
+    bg: 'bg-secondary/10',
+    text: 'text-secondary',
+    border: 'border-secondary/20',
+    glow: 'shadow-[0_0_20px_rgba(236,72,153,0.3)]',
+    solid: 'bg-secondary',
+  },
+  success: {
+    bg: 'bg-success/10',
+    text: 'text-success',
+    border: 'border-success/20',
+    glow: 'shadow-[0_0_20px_rgba(34,197,94,0.3)]',
+    solid: 'bg-success',
+  },
+  warning: {
+    bg: 'bg-warning/10',
+    text: 'text-warning',
+    border: 'border-warning/20',
+    glow: 'shadow-[0_0_20px_rgba(245,158,11,0.3)]',
+    solid: 'bg-warning',
+  },
+  danger: {
+    bg: 'bg-danger/10',
+    text: 'text-danger',
+    border: 'border-danger/20',
+    glow: 'shadow-[0_0_20px_rgba(239,68,68,0.3)]',
+    solid: 'bg-danger',
+  },
+  accent: {
+    bg: 'bg-accent/10',
+    text: 'text-accent',
+    border: 'border-accent/20',
+    glow: 'shadow-[0_0_20px_rgba(192,132,252,0.3)]',
+    solid: 'bg-accent',
+  },
+} as const

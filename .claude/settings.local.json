@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(pip show openpyxl 2>$null)",
+      "PowerShell(node --version)",
+      "PowerShell(node -e \"require\\('xlsx'\\)\" 2>&1)",
+      "Bash(ls \"C:/Users/pusdi/.claude/projects/c--Dika-SCS-CRM-Analytics/\" 2>/dev/null)",
+      "Read(//c/Users/pusdi/.claude/projects/c--Dika-SCS-CRM-Analytics/**)"
+    ]
+  }
+}

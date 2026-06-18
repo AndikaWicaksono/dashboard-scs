@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ind-telco",
+    "code": "TELCO",
+    "name": "Informasi dan Komunikasi",
+    "subName": "Telekomunikasi",
+    "category": "Technology"
+  },
+  {
+    "id": "ind-energy",
+    "code": "ENERGY",
+    "name": "Pengadaan Listrik, Gas, Uap, dan Air Panas",
+    "subName": "Energi",
+    "category": "Energy"
+  },
+  {
+    "id": "ind-nap",
+    "code": "NAP",
+    "name": "NAP/ISP",
+    "subName": "Internet Service Provider",
+    "category": "Technology"
+  },
+  {
+    "id": "ind-mining",
+    "code": "MINING",
+    "name": "Pertambangan dan Penggalian",
+    "subName": "Mining & Resources",
+    "category": "Mining"
+  },
+  {
+    "id": "ind-oil",
+    "code": "OIL",
+    "name": "Minyak dan Gas Bumi",
+    "subName": "Oil & Gas",
+    "category": "Energy"
+  },
+  {
+    "id": "ind-manuf",
+    "code": "MANUF",
+    "name": "Industri Pengolahan",
+    "subName": "Manufacturing",
+    "category": "Manufacturing"
+  },
+  {
+    "id": "ind-fin",
+    "code": "FIN",
+    "name": "Jasa Keuangan dan Asuransi",
+    "subName": "Financial Services",
+    "category": "Finance"
+  },
+  {
+    "id": "ind-govt",
+    "code": "GOVT",
+    "name": "Administrasi Pemerintahan",
+    "subName": "Government",
+    "category": "Government"
+  },
+  {
+    "id": "ind-other",
+    "code": "OTHER",
+    "name": "Lainnya",
+    "subName": "Other",
+    "category": "Other"
+  }
+]
