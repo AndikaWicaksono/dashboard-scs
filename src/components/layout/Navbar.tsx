@@ -141,10 +141,10 @@ export function Navbar({ sidebar }: NavbarProps) {
           onClick={() => { setShowProfile(!showProfile); setShowNotif(false) }}
           className="flex items-center gap-2 px-2 py-1.5 rounded-lg hover:bg-zinc-800/70 transition-colors"
         >
-          <Avatar name="Andika Dwi" size="sm" />
+          <Avatar name="Christy Maramis" size="sm" />
           <div className="hidden md:flex flex-col items-start">
-            <span className="text-xs font-semibold text-white leading-tight">Andika Dwi</span>
-            <span className="text-[10px] text-zinc-500">SCS Manager</span>
+            <span className="text-xs font-semibold text-white leading-tight">Christy Maramis</span>
+            <span className="text-[10px] text-zinc-500">Dev Head CRM</span>
           </div>
           <ChevronDown size={14} className="hidden md:block text-zinc-500" />
         </button>
@@ -159,9 +159,9 @@ export function Navbar({ sidebar }: NavbarProps) {
               className="absolute right-0 top-full mt-2 w-56 bg-zinc-900 border border-zinc-800 rounded-xl shadow-2xl overflow-hidden z-50"
             >
               <div className="px-4 py-3 border-b border-zinc-800">
-                <p className="text-sm font-semibold text-white">Andika Dwi</p>
+                <p className="text-sm font-semibold text-white">Christy Maramis</p>
                 <p className="text-xs text-zinc-500">andikadwi103@gmail.com</p>
-                <Badge variant="primary" size="sm" className="mt-1.5">SCS Manager</Badge>
+                <Badge variant="primary" size="sm" className="mt-1.5">Dev Head CRM</Badge>
               </div>
               <div className="py-1.5">
                 {[

@@ -7,6 +7,7 @@ import { RetentionIntelligencePage } from '@/pages/RetentionIntelligencePage'
 import { AccountManagerCommandCenter } from '@/pages/AccountManagerCommandCenter'
 import { ProductBusinessIntelligencePage } from '@/pages/ProductBusinessIntelligencePage'
 import { ForecastingPlanningCenter } from '@/pages/ForecastingPlanningCenter'
+import { CustomerMonitoringCenter } from '@/pages/CustomerMonitoringCenter'
 
 const Loading = () => (
   <div className="flex items-center justify-center h-full min-h-[400px]">
@@ -48,6 +49,7 @@ export const router = createBrowserRouter([
       { path: 'contract-analytics/renewal', element: lazy_page(() => import('@/pages/contract/RenewalPipeline'), 'RenewalPipeline') },
 
       // Customer Risk
+      { path: 'customer-risk/monitoring', element: <CustomerMonitoringCenter /> },
       { path: 'customer-risk/retention', element: <RetentionIntelligencePage /> },
       { path: 'customer-risk/health-score', element: lazy_page(() => import('@/pages/risk/HealthScore'), 'HealthScore') },
       { path: 'customer-risk/risk-matrix', element: lazy_page(() => import('@/pages/risk/RiskMatrix'), 'RiskMatrix') },

@@ -1,0 +1,8354 @@
+[
+  {
+    "customerId": "cust-0001",
+    "customerName": "HANASTA DAKARA",
+    "accountManagerId": "am-ega",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 22951613,
+      "monthly": [
+        4500000,
+        4500000,
+        4500000,
+        4500000,
+        4951612.903225807
+      ],
+      "portfolioSharePct": 0.01,
+      "trend": 10.04
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 5000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 286895
+    },
+    "complaints": {
+      "count": 3,
+      "rfoCount": 2,
+      "incidentCount": 0,
+      "rfoRate": 66.7,
+      "totalDowntimeMinutes": 1031,
+      "avgDowntimeMinutes": 344,
+      "maxDowntimeMinutes": 540,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 2,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 1
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 3,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Medium",
+      "unifiedHealthScore": 78,
+      "serviceQualityScore": 58,
+      "churnRiskScore": 18,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 99,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 78,
+        "opportunityPipeline": 73
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 22,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 25,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0002",
+    "customerName": "DHECYBER FLOW INDONESIA",
+    "accountManagerId": "am-ega",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 25193548,
+      "monthly": [
+        11000000,
+        11000000,
+        3193548.3870967743,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0.01,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 0,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 0
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 0,
+      "legacyRiskLevel": "Critical",
+      "unifiedHealthScore": 56,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 20,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 63,
+        "contractHealth": 0,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 50
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 100,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 25,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0003",
+    "customerName": "INOVA DUAPULUH DUAPULUH",
+    "accountManagerId": "am-ega",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 179000000,
+      "monthly": [
+        35800000,
+        35800000,
+        35800000,
+        35800000,
+        35800000
+      ],
+      "portfolioSharePct": 0.09,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 35800000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 2237500
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 84,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0004",
+    "customerName": "INDONESIAN CLOUD",
+    "accountManagerId": "am-ega",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 100000000,
+      "monthly": [
+        20000000,
+        20000000,
+        20000000,
+        20000000,
+        20000000
+      ],
+      "portfolioSharePct": 0.05,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 20000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 1250000
+    },
+    "complaints": {
+      "count": 5,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 4447,
+      "avgDowntimeMinutes": 889,
+      "maxDowntimeMinutes": 1467,
+      "complaintClass": "Low",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        1,
+        0,
+        1,
+        3,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 5
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 5,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC03",
+        "IPTR01"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 71,
+      "serviceQualityScore": 41,
+      "churnRiskScore": 22,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 70,
+        "downtimeImpact": 30,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 30,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0005",
+    "customerName": "SAMUDERA KILAT INDONESIA (ZEUSS)",
+    "accountManagerId": "am-ega",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 60000000,
+      "monthly": [
+        12000000,
+        12000000,
+        12000000,
+        12000000,
+        12000000
+      ],
+      "portfolioSharePct": 0.03,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 12000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 750000
+    },
+    "complaints": {
+      "count": 3,
+      "rfoCount": 3,
+      "incidentCount": 0,
+      "rfoRate": 100,
+      "totalDowntimeMinutes": 80,
+      "avgDowntimeMinutes": 27,
+      "maxDowntimeMinutes": 51,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 3,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 2,
+        "PARTNER": 0,
+        "Unknown": 1
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 85,
+      "serviceQualityScore": 96,
+      "churnRiskScore": 8,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 97,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 3,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 10,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0006",
+    "customerName": "GRAHA MULTIMEDIA INDONESIA",
+    "accountManagerId": "am-ega",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 7129032,
+      "monthly": [
+        7129032.258064517,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 0,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 0
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 0,
+      "legacyRiskLevel": "Critical",
+      "unifiedHealthScore": 49,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 20,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 25,
+        "contractHealth": 0,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 50
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 100,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 25,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0007",
+    "customerName": "AWAN DATA INDONESIA",
+    "accountManagerId": "am-ega",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 50000000,
+      "monthly": [
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000
+      ],
+      "portfolioSharePct": 0.02,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 10000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 625000
+    },
+    "complaints": {
+      "count": 2,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 1105,
+      "avgDowntimeMinutes": 553,
+      "maxDowntimeMinutes": 707,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 2
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 2,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "IPTR01"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 78,
+      "serviceQualityScore": 59,
+      "churnRiskScore": 18,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 20,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0008",
+    "customerName": "MEGA AKSES PERSADA",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 2791451613,
+      "monthly": [
+        53000000,
+        53000000,
+        819451612.9032258,
+        933000000,
+        933000000
+      ],
+      "portfolioSharePct": 1.38,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 3,
+      "active": 3,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 933000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 34893145
+    },
+    "complaints": {
+      "count": 86,
+      "rfoCount": 70,
+      "incidentCount": 6,
+      "rfoRate": 81.4,
+      "totalDowntimeMinutes": 59735,
+      "avgDowntimeMinutes": 711,
+      "maxDowntimeMinutes": 31872,
+      "complaintClass": "High",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        11,
+        35,
+        13,
+        11,
+        16
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 70,
+        "IncidentReport": 6,
+        "NotSet": 1,
+        "Unknown": 9
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 8,
+        "PARTNER": 0,
+        "Unknown": 78
+      },
+      "serviceTypes": [
+        "DPLC03",
+        "IPLC01"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 56,
+      "serviceQualityScore": 42,
+      "churnRiskScore": 36,
+      "churnRiskLevel": "Medium",
+      "subScores": {
+        "revenueStability": 71,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 5,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 82,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 80,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 6,
+        "resolutionFailRisk": 18,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 60,
+      "monitoringStatus": "Alert"
+    },
+    "flags": {
+      "isIPLC": true,
+      "isIEPL": false,
+      "hasHighComplaint": true,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0009",
+    "customerName": "CYBERINDO ADITAMA",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 1541966667,
+      "monthly": [
+        483000000,
+        358000000,
+        233000000,
+        233966666.6666667,
+        234000000
+      ],
+      "portfolioSharePct": 0.76,
+      "trend": 0.01
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 234000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 19274583
+    },
+    "complaints": {
+      "count": 49,
+      "rfoCount": 16,
+      "incidentCount": 4,
+      "rfoRate": 32.7,
+      "totalDowntimeMinutes": 39381,
+      "avgDowntimeMinutes": 856,
+      "maxDowntimeMinutes": 20356,
+      "complaintClass": "High",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        11,
+        11,
+        7,
+        10,
+        10
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 16,
+        "IncidentReport": 4,
+        "NotSet": 0,
+        "Unknown": 29
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 9,
+        "PARTNER": 27,
+        "Unknown": 13
+      },
+      "serviceTypes": [
+        "DPLC01",
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 57,
+      "serviceQualityScore": 33,
+      "churnRiskScore": 38,
+      "churnRiskLevel": "Medium",
+      "subScores": {
+        "revenueStability": 87,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 20,
+        "downtimeImpact": 30,
+        "resolutionPerformance": 60,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 80,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 3,
+        "resolutionFailRisk": 40,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 55,
+      "monitoringStatus": "Alert"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": true,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0010",
+    "customerName": "SUPRA PRIMATAMA NUSANTARA",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 9657415899,
+      "monthly": [
+        1727000000,
+        1808964285.7142859,
+        2011451612.903226,
+        2055000000,
+        2055000000
+      ],
+      "portfolioSharePct": 4.76,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 9,
+      "active": 9,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 2087000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 120717699
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 84,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 97,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 19,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": true,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0011",
+    "customerName": "ARUPA CLOUD NUSANTARA",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 82853175,
+      "monthly": [
+        16570635,
+        16570635,
+        16570635,
+        16570635,
+        16570635
+      ],
+      "portfolioSharePct": 0.04,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 16570635,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 1035665
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 84,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0012",
+    "customerName": "MEDIA SARANA DATA (G-MEDIA)",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 445520000,
+      "monthly": [
+        111380000,
+        111380000,
+        111380000,
+        111380000,
+        0
+      ],
+      "portfolioSharePct": 0.22,
+      "trend": -100
+    },
+    "contracts": {
+      "total": 1,
+      "active": 0,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 0
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 3,
+      "rfoCount": 0,
+      "incidentCount": 2,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 1244,
+      "avgDowntimeMinutes": 415,
+      "maxDowntimeMinutes": 631,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 2,
+        "NotSet": 0,
+        "Unknown": 1
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 3,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "MIX01"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 0,
+      "legacyRiskLevel": "Critical",
+      "unifiedHealthScore": 56,
+      "serviceQualityScore": 62,
+      "churnRiskScore": 27,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 90,
+        "contractHealth": 0,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 88,
+        "opportunityPipeline": 50
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 12,
+        "healthDeclineRisk": 100,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 40,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0013",
+    "customerName": "DIGITAL KOMUNIKASI LINTAS SARANA",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 60000000,
+      "monthly": [
+        12000000,
+        12000000,
+        12000000,
+        12000000,
+        12000000
+      ],
+      "portfolioSharePct": 0.03,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 12000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 750000
+    },
+    "complaints": {
+      "count": 7,
+      "rfoCount": 0,
+      "incidentCount": 5,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 6416,
+      "avgDowntimeMinutes": 917,
+      "maxDowntimeMinutes": 4372,
+      "complaintClass": "Low",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        0,
+        5,
+        0,
+        2,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 5,
+        "NotSet": 0,
+        "Unknown": 2
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 6,
+        "PARTNER": 0,
+        "Unknown": 1
+      },
+      "serviceTypes": [
+        "IPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 72,
+      "serviceQualityScore": 44,
+      "churnRiskScore": 21,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 70,
+        "downtimeImpact": 30,
+        "resolutionPerformance": 88,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 12,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 30,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": true,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0014",
+    "customerName": "DIGITAL SATELITE INDONESIA",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 500000000,
+      "monthly": [
+        110000000,
+        110000000,
+        110000000,
+        110000000,
+        60000000
+      ],
+      "portfolioSharePct": 0.25,
+      "trend": -45.45
+    },
+    "contracts": {
+      "total": 2,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 60000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 50
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 6250000
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 50,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 73,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 15,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 92,
+        "contractHealth": 50,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 50,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 15,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0015",
+    "customerName": "JELAJAH DATA SEMESTA",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 600000000,
+      "monthly": [
+        120000000,
+        120000000,
+        120000000,
+        120000000,
+        120000000
+      ],
+      "portfolioSharePct": 0.3,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 120000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 7500000
+    },
+    "complaints": {
+      "count": 3,
+      "rfoCount": 0,
+      "incidentCount": 2,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 758,
+      "avgDowntimeMinutes": 253,
+      "maxDowntimeMinutes": 461,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 2,
+        "NotSet": 0,
+        "Unknown": 1
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 1,
+        "PARTNER": 0,
+        "Unknown": 2
+      },
+      "serviceTypes": [
+        "MIX01"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 80,
+      "serviceQualityScore": 67,
+      "churnRiskScore": 16,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 100,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 0,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 20,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0016",
+    "customerName": "NAP INFO LINTAS NUSA (MATRIX NAP INFO)",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 13750000,
+      "monthly": [
+        2750000,
+        2750000,
+        2750000,
+        2750000,
+        2750000
+      ],
+      "portfolioSharePct": 0.01,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 2750000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 171875
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Medium",
+      "unifiedHealthScore": 84,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0017",
+    "customerName": "JAKARTA INFRASTRUKTUR PROPERTINDO",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 135000000,
+      "monthly": [
+        27000000,
+        27000000,
+        27000000,
+        27000000,
+        27000000
+      ],
+      "portfolioSharePct": 0.07,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 27000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 1687500
+    },
+    "complaints": {
+      "count": 5,
+      "rfoCount": 0,
+      "incidentCount": 5,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 1378,
+      "avgDowntimeMinutes": 276,
+      "maxDowntimeMinutes": 571,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 5,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 5,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "MIX03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 77,
+      "serviceQualityScore": 67,
+      "churnRiskScore": 16,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 70,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 100,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 0,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 20,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0018",
+    "customerName": "BALI TOWERINDO SENTRA",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 1125000000,
+      "monthly": [
+        225000000,
+        225000000,
+        225000000,
+        225000000,
+        225000000
+      ],
+      "portfolioSharePct": 0.55,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 225000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 14062500
+    },
+    "complaints": {
+      "count": 4,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 9151,
+      "avgDowntimeMinutes": 2288,
+      "maxDowntimeMinutes": 8290,
+      "complaintClass": "Low",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 4
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 3,
+        "PARTNER": 0,
+        "Unknown": 1
+      },
+      "serviceTypes": [
+        "IPLC03",
+        "IPTR01"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 68,
+      "serviceQualityScore": 41,
+      "churnRiskScore": 22,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 70,
+        "downtimeImpact": 10,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 2,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 30,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": true,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0019",
+    "customerName": "TRANS HYBRID COMMUNICATION",
+    "accountManagerId": "am-habib",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 900000000,
+      "monthly": [
+        180000000,
+        180000000,
+        180000000,
+        180000000,
+        180000000
+      ],
+      "portfolioSharePct": 0.44,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 180000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 11250000
+    },
+    "complaints": {
+      "count": 14,
+      "rfoCount": 5,
+      "incidentCount": 1,
+      "rfoRate": 35.7,
+      "totalDowntimeMinutes": 9686,
+      "avgDowntimeMinutes": 692,
+      "maxDowntimeMinutes": 5140,
+      "complaintClass": "Medium",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        1,
+        2,
+        0,
+        3,
+        8
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 5,
+        "IncidentReport": 1,
+        "NotSet": 1,
+        "Unknown": 7
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 14,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 70,
+      "serviceQualityScore": 41,
+      "churnRiskScore": 28,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 45,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 40,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 2,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 40,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0020",
+    "customerName": "ANGKASA KOMUNIKASI GLOBAL UTAMA",
+    "accountManagerId": "am-ivan",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 252806452,
+      "monthly": [
+        50000000,
+        50000000,
+        50806451.61290322,
+        51000000,
+        51000000
+      ],
+      "portfolioSharePct": 0.12,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 51000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 3160081
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 84,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0021",
+    "customerName": "APLIKANUSA LINTAS ARTA",
+    "accountManagerId": "am-ivan",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 4547408552,
+      "monthly": [
+        958255903.9354839,
+        897288162,
+        897288162,
+        897288162,
+        897288162
+      ],
+      "portfolioSharePct": 2.24,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 12,
+      "active": 11,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 897288162,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 92
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 56842607
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 92,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 83,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 99,
+        "contractHealth": 92,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 73
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 9,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 8,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 7,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0022",
+    "customerName": "INDONESIA COMNET PLUS",
+    "accountManagerId": "am-ivan",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 3824000000,
+      "monthly": [
+        784000000,
+        784000000,
+        784000000,
+        748000000,
+        724000000
+      ],
+      "portfolioSharePct": 1.89,
+      "trend": -3.21
+    },
+    "contracts": {
+      "total": 4,
+      "active": 4,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 784000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 47800000
+    },
+    "complaints": {
+      "count": 43,
+      "rfoCount": 38,
+      "incidentCount": 1,
+      "rfoRate": 88.4,
+      "totalDowntimeMinutes": 11954,
+      "avgDowntimeMinutes": 278,
+      "maxDowntimeMinutes": 1505,
+      "complaintClass": "High",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        16,
+        17,
+        3,
+        4,
+        3
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 38,
+        "IncidentReport": 1,
+        "NotSet": 0,
+        "Unknown": 4
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 7,
+        "PARTNER": 36,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC03",
+        "IPLC01"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 65,
+      "serviceQualityScore": 52,
+      "churnRiskScore": 34,
+      "churnRiskLevel": "Medium",
+      "subScores": {
+        "revenueStability": 99,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 20,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 62,
+        "opportunityPipeline": 100
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 80,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 8,
+        "resolutionFailRisk": 38,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 50,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": true,
+      "isIEPL": false,
+      "hasHighComplaint": true,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0023",
+    "customerName": "EKA MAS REPUBLIK",
+    "accountManagerId": "am-ivan",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 9065000000,
+      "monthly": [
+        1813000000,
+        1813000000,
+        1813000000,
+        1813000000,
+        1813000000
+      ],
+      "portfolioSharePct": 4.47,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 7,
+      "active": 7,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 1813000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 113312500
+    },
+    "complaints": {
+      "count": 28,
+      "rfoCount": 11,
+      "incidentCount": 11,
+      "rfoRate": 39.3,
+      "totalDowntimeMinutes": 16507,
+      "avgDowntimeMinutes": 590,
+      "maxDowntimeMinutes": 4858,
+      "complaintClass": "Medium",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        4,
+        14,
+        1,
+        6,
+        3
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 11,
+        "IncidentReport": 11,
+        "NotSet": 0,
+        "Unknown": 6
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 22,
+        "PARTNER": 0,
+        "Unknown": 6
+      },
+      "serviceTypes": [
+        "DPLC03",
+        "MIX03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 71,
+      "serviceQualityScore": 47,
+      "churnRiskScore": 28,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 45,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 94,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 40,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 18,
+        "resolutionFailRisk": 6,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 40,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": true,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0024",
+    "customerName": "INDO INTERNET",
+    "accountManagerId": "am-ivan",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 687500000,
+      "monthly": [
+        137500000,
+        137500000,
+        137500000,
+        137500000,
+        137500000
+      ],
+      "portfolioSharePct": 0.34,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 3,
+      "active": 3,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 137500000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 8593750
+    },
+    "complaints": {
+      "count": 2,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 3644,
+      "avgDowntimeMinutes": 1822,
+      "maxDowntimeMinutes": 1910,
+      "complaintClass": "Low",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 1,
+        "Unknown": 1
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 1,
+        "PARTNER": 1,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC03",
+        "IPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 75,
+      "serviceQualityScore": 36,
+      "churnRiskScore": 23,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 30,
+        "resolutionPerformance": 68,
+        "opportunityPipeline": 100
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 32,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 30,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": true,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0025",
+    "customerName": "INDOSAT (TBK)",
+    "accountManagerId": "am-ivan",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 50000000,
+      "monthly": [
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000
+      ],
+      "portfolioSharePct": 0.02,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 10000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 625000
+    },
+    "complaints": {
+      "count": 1,
+      "rfoCount": 1,
+      "incidentCount": 0,
+      "rfoRate": 100,
+      "totalDowntimeMinutes": 100,
+      "avgDowntimeMinutes": 100,
+      "maxDowntimeMinutes": 100,
+      "complaintClass": "Low",
+      "downtimeClass": "Medium",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 1,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 1,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "ACCS03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 83,
+      "serviceQualityScore": 73,
+      "churnRiskScore": 14,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 77,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 35,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 23,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 18,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0026",
+    "customerName": "INDOSAT SINGAPORE PTE LTD",
+    "accountManagerId": "am-ivan",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 270774878,
+      "monthly": [
+        54381654,
+        54381654,
+        54381654,
+        54381654,
+        53248262.41935484
+      ],
+      "portfolioSharePct": 0.13,
+      "trend": -2.08
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 51678951,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 3384686
+    },
+    "complaints": {
+      "count": 1,
+      "rfoCount": 1,
+      "incidentCount": 0,
+      "rfoRate": 100,
+      "totalDowntimeMinutes": 216,
+      "avgDowntimeMinutes": 216,
+      "maxDowntimeMinutes": 216,
+      "complaintClass": "Low",
+      "downtimeClass": "Medium",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 1,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 1,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC01"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 80,
+      "serviceQualityScore": 69,
+      "churnRiskScore": 15,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 75,
+        "resolutionPerformance": 67,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 35,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 33,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 18,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0027",
+    "customerName": "MORA TELEMATIKA INDONESIA",
+    "accountManagerId": "am-ivan",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 4470096774,
+      "monthly": [
+        894100000,
+        894100000,
+        894100000,
+        894100000,
+        893696774.1935484
+      ],
+      "portfolioSharePct": 2.2,
+      "trend": -0.05
+    },
+    "contracts": {
+      "total": 4,
+      "active": 4,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 894100000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 55876210
+    },
+    "complaints": {
+      "count": 15,
+      "rfoCount": 3,
+      "incidentCount": 2,
+      "rfoRate": 20,
+      "totalDowntimeMinutes": 8029,
+      "avgDowntimeMinutes": 618,
+      "maxDowntimeMinutes": 2174,
+      "complaintClass": "Medium",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        1,
+        5,
+        1,
+        4,
+        4
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 3,
+        "IncidentReport": 2,
+        "NotSet": 0,
+        "Unknown": 10
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 10,
+        "PARTNER": 3,
+        "Unknown": 2
+      },
+      "serviceTypes": [
+        "DPLC03",
+        "MIX03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 70,
+      "serviceQualityScore": 57,
+      "churnRiskScore": 25,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 45,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 74,
+        "opportunityPipeline": 73
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 40,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 9,
+        "resolutionFailRisk": 26,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 30,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0028",
+    "customerName": "DWI TUNGGAL PUTRA (DTP)",
+    "accountManagerId": "am-ivan",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 625600000,
+      "monthly": [
+        91400000,
+        156400000,
+        156400000,
+        156400000,
+        65000000
+      ],
+      "portfolioSharePct": 0.31,
+      "trend": -58.44
+    },
+    "contracts": {
+      "total": 2,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 65000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 50
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 7820000
+    },
+    "complaints": {
+      "count": 36,
+      "rfoCount": 13,
+      "incidentCount": 15,
+      "rfoRate": 36.1,
+      "totalDowntimeMinutes": 7970,
+      "avgDowntimeMinutes": 228,
+      "maxDowntimeMinutes": 2695,
+      "complaintClass": "High",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        5,
+        16,
+        0,
+        13,
+        2
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 13,
+        "IncidentReport": 15,
+        "NotSet": 0,
+        "Unknown": 8
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 28,
+        "PARTNER": 0,
+        "Unknown": 8
+      },
+      "serviceTypes": [
+        "DPLC01",
+        "IPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 50,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 57,
+      "serviceQualityScore": 67,
+      "churnRiskScore": 35,
+      "churnRiskLevel": "Medium",
+      "subScores": {
+        "revenueStability": 88,
+        "contractHealth": 50,
+        "productDiversity": 17,
+        "complaintFrequency": 20,
+        "downtimeImpact": 75,
+        "resolutionPerformance": 99,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 80,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 1,
+        "healthDeclineRisk": 50,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 55,
+      "monitoringStatus": "Alert"
+    },
+    "flags": {
+      "isIPLC": true,
+      "isIEPL": false,
+      "hasHighComplaint": true,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0029",
+    "customerName": "TELEKOMUNIKASI INDONESIA",
+    "accountManagerId": "am-ega",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 280000000,
+      "monthly": [
+        56000000,
+        56000000,
+        56000000,
+        56000000,
+        56000000
+      ],
+      "portfolioSharePct": 0.14,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 56000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 3500000
+    },
+    "complaints": {
+      "count": 4,
+      "rfoCount": 1,
+      "incidentCount": 0,
+      "rfoRate": 25,
+      "totalDowntimeMinutes": 462,
+      "avgDowntimeMinutes": 231,
+      "maxDowntimeMinutes": 418,
+      "complaintClass": "Low",
+      "downtimeClass": "Medium",
+      "monthlyTrend": [
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 1,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 3
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 1,
+        "PARTNER": 3,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "ACCS03",
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 76,
+      "serviceQualityScore": 68,
+      "churnRiskScore": 15,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 70,
+        "downtimeImpact": 75,
+        "resolutionPerformance": 65,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 35,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 35,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 13,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0030",
+    "customerName": "TANGARA MITRAKOM",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 24177419,
+      "monthly": [
+        10177419.35483871,
+        3500000,
+        3500000,
+        3500000,
+        3500000
+      ],
+      "portfolioSharePct": 0.01,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 3500000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 50
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 302218
+    },
+    "complaints": {
+      "count": 3,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 1194,
+      "avgDowntimeMinutes": 398,
+      "maxDowntimeMinutes": 634,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 3
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 3
+      },
+      "serviceTypes": [
+        "VASS06"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 50,
+      "legacyRiskLevel": "Medium",
+      "unifiedHealthScore": 63,
+      "serviceQualityScore": 59,
+      "churnRiskScore": 23,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 78,
+        "contractHealth": 50,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 50,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 30,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0031",
+    "customerName": "INTEGRA KREASITAMA SOLUSIINDO",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 107500000,
+      "monthly": [
+        21500000,
+        21500000,
+        21500000,
+        21500000,
+        21500000
+      ],
+      "portfolioSharePct": 0.05,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 21500000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 1343750
+    },
+    "complaints": {
+      "count": 5,
+      "rfoCount": 0,
+      "incidentCount": 4,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 1148,
+      "avgDowntimeMinutes": 230,
+      "maxDowntimeMinutes": 540,
+      "complaintClass": "Low",
+      "downtimeClass": "Medium",
+      "monthlyTrend": [
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 4,
+        "NotSet": 0,
+        "Unknown": 1
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 5,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "IPTR01"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 80,
+      "serviceQualityScore": 82,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 70,
+        "downtimeImpact": 75,
+        "resolutionPerformance": 99,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 35,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 1,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 13,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0032",
+    "customerName": "ANDALAN DINAMIKA INFORMATIKA",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 75000000,
+      "monthly": [
+        15000000,
+        15000000,
+        15000000,
+        15000000,
+        15000000
+      ],
+      "portfolioSharePct": 0.04,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 15000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 937500
+    },
+    "complaints": {
+      "count": 8,
+      "rfoCount": 3,
+      "incidentCount": 3,
+      "rfoRate": 37.5,
+      "totalDowntimeMinutes": 3084,
+      "avgDowntimeMinutes": 386,
+      "maxDowntimeMinutes": 1007,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        0,
+        4,
+        1,
+        1,
+        2
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 3,
+        "IncidentReport": 3,
+        "NotSet": 0,
+        "Unknown": 2
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 8,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 76,
+      "serviceQualityScore": 65,
+      "churnRiskScore": 16,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 70,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 94,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 6,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 20,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0033",
+    "customerName": "VARNION TECHNOLOGY SEMESTA",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 45000000,
+      "monthly": [
+        9000000,
+        9000000,
+        9000000,
+        9000000,
+        9000000
+      ],
+      "portfolioSharePct": 0.02,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 9000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 562500
+    },
+    "complaints": {
+      "count": 5,
+      "rfoCount": 1,
+      "incidentCount": 1,
+      "rfoRate": 20,
+      "totalDowntimeMinutes": 640,
+      "avgDowntimeMinutes": 160,
+      "maxDowntimeMinutes": 400,
+      "complaintClass": "Low",
+      "downtimeClass": "Medium",
+      "monthlyTrend": [
+        1,
+        0,
+        0,
+        3,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 1,
+        "IncidentReport": 1,
+        "NotSet": 0,
+        "Unknown": 3
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 5,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Medium",
+      "unifiedHealthScore": 80,
+      "serviceQualityScore": 82,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 70,
+        "downtimeImpact": 75,
+        "resolutionPerformance": 99,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 35,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 1,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 13,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0034",
+    "customerName": "IFORTE SOLUSI INFOTEK",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 40000000,
+      "monthly": [
+        8000000,
+        8000000,
+        8000000,
+        8000000,
+        8000000
+      ],
+      "portfolioSharePct": 0.02,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 8000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 500000
+    },
+    "complaints": {
+      "count": 3,
+      "rfoCount": 1,
+      "incidentCount": 0,
+      "rfoRate": 33.3,
+      "totalDowntimeMinutes": 1280,
+      "avgDowntimeMinutes": 427,
+      "maxDowntimeMinutes": 1094,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 1,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 2
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 1,
+        "PARTNER": 0,
+        "Unknown": 2
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Medium",
+      "unifiedHealthScore": 79,
+      "serviceQualityScore": 62,
+      "churnRiskScore": 17,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 88,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 12,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 20,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0035",
+    "customerName": "GLOBAL MEDIA DATA PRIMA",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 13750000,
+      "monthly": [
+        2750000,
+        2750000,
+        2750000,
+        2750000,
+        2750000
+      ],
+      "portfolioSharePct": 0.01,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 2750000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 171875
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Medium",
+      "unifiedHealthScore": 84,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0036",
+    "customerName": "INTI BANGUN SEJAHTERA",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 295000000,
+      "monthly": [
+        59000000,
+        59000000,
+        59000000,
+        59000000,
+        59000000
+      ],
+      "portfolioSharePct": 0.15,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 59000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 3687500
+    },
+    "complaints": {
+      "count": 3,
+      "rfoCount": 2,
+      "incidentCount": 0,
+      "rfoRate": 66.7,
+      "totalDowntimeMinutes": 1931,
+      "avgDowntimeMinutes": 644,
+      "maxDowntimeMinutes": 958,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 2,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 1
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 3,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 78,
+      "serviceQualityScore": 58,
+      "churnRiskScore": 18,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 78,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 22,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 25,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0037",
+    "customerName": "BANK SMBC INDONESIA TBK",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 253580000,
+      "monthly": [
+        81800000,
+        81800000,
+        81800000,
+        8180000,
+        0
+      ],
+      "portfolioSharePct": 0.13,
+      "trend": -100
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 81800000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 3169750
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 78,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 70,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0038",
+    "customerName": "ENSEVAL PUTRA MEGATRADING",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 97500000,
+      "monthly": [
+        19500000,
+        19500000,
+        19500000,
+        19500000,
+        19500000
+      ],
+      "portfolioSharePct": 0.05,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 19500000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 1218750
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 84,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0039",
+    "customerName": "ALIANSI TEKNOLOGI INDONESIA",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 41666665,
+      "monthly": [
+        8333333,
+        8333333,
+        8333333,
+        8333333,
+        8333333
+      ],
+      "portfolioSharePct": 0.02,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 8333333,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 520833
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Medium",
+      "unifiedHealthScore": 84,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0040",
+    "customerName": "NETTOCYBER INDONESIA",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 169380184,
+      "monthly": [
+        33000000,
+        33928571.42857143,
+        34000000,
+        34000000,
+        34451612.90322581
+      ],
+      "portfolioSharePct": 0.08,
+      "trend": 1.33
+    },
+    "contracts": {
+      "total": 3,
+      "active": 3,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 36000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 2117252
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 85,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 73
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0041",
+    "customerName": "JADESTONE",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 270000000,
+      "monthly": [
+        54000000,
+        54000000,
+        54000000,
+        54000000,
+        54000000
+      ],
+      "portfolioSharePct": 0.13,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 54000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 3375000
+    },
+    "complaints": {
+      "count": 2,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 1226,
+      "avgDowntimeMinutes": 613,
+      "maxDowntimeMinutes": 753,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 2
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 1,
+        "PARTNER": 0,
+        "Unknown": 1
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 78,
+      "serviceQualityScore": 59,
+      "churnRiskScore": 18,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 85,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 20,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0042",
+    "customerName": "JAVA ONLINE",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 22524194,
+      "monthly": [
+        4750000,
+        4750000,
+        4750000,
+        4750000,
+        3524193.5483870967
+      ],
+      "portfolioSharePct": 0.01,
+      "trend": -25.81
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 4750000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 281552
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Medium",
+      "unifiedHealthScore": 83,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 96,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 53
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0043",
+    "customerName": "ANDAL CIPTAMEDIA SARANA",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 328392857,
+      "monthly": [
+        60000000,
+        65892857.14285714,
+        67500000,
+        67500000,
+        67500000
+      ],
+      "portfolioSharePct": 0.16,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 67500000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 4104911
+    },
+    "complaints": {
+      "count": 7,
+      "rfoCount": 4,
+      "incidentCount": 2,
+      "rfoRate": 57.1,
+      "totalDowntimeMinutes": 3440,
+      "avgDowntimeMinutes": 491,
+      "maxDowntimeMinutes": 1579,
+      "complaintClass": "Low",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 4,
+        "IncidentReport": 2,
+        "NotSet": 0,
+        "Unknown": 1
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 7,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 75,
+      "serviceQualityScore": 61,
+      "churnRiskScore": 17,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 98,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 70,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 84,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 16,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 20,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0044",
+    "customerName": "SARANA MUKTI ADIDAYA",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 42500000,
+      "monthly": [
+        8500000,
+        8500000,
+        8500000,
+        8500000,
+        8500000
+      ],
+      "portfolioSharePct": 0.02,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 8500000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 531250
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Medium",
+      "unifiedHealthScore": 84,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0045",
+    "customerName": "MEDIA AKSES PRIMA",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 4387097,
+      "monthly": [
+        0,
+        0,
+        387096.77419354836,
+        2000000,
+        2000000
+      ],
+      "portfolioSharePct": 0,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 2000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 54839
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Medium",
+      "unifiedHealthScore": 76,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 59,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0046",
+    "customerName": "ELANG STRATEGI ADIDAYA",
+    "accountManagerId": "am-juangga",
+    "divisionId": "div-eam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 45045045,
+      "monthly": [
+        0,
+        0,
+        0,
+        45045045,
+        0
+      ],
+      "portfolioSharePct": 0.02,
+      "trend": -100
+    },
+    "contracts": {
+      "total": 1,
+      "active": 0,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 45
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 45,
+      "legacyRiskLevel": "Critical",
+      "unifiedHealthScore": 52,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 15,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 25,
+        "contractHealth": 14,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 50
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 55,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 16,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0047",
+    "customerName": "PERTAMINA GAS",
+    "accountManagerId": "am-claras",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 2213692254,
+      "monthly": [
+        771975450,
+        223247118,
+        220733033,
+        774489535,
+        223247118
+      ],
+      "portfolioSharePct": 1.09,
+      "trend": -71.17
+    },
+    "contracts": {
+      "total": 5,
+      "active": 4,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 223247118,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 89
+    },
+    "products": {
+      "count": 3,
+      "ids": [
+        "prod-sinta",
+        "prod-soraia",
+        "prod-sinatra"
+      ],
+      "diversity": 50
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 18447435
+    },
+    "complaints": {
+      "count": 4,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 72188,
+      "avgDowntimeMinutes": 18047,
+      "maxDowntimeMinutes": 34609,
+      "complaintClass": "Low",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 4
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 4
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 89,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 66,
+      "serviceQualityScore": 49,
+      "churnRiskScore": 18,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 76,
+        "contractHealth": 83,
+        "productDiversity": 50,
+        "complaintFrequency": 70,
+        "downtimeImpact": 10,
+        "resolutionPerformance": 100,
+        "opportunityPipeline": 83
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 4,
+        "resolutionFailRisk": 0,
+        "healthDeclineRisk": 11,
+        "productMonoRisk": 10
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 32,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0048",
+    "customerName": "PERTAMINA INTERNATIONAL SHIPPING",
+    "accountManagerId": "am-claras",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 653785695,
+      "monthly": [
+        130757139,
+        130757139,
+        130757139,
+        130757139,
+        130757139
+      ],
+      "portfolioSharePct": 0.32,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": null,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 2,
+      "ids": [
+        "prod-sinta",
+        "prod-sinatra"
+      ],
+      "diversity": 33
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 5448214
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 87,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 33,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 83
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0049",
+    "customerName": "PERTAGAS NIAGA",
+    "accountManagerId": "am-claras",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 0,
+      "monthly": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 85
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-amber"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 85,
+      "legacyRiskLevel": "High",
+      "unifiedHealthScore": 65,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 10,
+        "contractHealth": 96,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 15,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 8,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0050",
+    "customerName": "PELITA AIR SERVICE",
+    "accountManagerId": "am-claras",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 0,
+      "monthly": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 85
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-amber"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 85,
+      "legacyRiskLevel": "High",
+      "unifiedHealthScore": 65,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 10,
+        "contractHealth": 96,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 15,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 8,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0051",
+    "customerName": "PERTAMINA PERSERO",
+    "accountManagerId": "am-claras",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 47905800612,
+      "monthly": [
+        1629457808,
+        1443856283,
+        1431750388,
+        1838950684,
+        41561785449
+      ],
+      "portfolioSharePct": 23.63,
+      "trend": 2160.08
+    },
+    "contracts": {
+      "total": 9,
+      "active": 9,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 1,
+      "mrcTotal": 919620684,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 88
+    },
+    "products": {
+      "count": 3,
+      "ids": [
+        "prod-amber",
+        "prod-sinatra",
+        "prod-sinta"
+      ],
+      "diversity": 50
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 399215005
+    },
+    "complaints": {
+      "count": 8,
+      "rfoCount": 5,
+      "incidentCount": 0,
+      "rfoRate": 62.5,
+      "totalDowntimeMinutes": 8207,
+      "avgDowntimeMinutes": 1026,
+      "maxDowntimeMinutes": 4309,
+      "complaintClass": "Low",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        3,
+        3,
+        0,
+        1,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 5,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 3
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 8
+      },
+      "serviceTypes": [
+        "DPLC03",
+        "PTLP01"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 88,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 65,
+      "serviceQualityScore": 40,
+      "churnRiskScore": 29,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 53,
+        "contractHealth": 97,
+        "productDiversity": 50,
+        "complaintFrequency": 70,
+        "downtimeImpact": 30,
+        "resolutionPerformance": 78,
+        "opportunityPipeline": 83
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 95,
+        "resolutionFailRisk": 22,
+        "healthDeclineRisk": 12,
+        "productMonoRisk": 10
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 37,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": true,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0052",
+    "customerName": "NUSANTARA REGAS",
+    "accountManagerId": "am-junita",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 407570415,
+      "monthly": [
+        91362083.08333333,
+        91362083.0833333,
+        91362083.0833333,
+        66742083.0833333,
+        66742083.0833333
+      ],
+      "portfolioSharePct": 0.2,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 4,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 2,
+      "mrcTotal": 56542083,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 65
+    },
+    "products": {
+      "count": 4,
+      "ids": [
+        "prod-siska",
+        "prod-soraia",
+        "prod-sinatra",
+        "prod-amber"
+      ],
+      "diversity": 67
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 3396420
+    },
+    "complaints": {
+      "count": 4,
+      "rfoCount": 2,
+      "incidentCount": 0,
+      "rfoRate": 50,
+      "totalDowntimeMinutes": 4829,
+      "avgDowntimeMinutes": 1610,
+      "maxDowntimeMinutes": 2906,
+      "complaintClass": "Low",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 2,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 2
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 4,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 65,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 66,
+      "serviceQualityScore": 41,
+      "churnRiskScore": 22,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 94,
+        "contractHealth": 55,
+        "productDiversity": 67,
+        "complaintFrequency": 70,
+        "downtimeImpact": 30,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 35,
+        "productMonoRisk": 10
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 37,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0053",
+    "customerName": "TRANSPORTASI GAS INDONESIA",
+    "accountManagerId": "am-haryoso putro",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-telco",
+    "revenue": {
+      "total2026": 1774514770,
+      "monthly": [
+        337660442,
+        337660442,
+        337660442,
+        380766721.9090909,
+        380766721.9090909
+      ],
+      "portfolioSharePct": 0.88,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 4,
+      "active": 4,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 2,
+      "mrcTotal": 380766722,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-sinta"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 14787623
+    },
+    "complaints": {
+      "count": 28,
+      "rfoCount": 20,
+      "incidentCount": 0,
+      "rfoRate": 71.4,
+      "totalDowntimeMinutes": 17949,
+      "avgDowntimeMinutes": 665,
+      "maxDowntimeMinutes": 3185,
+      "complaintClass": "Medium",
+      "downtimeClass": "High",
+      "monthlyTrend": [
+        9,
+        1,
+        1,
+        5,
+        12
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 20,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 8
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 26,
+        "Unknown": 2
+      },
+      "serviceTypes": [
+        "ACCS01",
+        "ACCS03",
+        "DPLC03",
+        "EPLC02"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 67,
+      "serviceQualityScore": 49,
+      "churnRiskScore": 27,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 98,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 45,
+        "downtimeImpact": 55,
+        "resolutionPerformance": 56,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 40,
+        "downtimeRisk": 65,
+        "revConcentrationRisk": 4,
+        "resolutionFailRisk": 44,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 35,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": true,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0054",
+    "customerName": "GAGAS ENERGI INDONESIA",
+    "accountManagerId": "am-argya",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 101863635,
+      "monthly": [
+        29863635,
+        18000000,
+        18000000,
+        18000000,
+        18000000
+      ],
+      "portfolioSharePct": 0.05,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 5,
+      "active": 2,
+      "expiring30": 1,
+      "expiring90": 1,
+      "expiring180": 1,
+      "mrcTotal": 18000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 68
+    },
+    "products": {
+      "count": 2,
+      "ids": [
+        "prod-sinta",
+        "prod-gita"
+      ],
+      "diversity": 33
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 848864
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 68,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 74,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 18,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 91,
+        "contractHealth": 48,
+        "productDiversity": 33,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 73
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 20,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 32,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 21,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": true,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0055",
+    "customerName": "PGAS SOLUTION",
+    "accountManagerId": "am-khairunnisa",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 515000000,
+      "monthly": [
+        103000000,
+        103000000,
+        103000000,
+        103000000,
+        103000000
+      ],
+      "portfolioSharePct": 0.25,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 3,
+      "active": 3,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 1,
+      "mrcTotal": 103000000,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 95
+    },
+    "products": {
+      "count": 2,
+      "ids": [
+        "prod-sinta",
+        "prod-amber"
+      ],
+      "diversity": 33
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 4291667
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 95,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 86,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 99,
+        "productDiversity": 33,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 5,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 16,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0056",
+    "customerName": "WIDAR",
+    "accountManagerId": "am-argya",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 1788000,
+      "monthly": [
+        0,
+        0,
+        894000,
+        894000,
+        0
+      ],
+      "portfolioSharePct": 0,
+      "trend": -100
+    },
+    "contracts": {
+      "total": 1,
+      "active": 0,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 45
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-gita"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 45,
+      "legacyRiskLevel": "Critical",
+      "unifiedHealthScore": 61,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 15,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 70,
+        "contractHealth": 14,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 50
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 55,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 16,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0057",
+    "customerName": "LNG INDONESIA",
+    "accountManagerId": "am-rasyid",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 903610000,
+      "monthly": [
+        743820000,
+        41930000,
+        41930000,
+        41930000,
+        34000000
+      ],
+      "portfolioSharePct": 0.45,
+      "trend": -18.91
+    },
+    "contracts": {
+      "total": 5,
+      "active": 4,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 150293201,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 89
+    },
+    "products": {
+      "count": 4,
+      "ids": [
+        "prod-siska",
+        "prod-sinatra",
+        "prod-amber",
+        "prod-soraia"
+      ],
+      "diversity": 67
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 2,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 2775,
+      "avgDowntimeMinutes": 1388,
+      "maxDowntimeMinutes": 2592,
+      "complaintClass": "Low",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 2
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 1,
+        "PARTNER": 0,
+        "Unknown": 1
+      },
+      "serviceTypes": [
+        "ACCS03",
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 89,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 66,
+      "serviceQualityScore": 41,
+      "churnRiskScore": 20,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 53,
+        "contractHealth": 83,
+        "productDiversity": 67,
+        "complaintFrequency": 85,
+        "downtimeImpact": 30,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 50
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 2,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 11,
+        "productMonoRisk": 10
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 32,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0058",
+    "customerName": "KALIMANTAN JAWA GAS",
+    "accountManagerId": "am-rasyid",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 50356000,
+      "monthly": [
+        12589000,
+        12589000,
+        12589000,
+        12589000,
+        0
+      ],
+      "portfolioSharePct": 0.02,
+      "trend": -100
+    },
+    "contracts": {
+      "total": 1,
+      "active": 0,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 60
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 4,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 11262,
+      "avgDowntimeMinutes": 2816,
+      "maxDowntimeMinutes": 4189,
+      "complaintClass": "Low",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        0,
+        0,
+        1,
+        0,
+        3
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 4
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 4,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [
+        "DPLC02"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 60,
+      "legacyRiskLevel": "Critical",
+      "unifiedHealthScore": 51,
+      "serviceQualityScore": 49,
+      "churnRiskScore": 24,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 90,
+        "contractHealth": 18,
+        "productDiversity": 17,
+        "complaintFrequency": 70,
+        "downtimeImpact": 10,
+        "resolutionPerformance": 100,
+        "opportunityPipeline": 50
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 0,
+        "healthDeclineRisk": 40,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 38,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0059",
+    "customerName": "PERUSAHAAN GAS NEGARA - IOGM",
+    "accountManagerId": "am-khairunnisa",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 23129406690,
+      "monthly": [
+        4310881338,
+        5510881338,
+        4685881338,
+        4310881338,
+        4310881338
+      ],
+      "portfolioSharePct": 11.41,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 4,
+      "active": 3,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 4916666667,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 79
+    },
+    "products": {
+      "count": 2,
+      "ids": [
+        "prod-sinatra",
+        "prod-sinta"
+      ],
+      "diversity": 33
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 192745056
+    },
+    "complaints": {
+      "count": 11,
+      "rfoCount": 3,
+      "incidentCount": 0,
+      "rfoRate": 27.3,
+      "totalDowntimeMinutes": 14809,
+      "avgDowntimeMinutes": 1481,
+      "maxDowntimeMinutes": 10020,
+      "complaintClass": "Medium",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        3,
+        5,
+        0,
+        3,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 3,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 8
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 3,
+        "Unknown": 8
+      },
+      "serviceTypes": [
+        "DPLC03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 79,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 62,
+      "serviceQualityScore": 39,
+      "churnRiskScore": 35,
+      "churnRiskLevel": "Medium",
+      "subScores": {
+        "revenueStability": 96,
+        "contractHealth": 76,
+        "productDiversity": 33,
+        "complaintFrequency": 45,
+        "downtimeImpact": 30,
+        "resolutionPerformance": 74,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 40,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 46,
+        "resolutionFailRisk": 26,
+        "healthDeclineRisk": 21,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 44,
+      "monitoringStatus": "Watch"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": true,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0060",
+    "customerName": "PERUSAHAAN GAS NEGARA - OMM",
+    "accountManagerId": "am-argya",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 1618055556,
+      "monthly": [
+        323611111.1111111,
+        323611111.1111111,
+        323611111.1111111,
+        323611111.1111111,
+        323611111.1111111
+      ],
+      "portfolioSharePct": 0.8,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 323611111,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-soraia"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 84,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 50
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 3,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0061",
+    "customerName": "PERUSAHAAN GAS NEGARA - ICT",
+    "accountManagerId": "am-kelvin",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 7973930001,
+      "monthly": [
+        514166666.666667,
+        280000000,
+        0,
+        0,
+        7179763334
+      ],
+      "portfolioSharePct": 3.93,
+      "trend": null
+    },
+    "contracts": {
+      "total": 8,
+      "active": 8,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 2,
+      "mrcTotal": 3664166667,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 91
+    },
+    "products": {
+      "count": 2,
+      "ids": [
+        "prod-sinta",
+        "prod-amber"
+      ],
+      "diversity": 33
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 66449417
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 91,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 72,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 12,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 33,
+        "contractHealth": 97,
+        "productDiversity": 33,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 16,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 9,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 7,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": true,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0062",
+    "customerName": "PERUSAHAAN GAS NEGARA - LEGAL",
+    "accountManagerId": "am-kelvin",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 0,
+      "monthly": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 1,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 85
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-gita"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 85,
+      "legacyRiskLevel": "High",
+      "unifiedHealthScore": 65,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 10,
+        "contractHealth": 96,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 15,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 8,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0063",
+    "customerName": "PERUSAHAAN GAS NEGARA - AFM",
+    "accountManagerId": "am-khairunnisa",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 0,
+      "monthly": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 85
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-gita"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 85,
+      "legacyRiskLevel": "High",
+      "unifiedHealthScore": 65,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 10,
+        "contractHealth": 96,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 15,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 8,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0064",
+    "customerName": "PERUSAHAAN GAS NEGARA - FINANCE",
+    "accountManagerId": "am-haryoso putro",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 206100000,
+      "monthly": [
+        0,
+        0,
+        0,
+        0,
+        206100000
+      ],
+      "portfolioSharePct": 0.1,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 85
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-gita"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 1717500
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 85,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 68,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 25,
+        "contractHealth": 96,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 15,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 8,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0065",
+    "customerName": "PERUSAHAAN GAS NEGARA - SCM",
+    "accountManagerId": "am-haryoso putro",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 1560000000,
+      "monthly": [
+        1560000000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0.77,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 85
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-sinatra"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 85,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 68,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 25,
+        "contractHealth": 96,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 50
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 3,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 15,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 8,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0066",
+    "customerName": "PERUSAHAAN GAS NEGARA - GSLT",
+    "accountManagerId": "am-junita",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 73000000,
+      "monthly": [
+        73000000,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0.04,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 85
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-sinta"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 608333
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 85,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 68,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 25,
+        "contractHealth": 96,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 15,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 8,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0067",
+    "customerName": "PERTAMINA ENERGY TERMINAL",
+    "accountManagerId": "am-rasyid",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 534956610,
+      "monthly": [
+        106991322,
+        106991322,
+        106991322,
+        106991322,
+        106991322
+      ],
+      "portfolioSharePct": 0.26,
+      "trend": 0
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 106991322,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 100
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-soraia"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 100,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 85,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 10,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 100,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 75
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 1,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 0,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 5,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0068",
+    "customerName": "KILANG PERTAMINA INTERNASIONAL",
+    "accountManagerId": "am-rasyid",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 32775345,
+      "monthly": [
+        0,
+        32775345,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0.02,
+      "trend": null
+    },
+    "contracts": {
+      "total": 2,
+      "active": 0,
+      "expiring30": 1,
+      "expiring90": 1,
+      "expiring180": 1,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 55
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-amber"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 55,
+      "legacyRiskLevel": "Critical",
+      "unifiedHealthScore": 53,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 27,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 25,
+        "contractHealth": 17,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 75
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 50,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 45,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 24,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": true,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0069",
+    "customerName": "PERTAMINA HULU ENERGI",
+    "accountManagerId": "am-erdika",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 1298596750,
+      "monthly": [
+        1298596750,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0.64,
+      "trend": null
+    },
+    "contracts": {
+      "total": 2,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 1298596750,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 73
+    },
+    "products": {
+      "count": 2,
+      "ids": [
+        "prod-soraia",
+        "prod-siska"
+      ],
+      "diversity": 33
+    },
+    "opportunity": {
+      "crossSellCount": 0,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 73,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 63,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 13,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 25,
+        "contractHealth": 57,
+        "productDiversity": 33,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 75
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 3,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 27,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 10,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0070",
+    "customerName": "PERTAMINA PATRA NIAGA",
+    "accountManagerId": "am-khairunnisa",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 0,
+      "monthly": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0,
+      "trend": null
+    },
+    "contracts": {
+      "total": 2,
+      "active": 2,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 85
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-amber"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 85,
+      "legacyRiskLevel": "High",
+      "unifiedHealthScore": 67,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 10,
+        "contractHealth": 96,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 83
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 15,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 8,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0071",
+    "customerName": "YAYASAN KESEHATAN PERTAMINA",
+    "accountManagerId": "am-junita",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-other",
+    "revenue": {
+      "total2026": 0,
+      "monthly": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 85
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-amber"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 85,
+      "legacyRiskLevel": "High",
+      "unifiedHealthScore": 67,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 10,
+        "contractHealth": 96,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 83
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 15,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 8,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0072",
+    "customerName": "SAKA PANGKAH INDONESIA",
+    "accountManagerId": "am-rasyid",
+    "divisionId": "div-gsam",
+    "areaId": "area-jkt",
+    "industryId": "ind-energy",
+    "revenue": {
+      "total2026": 0,
+      "monthly": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "portfolioSharePct": 0,
+      "trend": null
+    },
+    "contracts": {
+      "total": 1,
+      "active": 1,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 0,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 85
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-gita"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 0
+    },
+    "complaints": {
+      "count": 0,
+      "rfoCount": 0,
+      "incidentCount": 0,
+      "rfoRate": 0,
+      "totalDowntimeMinutes": 0,
+      "avgDowntimeMinutes": null,
+      "maxDowntimeMinutes": 0,
+      "complaintClass": "Low",
+      "downtimeClass": "Low",
+      "monthlyTrend": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 0,
+        "IncidentReport": 0,
+        "NotSet": 0,
+        "Unknown": 0
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 0,
+        "PARTNER": 0,
+        "Unknown": 0
+      },
+      "serviceTypes": [],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 85,
+      "legacyRiskLevel": "High",
+      "unifiedHealthScore": 66,
+      "serviceQualityScore": 80,
+      "churnRiskScore": 11,
+      "churnRiskLevel": "Low",
+      "subScores": {
+        "revenueStability": 10,
+        "contractHealth": 96,
+        "productDiversity": 17,
+        "complaintFrequency": 90,
+        "downtimeImpact": 90,
+        "resolutionPerformance": 80,
+        "opportunityPipeline": 73
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 10,
+        "downtimeRisk": 10,
+        "revConcentrationRisk": 0,
+        "resolutionFailRisk": 20,
+        "healthDeclineRisk": 15,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 8,
+      "monitoringStatus": "Green"
+    },
+    "flags": {
+      "isIPLC": false,
+      "isIEPL": false,
+      "hasHighComplaint": false,
+      "hasExpiringContract": false,
+      "hasHighDowntime": false,
+      "hasComplaintData": true,
+      "isHighRevenue": false,
+      "isMonoProduct": false
+    }
+  },
+  {
+    "customerId": "cust-0073",
+    "customerName": "PGAS INTERNATIONAL",
+    "accountManagerId": "am-ega",
+    "divisionId": "div-pti",
+    "areaId": "area-hq",
+    "industryId": "ind-other",
+    "revenue": {
+      "total2026": 26803876152,
+      "monthly": [
+        5337181112,
+        5337181112,
+        5337181112,
+        5337181112,
+        5455151703.587097
+      ],
+      "portfolioSharePct": 13.22,
+      "trend": 2.21
+    },
+    "contracts": {
+      "total": 26,
+      "active": 26,
+      "expiring30": 0,
+      "expiring90": 0,
+      "expiring180": 0,
+      "mrcTotal": 545016102,
+      "mrcAtRisk": 0,
+      "avgContractHealth": 97
+    },
+    "products": {
+      "count": 1,
+      "ids": [
+        "prod-siska"
+      ],
+      "diversity": 17
+    },
+    "opportunity": {
+      "crossSellCount": 1,
+      "crossSellMRCUplift": 844212245
+    },
+    "complaints": {
+      "count": 53,
+      "rfoCount": 28,
+      "incidentCount": 12,
+      "rfoRate": 52.8,
+      "totalDowntimeMinutes": 39637,
+      "avgDowntimeMinutes": 777,
+      "maxDowntimeMinutes": 5481,
+      "complaintClass": "High",
+      "downtimeClass": "Critical",
+      "monthlyTrend": [
+        10,
+        23,
+        3,
+        8,
+        9
+      ],
+      "faultTypeBreakdown": {
+        "RFO": 28,
+        "IncidentReport": 12,
+        "NotSet": 0,
+        "Unknown": 13
+      },
+      "cableOwnerBreakdown": {
+        "PGNCOM": 43,
+        "PARTNER": 3,
+        "Unknown": 7
+      },
+      "serviceTypes": [
+        "DPLC03",
+        "IPLC01",
+        "MIX03"
+      ],
+      "noActionCount": 0,
+      "hasComplaintData": true
+    },
+    "scores": {
+      "legacyHealthScore": 97,
+      "legacyRiskLevel": "Low",
+      "unifiedHealthScore": 61,
+      "serviceQualityScore": 43,
+      "churnRiskScore": 45,
+      "churnRiskLevel": "Medium",
+      "subScores": {
+        "revenueStability": 100,
+        "contractHealth": 99,
+        "productDiversity": 17,
+        "complaintFrequency": 20,
+        "downtimeImpact": 30,
+        "resolutionPerformance": 84,
+        "opportunityPipeline": 58
+      },
+      "churnBreakdown": {
+        "contractExpiryRisk": 0,
+        "complaintVolRisk": 80,
+        "downtimeRisk": 90,
+        "revConcentrationRisk": 100,
+        "resolutionFailRisk": 16,
+        "healthDeclineRisk": 3,
+        "productMonoRisk": 40
+      }
+    },
+    "monitoring": {
+      "monitoringScore": 56,
+      "monitoringStatus": "Alert"
+    },
+    "flags": {
+      "isIPLC": true,
+      "isIEPL": false,
+      "hasHighComplaint": true,
+      "hasExpiringContract": false,
+      "hasHighDowntime": true,
+      "hasComplaintData": true,
+      "isHighRevenue": true,
+      "isMonoProduct": false
+    }
+  }
+]

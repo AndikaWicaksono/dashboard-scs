@@ -1,0 +1,202 @@
+[
+  {
+    "code": "DPLC03",
+    "name": "Dedicated Private Leased Circuit",
+    "category": "DPLC",
+    "productId": "prod-siska",
+    "ticketCount": 621,
+    "totalDowntimeMinutes": 504422,
+    "avgDowntimeMinutes": 834,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "IPLC01",
+    "name": "International Private Leased Circuit",
+    "category": "IPLC",
+    "productId": "prod-siska",
+    "ticketCount": 213,
+    "totalDowntimeMinutes": 87986,
+    "avgDowntimeMinutes": 421,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "MIX03",
+    "name": "Mixed / Managed Service",
+    "category": "Mixed",
+    "productId": "prod-siska",
+    "ticketCount": 144,
+    "totalDowntimeMinutes": 84173,
+    "avgDowntimeMinutes": 614,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "IPTR01",
+    "name": "IP Transit Regular",
+    "category": "IP Transit",
+    "productId": "prod-siska",
+    "ticketCount": 72,
+    "totalDowntimeMinutes": 58827,
+    "avgDowntimeMinutes": 878,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "DPLC01",
+    "name": "Dedicated Private Leased Circuit",
+    "category": "DPLC",
+    "productId": "prod-siska",
+    "ticketCount": 46,
+    "totalDowntimeMinutes": 12913,
+    "avgDowntimeMinutes": 287,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "IPLC03",
+    "name": "International Private Leased Circuit",
+    "category": "IPLC",
+    "productId": "prod-siska",
+    "ticketCount": 28,
+    "totalDowntimeMinutes": 16654,
+    "avgDowntimeMinutes": 617,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "ACCS03",
+    "name": "Access",
+    "category": "Access",
+    "productId": "prod-siska",
+    "ticketCount": 24,
+    "totalDowntimeMinutes": 34977,
+    "avgDowntimeMinutes": 1590,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "MIX01",
+    "name": "Mixed / Managed Service",
+    "category": "Mixed",
+    "productId": "prod-siska",
+    "ticketCount": 24,
+    "totalDowntimeMinutes": 8464,
+    "avgDowntimeMinutes": 368,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "EXCH01",
+    "name": "Exchange",
+    "category": "Exchange",
+    "productId": "prod-siska",
+    "ticketCount": 9,
+    "totalDowntimeMinutes": 4011,
+    "avgDowntimeMinutes": 501,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "PTPM01",
+    "name": "Other",
+    "category": "Other",
+    "productId": null,
+    "ticketCount": 8,
+    "totalDowntimeMinutes": 13101,
+    "avgDowntimeMinutes": 1638,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "PTLP01",
+    "name": "Point-to-Local-Point (Wireless)",
+    "category": "Wireless",
+    "productId": "prod-siska",
+    "ticketCount": 5,
+    "totalDowntimeMinutes": 3816,
+    "avgDowntimeMinutes": 763,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "DPLC02",
+    "name": "Dedicated Private Leased Circuit",
+    "category": "DPLC",
+    "productId": "prod-siska",
+    "ticketCount": 4,
+    "totalDowntimeMinutes": 11262,
+    "avgDowntimeMinutes": 2816,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "PTPL06",
+    "name": "Point-to-Plural (Wireless)",
+    "category": "Wireless",
+    "productId": "prod-siska",
+    "ticketCount": 3,
+    "totalDowntimeMinutes": 1361,
+    "avgDowntimeMinutes": 454,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "VASS06",
+    "name": "Value Added Service",
+    "category": "Value Added",
+    "productId": "prod-soraia",
+    "ticketCount": 2,
+    "totalDowntimeMinutes": 560,
+    "avgDowntimeMinutes": 280,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "EPLC02",
+    "name": "Ethernet Private Leased Circuit",
+    "category": "IEPL",
+    "productId": "prod-siska",
+    "ticketCount": 2,
+    "totalDowntimeMinutes": 3360,
+    "avgDowntimeMinutes": 1680,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "EXCH03",
+    "name": "Exchange",
+    "category": "Exchange",
+    "productId": "prod-siska",
+    "ticketCount": 2,
+    "totalDowntimeMinutes": 550,
+    "avgDowntimeMinutes": 275,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "PTMP06",
+    "name": "Point-to-Multipoint (Wireless)",
+    "category": "Wireless",
+    "productId": "prod-siska",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 489,
+    "avgDowntimeMinutes": 489,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "ACCS01",
+    "name": "Access",
+    "category": "Access",
+    "productId": "prod-siska",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 1176,
+    "avgDowntimeMinutes": 1176,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "INCT01",
+    "name": "Internet Connect",
+    "category": "Internet",
+    "productId": "prod-siska",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 116,
+    "avgDowntimeMinutes": 116,
+    "hasDowntimeData": true
+  },
+  {
+    "code": "VASS01",
+    "name": "Value Added Service",
+    "category": "Value Added",
+    "productId": "prod-soraia",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 5,
+    "avgDowntimeMinutes": 5,
+    "hasDowntimeData": true
+  }
+]

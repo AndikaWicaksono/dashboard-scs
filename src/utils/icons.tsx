@@ -6,7 +6,8 @@ import {
   ChevronLeft, Bell, Search, Menu, X, ArrowUp, ArrowDown, Minus, AlertTriangle,
   CheckCircle, Info, XCircle, Star, MoreHorizontal, Filter, Plus, Expand,
   TrendingDown, Activity, DollarSign, Target, Award, Zap, Eye, Edit2, Trash2,
-  ExternalLink, Copy, Check, Layers3, Shield, LineChart, Rocket, Sliders, Brain, type LucideIcon,
+  ExternalLink, Copy, Check, Layers3, Shield, LineChart, Rocket, Sliders, Brain,
+  Monitor, Network, Wifi, type LucideIcon,
 } from 'lucide-react'
 
 const iconMap: Record<string, LucideIcon> = {
@@ -18,6 +19,7 @@ const iconMap: Record<string, LucideIcon> = {
   CheckCircle, Info, XCircle, Star, MoreHorizontal, Filter, Plus, Expand,
   TrendingDown, Activity, DollarSign, Target, Award, Zap, Eye, Edit2, Trash2,
   ExternalLink, Copy, Check, Layers3, Shield, LineChart, Rocket, Sliders, Brain,
+  Monitor, Network, Wifi,
 }
 
 interface IconProps {

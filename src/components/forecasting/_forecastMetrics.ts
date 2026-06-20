@@ -6,6 +6,8 @@ import {
   opportunities,
   getContractStatusSummary,
   getExpiringContracts,
+  customerIntelligence,
+  intelligenceIndex,
 } from '@/data'
 import { PRODUCT_METRICS } from '@/components/product/_productMetrics'
 import { AM_METRICS } from '@/components/am/_amMetrics'
@@ -34,6 +36,19 @@ export const FORECAST_BASE = Math.max(TOTAL_ACTIVE_MRC, MONTHLY_BASELINE)
 export const EXPECTED_FACTOR = 0.95  // slight stabilization without active growth
 export const BEST_FACTOR = 1.15      // new wins + cross-sell conversions
 export const WORST_FACTOR = 0.80     // churn + non-renewals
+
+// Churn-adjusted worst factor: portfolio-level churn risk from unified intelligence
+// Customers with High/Critical churn risk amplify the downside scenario
+const PORTFOLIO_CHURN_RISK_AVG = customerIntelligence.length > 0
+  ? customerIntelligence.reduce((s, c) => s + c.scores.churnRiskScore, 0) / customerIntelligence.length
+  : 30
+// Map avg churn risk to additional downside multiplier: 0–30 → 1.0, 30–50 → 0.98, 50–70 → 0.95, 70+ → 0.92
+const CHURN_RISK_MULTIPLIER =
+  PORTFOLIO_CHURN_RISK_AVG >= 70 ? 0.92
+  : PORTFOLIO_CHURN_RISK_AVG >= 50 ? 0.95
+  : PORTFOLIO_CHURN_RISK_AVG >= 30 ? 0.98
+  : 1.0
+export const CHURN_ADJUSTED_WORST_FACTOR = Math.round(WORST_FACTOR * CHURN_RISK_MULTIPLIER * 100) / 100
 
 // ─── Monthly chart data (full year Jan–Dec) ────────────────────────────────────
 
@@ -268,6 +283,19 @@ export const PRODUCT_FORECAST = PRODUCT_METRICS.map(p => {
 export const AM_FORECAST = AM_METRICS.map(am => {
   const monthlyRun = am.totalRevenue2026 / 5
   const renewalQuality = am.scorecard.renewalScore / 100
+
+  // Per-AM churn risk adjustment from unified intelligence
+  const amCustIds = customers.filter(c => c.accountManagerId === am.id).map(c => c.id)
+  const amChurnRiskAvg = amCustIds.length > 0
+    ? amCustIds.reduce((s, id) => s + (intelligenceIndex.get(id)?.scores.churnRiskScore ?? 30), 0) / amCustIds.length
+    : PORTFOLIO_CHURN_RISK_AVG
+  const amChurnMultiplier =
+    amChurnRiskAvg >= 70 ? 0.92
+    : amChurnRiskAvg >= 50 ? 0.95
+    : amChurnRiskAvg >= 30 ? 0.98
+    : 1.0
+  const amWorstFactor = WORST_FACTOR * amChurnMultiplier
+
   return {
     amId: am.id,
     amName: am.name,
@@ -277,12 +305,14 @@ export const AM_FORECAST = AM_METRICS.map(am => {
     currentRevenue: am.totalRevenue2026,
     forecastRevenue: Math.round(am.totalRevenue2026 + monthlyRun * 7 * EXPECTED_FACTOR * renewalQuality),
     forecastBest:    Math.round(am.totalRevenue2026 + monthlyRun * 7 * BEST_FACTOR),
-    forecastWorst:   Math.round(am.totalRevenue2026 + monthlyRun * 7 * WORST_FACTOR * renewalQuality),
+    forecastWorst:   Math.round(am.totalRevenue2026 + monthlyRun * 7 * amWorstFactor * renewalQuality),
     revAtRisk: am.revAtRisk,
     crossSellPotential: am.crossSellMRCUplift * 12,
     expiringIn90: am.expiringIn90,
     expiringMRC90: am.expiringMRC90,
     customerCount: am.customerCount,
+    churnRiskAvg: Math.round(amChurnRiskAvg),
+    serviceQualityAvg: am.avgServiceQualityScore,
   }
 }).sort((a, b) => b.forecastRevenue - a.forecastRevenue)
 

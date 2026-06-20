@@ -3,11 +3,12 @@ import { motion } from 'framer-motion'
 import {
   Lightbulb, TrendingUp, TrendingDown, AlertTriangle, CheckCircle2,
   Users, Zap, FileText, DollarSign, Package, Target, Shield,
+  AlertCircle, Activity,
 } from 'lucide-react'
 import type { Customer } from '@/types'
 import {
   customers, contracts, monthlyRevenues, crossSellTargets,
-  opportunities, productMap,
+  opportunities, productMap, getIntelligenceByCustomer,
 } from '@/data'
 import { ChartCard } from '@/components/common'
 import { formatCurrency, cn } from '@/utils/formatters'
@@ -37,6 +38,7 @@ const INSIGHT_STYLE: Record<InsightType, { border: string; iconCls: string; valu
 const NOW = new Date('2026-06-17')
 
 function generateCustomerInsights(customer: Customer): Insight[] {
+  const intel = getIntelligenceByCustomer(customer.id)
   const insights: Insight[] = []
 
   // 1. Revenue contribution
@@ -102,17 +104,19 @@ function generateCustomerInsights(customer: Customer): Insight[] {
     })
   }
 
-  // 5. Health score assessment
+  // 5. Unified health score + churn risk (replaces legacy health score insight)
+  const displayScore = intel?.scores.unifiedHealthScore ?? customer.healthScore
+  const churnRiskLevel = intel?.scores.churnRiskLevel ?? customer.riskLevel
   insights.push({
-    type: customer.healthScore >= 75 ? 'positive' : customer.healthScore >= 50 ? 'info' : 'danger',
+    type: displayScore >= 75 ? 'positive' : displayScore >= 50 ? 'info' : 'danger',
     icon: <Shield size={14} />,
-    title: `Health score: ${customer.healthScore}/100 — ${customer.riskLevel} risk`,
-    detail: customer.healthScore >= 75
-      ? 'Account is healthy and stable. Focus on expansion and retention.'
-      : customer.healthScore >= 50
-      ? 'Moderate health. Monitor monthly and address any declining metrics.'
-      : 'Account health requires immediate attention. Escalate to account management.',
-    value: `${customer.healthScore}/100`,
+    title: `Unified health score: ${displayScore}/100 — ${churnRiskLevel} churn risk`,
+    detail: displayScore >= 75
+      ? 'Account is healthy across all 7 dimensions. Focus on expansion and retention.'
+      : displayScore >= 50
+      ? 'Moderate health. Monitor complaint frequency and downtime trends monthly.'
+      : 'Account health requires immediate attention. Escalate to account management for service quality review.',
+    value: `${displayScore}/100`,
   })
 
   // 6. Revenue trend (Apr vs May)
@@ -161,7 +165,41 @@ function generateCustomerInsights(customer: Customer): Insight[] {
     })
   }
 
-  return insights.slice(0, 8)
+  // 9. Complaint pattern insight (from intelligence)
+  if (intel && intel.complaints.count > 5) {
+    const { count, rfoRate, totalDowntimeMinutes, complaintClass } = intel.complaints
+    const hours = Math.round(totalDowntimeMinutes / 60)
+    const topFault = Object.entries(intel.complaints.faultTypeBreakdown).sort((a, b) => b[1] - a[1])[0]
+    insights.push({
+      type: complaintClass === 'High' ? 'danger' : 'warning',
+      icon: <AlertCircle size={14} />,
+      title: `${count} complaints recorded Jan–May 2026 — ${complaintClass} complaint class`,
+      detail: `${hours}h total downtime · ${rfoRate.toFixed(0)}% RFO rate${topFault ? ` · Top fault: ${topFault[0]} (${topFault[1]}x)` : ''}. Proactive fault prevention recommended.`,
+      value: `${count} tickets`,
+    })
+  }
+
+  // 10. Service quality insight (from intelligence)
+  if (intel && intel.scores.serviceQualityScore < 60) {
+    const { serviceQualityScore, churnRiskScore } = intel.scores
+    insights.push({
+      type: serviceQualityScore < 40 ? 'danger' : 'warning',
+      icon: <Activity size={14} />,
+      title: `Service quality score: ${serviceQualityScore}/100 — below acceptable threshold`,
+      detail: `Churn risk score: ${churnRiskScore}/100. Poor service quality is the primary churn driver. Coordinate with NOC for SLA improvement plan.`,
+      value: `SQ: ${serviceQualityScore}`,
+    })
+  } else if (intel && intel.scores.serviceQualityScore >= 75) {
+    insights.push({
+      type: 'positive',
+      icon: <Activity size={14} />,
+      title: `Service quality score: ${intel.scores.serviceQualityScore}/100 — excellent service delivery`,
+      detail: `Low complaint frequency and fast resolution performance. Customer is satisfied with service quality — good renewal signal.`,
+      value: `SQ: ${intel.scores.serviceQualityScore}`,
+    })
+  }
+
+  return insights.slice(0, 10)
 }
 
 export function InsightEngine({ customer }: Props) {
@@ -170,7 +208,7 @@ export function InsightEngine({ customer }: Props) {
   return (
     <ChartCard
       title="AI Business Insights"
-      subtitle="Customer-specific intelligence generated from real data"
+      subtitle="Customer-specific intelligence generated from real data (7 unified dimensions)"
       index={9}
       minHeight={0}
       badge={

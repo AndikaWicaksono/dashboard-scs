@@ -2,10 +2,10 @@ import { useMemo } from 'react'
 import { motion } from 'framer-motion'
 import {
   AlertTriangle, Clock, CheckCircle2, PhoneCall, Calendar,
-  MessageSquare, Eye, Zap, DollarSign,
+  MessageSquare, Eye, Zap, DollarSign, AlertCircle, Activity,
 } from 'lucide-react'
 import type { Customer } from '@/types'
-import { contracts } from '@/data'
+import { contracts, getIntelligenceByCustomer } from '@/data'
 import { ChartCard } from '@/components/common'
 import { Badge } from '@/components/ui'
 import { formatCurrency, cn } from '@/utils/formatters'
@@ -22,6 +22,8 @@ interface Action {
   icon: React.ReactNode
 }
 
+type ChurnRiskLevel = 'Low' | 'Medium' | 'High' | 'Critical'
+
 const NOW = new Date('2026-06-17')
 
 function daysLeft(endDate: string | null | 'Autorenewed'): number | null {
@@ -29,16 +31,36 @@ function daysLeft(endDate: string | null | 'Autorenewed'): number | null {
   return Math.ceil((new Date(endDate).getTime() - NOW.getTime()) / 86400000)
 }
 
-function generateActions(customer: Customer, exp30: number, exp90: number, revenueAtRisk: number): Action[] {
+function generateActions(
+  customer: Customer,
+  exp30: number,
+  exp90: number,
+  revenueAtRisk: number,
+  churnRiskLevel: ChurnRiskLevel,
+  hasHighComplaint: boolean,
+  hasHighDowntime: boolean,
+  complaintCount: number,
+  downtimeHours: number,
+  unifiedHealthScore: number,
+): Action[] {
   const actions: Action[] = []
-  const { riskLevel, healthScore } = customer
 
-  // Critical / High risk → immediate engagement
-  if (riskLevel === 'Critical' || healthScore < 40) {
+  // Service quality — highest-priority signal when present
+  if (hasHighComplaint || hasHighDowntime) {
+    actions.push({
+      priority: hasHighComplaint && hasHighDowntime ? 'immediate' : 'high',
+      title: 'Service Quality Review Required',
+      description: `${complaintCount} complaint ticket${complaintCount !== 1 ? 's' : ''} and ${downtimeHours}h total downtime Jan–May 2026. Schedule NOC quality review and customer service escalation.`,
+      icon: <AlertCircle size={13} />,
+    })
+  }
+
+  // Critical / High churn risk → immediate engagement
+  if (churnRiskLevel === 'Critical' || unifiedHealthScore < 40) {
     actions.push({
       priority: 'immediate',
       title: 'Immediate Executive Engagement',
-      description: `Health score ${healthScore} — schedule C-level call within 48 hours to understand churn risk and remediate.`,
+      description: `Unified health score ${unifiedHealthScore} with ${churnRiskLevel} churn risk — schedule C-level call within 48 hours to understand and remediate.`,
       icon: <PhoneCall size={13} />,
     })
   }
@@ -53,12 +75,12 @@ function generateActions(customer: Customer, exp30: number, exp90: number, reven
     })
   }
 
-  // High risk → executive visit
-  if (riskLevel === 'High') {
+  // High churn risk → executive visit
+  if (churnRiskLevel === 'High') {
     actions.push({
       priority: 'high',
       title: 'Schedule Executive Visit',
-      description: 'High-risk account requires in-person relationship reinforcement and strategic review meeting.',
+      description: 'High churn-risk account requires in-person relationship reinforcement and strategic review meeting.',
       icon: <Calendar size={13} />,
     })
   }
@@ -73,27 +95,27 @@ function generateActions(customer: Customer, exp30: number, exp90: number, reven
     })
   }
 
-  // Medium risk → check-in
-  if (riskLevel === 'Medium' && healthScore >= 40) {
+  // Medium churn risk → check-in
+  if (churnRiskLevel === 'Medium' && unifiedHealthScore >= 40) {
     actions.push({
       priority: 'medium',
       title: 'Proactive Check-In',
-      description: 'Medium-risk account. Schedule quarterly business review and assess satisfaction level.',
+      description: 'Medium churn-risk account. Schedule quarterly business review and assess satisfaction level.',
       icon: <MessageSquare size={13} />,
     })
   }
 
-  // Low risk, all good
-  if (riskLevel === 'Low' && healthScore >= 65) {
+  // Low risk, stable → expand
+  if (churnRiskLevel === 'Low' && unifiedHealthScore >= 65 && !hasHighComplaint && !hasHighDowntime) {
     actions.push({
       priority: 'monitor',
       title: 'Monitor & Expand',
-      description: 'Healthy account. Focus on cross-sell opportunities and upsell conversations.',
+      description: 'Healthy account with good service quality. Focus on cross-sell opportunities and upsell conversations.',
       icon: <Zap size={13} />,
     })
   }
 
-  // Always add renewal discussion if any contracts exist
+  // Always add renewal discussion if no expiring contracts and few actions
   if (exp90 === 0 && actions.length < 3) {
     actions.push({
       priority: 'medium',
@@ -107,7 +129,7 @@ function generateActions(customer: Customer, exp30: number, exp90: number, reven
   actions.push({
     priority: 'monitor',
     title: 'Monitor Only',
-    description: 'Track health score trajectory monthly. Set alert if score drops below 60.',
+    description: 'Track unified health score trajectory monthly. Set alert if score drops below 60.',
     icon: <Eye size={13} />,
   })
 
@@ -121,7 +143,13 @@ const ACTION_STYLE: Record<string, { border: string; bg: string; badge: string; 
   monitor:   { border: 'border-zinc-700/50', bg: 'bg-zinc-800/20', badge: 'bg-zinc-700/40 text-zinc-400', icon: 'text-zinc-500', label: 'Monitor' },
 }
 
+const CHURN_RISK_BADGE: Record<ChurnRiskLevel, 'success' | 'warning' | 'danger'> = {
+  Low: 'success', Medium: 'warning', High: 'danger', Critical: 'danger',
+}
+
 export function RetentionIntelligence({ customer }: Props) {
+  const intel = useMemo(() => getIntelligenceByCustomer(customer.id), [customer.id])
+
   const analysis = useMemo(() => {
     const myContracts = contracts.filter(c => c.customerId === customer.id)
 
@@ -135,30 +163,58 @@ export function RetentionIntelligence({ customer }: Props) {
     })
 
     const mrcAtRisk = exp90.reduce((s, c) => s + (c.mrc ?? 0), 0)
-    const actions = generateActions(customer, exp30.length, exp90.length, mrcAtRisk)
 
-    return { exp30: exp30.length, exp90: exp90.length, mrcAtRisk, actions }
-  }, [customer])
+    const churnRiskLevel: ChurnRiskLevel = (intel?.scores.churnRiskLevel ?? customer.riskLevel) as ChurnRiskLevel
+    const unifiedHealthScore = intel?.scores.unifiedHealthScore ?? customer.healthScore
+    const hasHighComplaint = intel?.flags.hasHighComplaint ?? false
+    const hasHighDowntime = intel?.flags.hasHighDowntime ?? false
+    const complaintCount = intel?.complaints.count ?? 0
+    const downtimeHours = Math.round((intel?.complaints.totalDowntimeMinutes ?? 0) / 60)
 
-  const riskMeta = {
-    Low:      { color: COLORS.success, variant: 'success' as const, label: 'Retention Risk: Low' },
-    Medium:   { color: COLORS.warning, variant: 'warning' as const, label: 'Retention Risk: Medium' },
-    High:     { color: COLORS.danger,  variant: 'danger' as const,  label: 'Retention Risk: High' },
-    Critical: { color: COLORS.danger,  variant: 'danger' as const,  label: 'Retention Risk: Critical' },
-  }[customer.riskLevel]
+    const actions = generateActions(
+      customer, exp30.length, exp90.length, mrcAtRisk,
+      churnRiskLevel, hasHighComplaint, hasHighDowntime,
+      complaintCount, downtimeHours, unifiedHealthScore,
+    )
+
+    return {
+      exp30: exp30.length,
+      exp90: exp90.length,
+      mrcAtRisk,
+      actions,
+      churnRiskLevel,
+      unifiedHealthScore,
+      hasHighComplaint,
+      hasHighDowntime,
+      complaintCount,
+      downtimeHours,
+      serviceQualityScore: intel?.scores.serviceQualityScore ?? null,
+      churnRiskScore: intel?.scores.churnRiskScore ?? null,
+    }
+  }, [customer, intel])
+
+  const churnColor: Record<ChurnRiskLevel, string> = {
+    Low: COLORS.success, Medium: COLORS.warning, High: COLORS.danger, Critical: COLORS.danger,
+  }
+  const riskColor = churnColor[analysis.churnRiskLevel]
 
   return (
-    <ChartCard title="Retention Intelligence" subtitle="Risk analysis and recommended account actions" index={6} minHeight={0}>
+    <ChartCard title="Retention Intelligence" subtitle="Unified risk analysis and recommended account actions" index={6} minHeight={0}>
       {/* Risk summary */}
-      <div className="flex items-center gap-3 p-3.5 rounded-xl border mb-4" style={{ borderColor: `${riskMeta.color}30`, background: `${riskMeta.color}08` }}>
-        <div className="size-9 rounded-xl flex items-center justify-center shrink-0" style={{ background: `${riskMeta.color}20`, color: riskMeta.color }}>
+      <div className="flex items-center gap-3 p-3.5 rounded-xl border mb-4" style={{ borderColor: `${riskColor}30`, background: `${riskColor}08` }}>
+        <div className="size-9 rounded-xl flex items-center justify-center shrink-0" style={{ background: `${riskColor}20`, color: riskColor }}>
           <AlertTriangle size={16} />
         </div>
         <div className="flex-1 min-w-0">
-          <p className="text-sm font-semibold text-white">{riskMeta.label}</p>
-          <p className="text-[10px] text-zinc-500">Health score: {customer.healthScore}/100</p>
+          <p className="text-sm font-semibold text-white">Churn Risk: {analysis.churnRiskLevel}</p>
+          <p className="text-[10px] text-zinc-500">
+            Unified health score: {analysis.unifiedHealthScore}/100
+            {intel && intel.scores.legacyHealthScore !== null && intel.scores.legacyHealthScore !== analysis.unifiedHealthScore && (
+              <span className="text-zinc-600 ml-1">(legacy: {intel.scores.legacyHealthScore})</span>
+            )}
+          </p>
         </div>
-        <Badge variant={riskMeta.variant} size="sm">{customer.riskLevel}</Badge>
+        <Badge variant={CHURN_RISK_BADGE[analysis.churnRiskLevel]} size="sm">{analysis.churnRiskLevel}</Badge>
       </div>
 
       {/* Risk metrics */}
@@ -179,6 +235,43 @@ export function RetentionIntelligence({ customer }: Props) {
           <p className="text-[9px] text-zinc-600">Expiring ≤90d</p>
         </div>
       </div>
+
+      {/* Service Quality Risk — only when intel available */}
+      {intel && (analysis.hasHighComplaint || analysis.hasHighDowntime || analysis.serviceQualityScore !== null) && (
+        <div className={cn(
+          'grid grid-cols-3 gap-2 mb-4 p-3 rounded-xl border',
+          analysis.hasHighComplaint || analysis.hasHighDowntime
+            ? 'bg-orange-500/8 border-orange-500/25'
+            : 'bg-zinc-800/30 border-zinc-800'
+        )}>
+          <div className="text-center">
+            <AlertCircle size={13} className={cn('mx-auto mb-1', analysis.hasHighComplaint ? 'text-orange-400' : 'text-zinc-500')} />
+            <p className="text-sm font-bold text-white">{analysis.complaintCount}</p>
+            <p className="text-[9px] text-zinc-600">Complaints</p>
+          </div>
+          <div className="text-center">
+            <Activity size={13} className={cn('mx-auto mb-1', analysis.hasHighDowntime ? 'text-orange-400' : 'text-zinc-500')} />
+            <p className="text-sm font-bold text-white">{analysis.downtimeHours}h</p>
+            <p className="text-[9px] text-zinc-600">Downtime</p>
+          </div>
+          <div className="text-center">
+            <CheckCircle2 size={13} className="mx-auto mb-1 text-zinc-500" />
+            <p
+              className="text-sm font-bold"
+              style={{
+                color: analysis.serviceQualityScore !== null
+                  ? analysis.serviceQualityScore >= 75 ? COLORS.success
+                  : analysis.serviceQualityScore >= 50 ? COLORS.warning
+                  : COLORS.danger
+                  : '#71717A',
+              }}
+            >
+              {analysis.serviceQualityScore ?? '—'}
+            </p>
+            <p className="text-[9px] text-zinc-600">SQ Score</p>
+          </div>
+        </div>
+      )}
 
       {/* Recommended actions */}
       <p className="text-[10px] font-semibold text-zinc-600 uppercase tracking-wider mb-2.5">Recommended Actions</p>

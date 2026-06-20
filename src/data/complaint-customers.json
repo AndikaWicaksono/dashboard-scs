@@ -1,0 +1,4500 @@
+[
+  {
+    "id": "ccust-001",
+    "customerName": "PT Telemedia Dinamika Sarana",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 138,
+    "rfoTickets": 74,
+    "incidentReports": 14,
+    "notSetTickets": 5,
+    "rfoRate": 53.6,
+    "pgncomCableTickets": 98,
+    "partnerCableTickets": 20,
+    "unknownCableTickets": 20,
+    "totalDowntimeMinutes": 103750,
+    "avgDowntimeMinutes": 798,
+    "maxDowntimeMinutes": 9616,
+    "serviceCodes": [
+      "DPLC03",
+      "EXCH03",
+      "IPTR01",
+      "MIX03"
+    ],
+    "cids": [
+      "0220301180024",
+      "0220302180042",
+      "0220302180051",
+      "0220302190625",
+      "0220303180069",
+      "0220303180071",
+      "0220303180098",
+      "0220303190642",
+      "0220303212190",
+      "0220303212208",
+      "0220303212213",
+      "0220304180126",
+      "0220304180147",
+      "0220304212256",
+      "0220304212257",
+      "0220305190693",
+      "0220306190731",
+      "0220307190752",
+      "0220307190760",
+      "02203072410001",
+      "0220308180375",
+      "0220308201948",
+      "0220310180455",
+      "0220310212459",
+      "0220311190900",
+      "0220311202052",
+      "0220311202068",
+      "0220312170016",
+      "0220312202081",
+      "0220312212504",
+      "0220312229344",
+      "022031225600364",
+      "0220322032597",
+      "0220323089699",
+      "0220323089700",
+      "0220323099769",
+      "0220323099986",
+      "02203231299868",
+      "02203240599979",
+      "02203240899969",
+      "022032410600009",
+      "022032411600047",
+      "022032412600069",
+      "022032505600222",
+      "022032512600358",
+      "0230101190557",
+      "0240111229316",
+      "0240301190557",
+      "02403231299876",
+      "0250301201003",
+      "0250303180086",
+      "0250323079664",
+      "02503231299804",
+      "02503240399937",
+      "025032412600082",
+      "095030525600198",
+      "PTDS.00601",
+      "PTDS.00614",
+      "PTDS.00616",
+      "PTDS.00652",
+      "PTDS.00881",
+      "PTDS.00941",
+      "PTDS.00967",
+      "PTDS.00989",
+      "PTDS.01000",
+      "PTDS.01022",
+      "PTDS.01062",
+      "PTDS.01074",
+      "PTDS.20003",
+      "PTDS.20058"
+    ],
+    "monthlyBreakdown": {
+      "1": 33,
+      "2": 36,
+      "3": 14,
+      "4": 34,
+      "5": 21
+    },
+    "actionCategories": {
+      "splicing": 44,
+      "no_action": 42,
+      "fiber_recovery": 16,
+      "other": 26,
+      "reroute": 8,
+      "monitoring": 1,
+      "restart": 1
+    },
+    "complaintClass": "High"
+  },
+  {
+    "id": "ccust-002",
+    "customerName": "PT Mega Akses Persada",
+    "customerId": "cust-0008",
+    "isInCRM": true,
+    "totalTickets": 86,
+    "rfoTickets": 70,
+    "incidentReports": 6,
+    "notSetTickets": 1,
+    "rfoRate": 81.4,
+    "pgncomCableTickets": 8,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 78,
+    "totalDowntimeMinutes": 59735,
+    "avgDowntimeMinutes": 711,
+    "maxDowntimeMinutes": 31872,
+    "serviceCodes": [
+      "DPLC03",
+      "IPLC01"
+    ],
+    "cids": [
+      "021011225600418",
+      "021011225600419",
+      "021011225600420",
+      "021012512600417",
+      "02203072410005"
+    ],
+    "monthlyBreakdown": {
+      "1": 11,
+      "2": 35,
+      "3": 13,
+      "4": 11,
+      "5": 16
+    },
+    "actionCategories": {
+      "splicing": 37,
+      "reroute": 5,
+      "no_action": 6,
+      "other": 18,
+      "monitoring": 15,
+      "fiber_recovery": 4,
+      "patch_jumper": 1
+    },
+    "complaintClass": "High"
+  },
+  {
+    "id": "ccust-003",
+    "customerName": "Mora Telematika Indonesia",
+    "customerId": "cust-0027",
+    "isInCRM": true,
+    "totalTickets": 72,
+    "rfoTickets": 28,
+    "incidentReports": 28,
+    "notSetTickets": 1,
+    "rfoRate": 38.9,
+    "pgncomCableTickets": 54,
+    "partnerCableTickets": 15,
+    "unknownCableTickets": 3,
+    "totalDowntimeMinutes": 15228,
+    "avgDowntimeMinutes": 218,
+    "maxDowntimeMinutes": 1549,
+    "serviceCodes": [
+      "DPLC03",
+      "IPLC01"
+    ],
+    "cids": [
+      "0110108212383",
+      "0120305239611",
+      "0120307239683",
+      "01203240699990"
+    ],
+    "monthlyBreakdown": {
+      "1": 16,
+      "2": 23,
+      "3": 5,
+      "4": 19,
+      "5": 9
+    },
+    "actionCategories": {
+      "restart": 3,
+      "reroute": 17,
+      "splicing": 17,
+      "no_action": 14,
+      "fiber_recovery": 3,
+      "monitoring": 11,
+      "other": 7
+    },
+    "complaintClass": "High"
+  },
+  {
+    "id": "ccust-004",
+    "customerName": "PGAS TELECOMMUNICATION INTERNATIONAL, PTE LTD",
+    "customerId": "cust-0073",
+    "isInCRM": true,
+    "totalTickets": 53,
+    "rfoTickets": 28,
+    "incidentReports": 12,
+    "notSetTickets": 0,
+    "rfoRate": 52.8,
+    "pgncomCableTickets": 43,
+    "partnerCableTickets": 3,
+    "unknownCableTickets": 7,
+    "totalDowntimeMinutes": 39637,
+    "avgDowntimeMinutes": 777,
+    "maxDowntimeMinutes": 5481,
+    "serviceCodes": [
+      "DPLC03",
+      "IPLC01",
+      "MIX03"
+    ],
+    "cids": [
+      "01101240710000",
+      "0210107212323",
+      "0210107212324",
+      "0210107212325",
+      "0210107212326",
+      "021011025600303",
+      "0220303180060",
+      "0220304190678",
+      "0220307190738",
+      "0250308201946",
+      "0410101212111",
+      "0410102239531",
+      "04101240299917",
+      "04101240810000",
+      "041012411600040",
+      "0420303201180",
+      "0420303201181",
+      "0420303201182",
+      "0420303201183",
+      "0420303201184",
+      "0420303201185",
+      "0450311202044"
+    ],
+    "monthlyBreakdown": {
+      "1": 10,
+      "2": 23,
+      "3": 3,
+      "4": 8,
+      "5": 9
+    },
+    "actionCategories": {
+      "splicing": 19,
+      "other": 8,
+      "no_action": 10,
+      "reroute": 9,
+      "fiber_recovery": 6,
+      "monitoring": 1
+    },
+    "complaintClass": "High"
+  },
+  {
+    "id": "ccust-005",
+    "customerName": "PT Cyberindo Aditama",
+    "customerId": "cust-0009",
+    "isInCRM": true,
+    "totalTickets": 49,
+    "rfoTickets": 16,
+    "incidentReports": 4,
+    "notSetTickets": 0,
+    "rfoRate": 32.7,
+    "pgncomCableTickets": 9,
+    "partnerCableTickets": 27,
+    "unknownCableTickets": 13,
+    "totalDowntimeMinutes": 39381,
+    "avgDowntimeMinutes": 856,
+    "maxDowntimeMinutes": 20356,
+    "serviceCodes": [
+      "DPLC01",
+      "DPLC03"
+    ],
+    "cids": [
+      "0220101239508",
+      "022030326600467",
+      "022032411600049",
+      "022032411600050",
+      "022032411600051",
+      "022032411600053",
+      "PCBN.00896"
+    ],
+    "monthlyBreakdown": {
+      "1": 11,
+      "2": 11,
+      "3": 7,
+      "4": 10,
+      "5": 10
+    },
+    "actionCategories": {
+      "no_action": 28,
+      "splicing": 9,
+      "reroute": 3,
+      "other": 5,
+      "fiber_recovery": 2,
+      "monitoring": 2
+    },
+    "complaintClass": "High"
+  },
+  {
+    "id": "ccust-006",
+    "customerName": "PT Indonesia Comnet Plus",
+    "customerId": "cust-0022",
+    "isInCRM": true,
+    "totalTickets": 43,
+    "rfoTickets": 38,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 88.4,
+    "pgncomCableTickets": 7,
+    "partnerCableTickets": 36,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 11954,
+    "avgDowntimeMinutes": 278,
+    "maxDowntimeMinutes": 1505,
+    "serviceCodes": [
+      "DPLC03",
+      "IPLC01"
+    ],
+    "cids": [
+      "011011025600319",
+      "011012412600068",
+      "011012511600348"
+    ],
+    "monthlyBreakdown": {
+      "1": 16,
+      "2": 17,
+      "3": 3,
+      "4": 4,
+      "5": 3
+    },
+    "actionCategories": {
+      "splicing": 21,
+      "other": 4,
+      "reroute": 11,
+      "no_action": 3,
+      "patch_jumper": 1,
+      "fiber_recovery": 3
+    },
+    "complaintClass": "High"
+  },
+  {
+    "id": "ccust-007",
+    "customerName": "PT Aplikanusa Lintasarta",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 38,
+    "rfoTickets": 19,
+    "incidentReports": 6,
+    "notSetTickets": 1,
+    "rfoRate": 50,
+    "pgncomCableTickets": 18,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 20,
+    "totalDowntimeMinutes": 17129,
+    "avgDowntimeMinutes": 451,
+    "maxDowntimeMinutes": 1813,
+    "serviceCodes": [
+      "DPLC01",
+      "DPLC03",
+      "IPLC01"
+    ],
+    "cids": [
+      "011010824599957",
+      "011010824599985",
+      "011010924599985",
+      "0120103201159",
+      "0120103201174",
+      "0120304212240",
+      "0120323059579",
+      "0120323059580",
+      "0120323069663",
+      "012032411600048"
+    ],
+    "monthlyBreakdown": {
+      "1": 18,
+      "2": 10,
+      "3": 4,
+      "4": 5,
+      "5": 1
+    },
+    "actionCategories": {
+      "splicing": 14,
+      "other": 3,
+      "reroute": 5,
+      "no_action": 12,
+      "fiber_recovery": 4
+    },
+    "complaintClass": "High"
+  },
+  {
+    "id": "ccust-008",
+    "customerName": "PT Dwi Tunggal Putra",
+    "customerId": "cust-0028",
+    "isInCRM": true,
+    "totalTickets": 36,
+    "rfoTickets": 13,
+    "incidentReports": 15,
+    "notSetTickets": 0,
+    "rfoRate": 36.1,
+    "pgncomCableTickets": 28,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 8,
+    "totalDowntimeMinutes": 7970,
+    "avgDowntimeMinutes": 228,
+    "maxDowntimeMinutes": 2695,
+    "serviceCodes": [
+      "DPLC01",
+      "IPLC03"
+    ],
+    "cids": [
+      "0210309212407",
+      "022012510600311"
+    ],
+    "monthlyBreakdown": {
+      "1": 5,
+      "2": 16,
+      "4": 13,
+      "5": 2
+    },
+    "actionCategories": {
+      "splicing": 8,
+      "other": 8,
+      "reroute": 11,
+      "no_action": 5,
+      "fiber_recovery": 2,
+      "unknown": 1,
+      "monitoring": 1
+    },
+    "complaintClass": "High"
+  },
+  {
+    "id": "ccust-009",
+    "customerName": "PT Supra Prima Tama Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 33,
+    "rfoTickets": 17,
+    "incidentReports": 15,
+    "notSetTickets": 0,
+    "rfoRate": 51.5,
+    "pgncomCableTickets": 17,
+    "partnerCableTickets": 12,
+    "unknownCableTickets": 4,
+    "totalDowntimeMinutes": 6520,
+    "avgDowntimeMinutes": 198,
+    "maxDowntimeMinutes": 830,
+    "serviceCodes": [
+      "DPLC03",
+      "IPLC01"
+    ],
+    "cids": [
+      "0210112190912",
+      "0210123019522",
+      "0220302190612",
+      "0220304190666",
+      "0220310202031",
+      "0220310229311",
+      "022031125600342",
+      "022031125600343",
+      "022031125600344",
+      "022031125600345",
+      "022031125600346",
+      "022031125600347",
+      "022032505600218",
+      "022032505600219"
+    ],
+    "monthlyBreakdown": {
+      "1": 5,
+      "2": 12,
+      "3": 3,
+      "4": 9,
+      "5": 4
+    },
+    "actionCategories": {
+      "splicing": 10,
+      "reroute": 9,
+      "other": 9,
+      "patch_jumper": 1,
+      "fiber_recovery": 3,
+      "no_action": 1
+    },
+    "complaintClass": "High"
+  },
+  {
+    "id": "ccust-010",
+    "customerName": "PT Lintas Data Multimedia",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 30,
+    "rfoTickets": 10,
+    "incidentReports": 10,
+    "notSetTickets": 1,
+    "rfoRate": 33.3,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 30,
+    "totalDowntimeMinutes": 24967,
+    "avgDowntimeMinutes": 861,
+    "maxDowntimeMinutes": 17425,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "02203240599980"
+    ],
+    "monthlyBreakdown": {
+      "1": 4,
+      "2": 9,
+      "3": 1,
+      "4": 12,
+      "5": 4
+    },
+    "actionCategories": {
+      "splicing": 7,
+      "no_action": 10,
+      "other": 3,
+      "reroute": 10
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-011",
+    "customerName": "PT Transportasi Gas Indonesia",
+    "customerId": "cust-0053",
+    "isInCRM": true,
+    "totalTickets": 28,
+    "rfoTickets": 20,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 71.4,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 26,
+    "unknownCableTickets": 2,
+    "totalDowntimeMinutes": 17949,
+    "avgDowntimeMinutes": 665,
+    "maxDowntimeMinutes": 3185,
+    "serviceCodes": [
+      "ACCS01",
+      "ACCS03",
+      "DPLC03",
+      "EPLC02"
+    ],
+    "cids": [
+      "0460308239717",
+      "0460308239719",
+      "0460308239721",
+      "0460308239723",
+      "0460308239726",
+      "0460308239731",
+      "0460308239740",
+      "0460308239742",
+      "PTGI.00252",
+      "PTGI.00282",
+      "PTGI.00295"
+    ],
+    "monthlyBreakdown": {
+      "1": 9,
+      "2": 1,
+      "3": 1,
+      "4": 5,
+      "5": 12
+    },
+    "actionCategories": {
+      "other": 7,
+      "splicing": 14,
+      "patch_jumper": 2,
+      "no_action": 5
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-012",
+    "customerName": "Eka Mas Republik",
+    "customerId": "cust-0023",
+    "isInCRM": true,
+    "totalTickets": 28,
+    "rfoTickets": 11,
+    "incidentReports": 11,
+    "notSetTickets": 0,
+    "rfoRate": 39.3,
+    "pgncomCableTickets": 22,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 6,
+    "totalDowntimeMinutes": 16507,
+    "avgDowntimeMinutes": 590,
+    "maxDowntimeMinutes": 4858,
+    "serviceCodes": [
+      "DPLC03",
+      "MIX03"
+    ],
+    "cids": [
+      "0220308229262",
+      "02203082499970",
+      "0220310229290",
+      "0220322119318",
+      "0220322119319",
+      "025030725600253"
+    ],
+    "monthlyBreakdown": {
+      "1": 4,
+      "2": 14,
+      "3": 1,
+      "4": 6,
+      "5": 3
+    },
+    "actionCategories": {
+      "splicing": 12,
+      "reroute": 6,
+      "no_action": 5,
+      "fiber_recovery": 3,
+      "patch_jumper": 1,
+      "other": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-013",
+    "customerName": "PT. Mitra Bestari Prima Solusi",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 27,
+    "rfoTickets": 5,
+    "incidentReports": 5,
+    "notSetTickets": 0,
+    "rfoRate": 18.5,
+    "pgncomCableTickets": 6,
+    "partnerCableTickets": 1,
+    "unknownCableTickets": 20,
+    "totalDowntimeMinutes": 130558,
+    "avgDowntimeMinutes": 4835,
+    "maxDowntimeMinutes": 71146,
+    "serviceCodes": [
+      "DPLC03",
+      "EXCH01",
+      "MIX03"
+    ],
+    "cids": [
+      "022032507600237",
+      "024012507600257",
+      "02503082409970",
+      "1.5203042560014115e+29",
+      "1.5203042560014115e+44",
+      "1.5203241060003416e+59",
+      "1.5203250460013815e+29",
+      "152030425600141",
+      "152032410600034",
+      "152032504600140"
+    ],
+    "monthlyBreakdown": {
+      "1": 5,
+      "2": 10,
+      "3": 3,
+      "4": 7,
+      "5": 2
+    },
+    "actionCategories": {
+      "other": 7,
+      "no_action": 11,
+      "splicing": 6,
+      "reroute": 2,
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-014",
+    "customerName": "PT Speed Network Indonesia",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 22,
+    "rfoTickets": 12,
+    "incidentReports": 2,
+    "notSetTickets": 1,
+    "rfoRate": 54.5,
+    "pgncomCableTickets": 12,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 10,
+    "totalDowntimeMinutes": 5770,
+    "avgDowntimeMinutes": 262,
+    "maxDowntimeMinutes": 750,
+    "serviceCodes": [
+      "DPLC03",
+      "MIX03"
+    ],
+    "cids": [
+      "02203230810000",
+      "022032410600011",
+      "022032501600094",
+      "022032504600142",
+      "025032505600224"
+    ],
+    "monthlyBreakdown": {
+      "1": 5,
+      "2": 7,
+      "3": 3,
+      "4": 3,
+      "5": 4
+    },
+    "actionCategories": {
+      "splicing": 8,
+      "reroute": 4,
+      "no_action": 8,
+      "fiber_recovery": 1,
+      "other": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-015",
+    "customerName": "Java Digital Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 18,
+    "rfoTickets": 9,
+    "incidentReports": 7,
+    "notSetTickets": 0,
+    "rfoRate": 50,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 17,
+    "totalDowntimeMinutes": 1953,
+    "avgDowntimeMinutes": 109,
+    "maxDowntimeMinutes": 461,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "0220321072322",
+      "02203240199877"
+    ],
+    "monthlyBreakdown": {
+      "1": 4,
+      "2": 5,
+      "3": 1,
+      "4": 7,
+      "5": 1
+    },
+    "actionCategories": {
+      "reroute": 8,
+      "other": 3,
+      "splicing": 5,
+      "fiber_recovery": 1,
+      "no_action": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-016",
+    "customerName": "PT Giga Patra Multimedia",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 18,
+    "rfoTickets": 8,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 44.4,
+    "pgncomCableTickets": 18,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 4726,
+    "avgDowntimeMinutes": 278,
+    "maxDowntimeMinutes": 917,
+    "serviceCodes": [
+      "DPLC03",
+      "MIX01"
+    ],
+    "cids": [
+      "0220323069657",
+      "0250123069659"
+    ],
+    "monthlyBreakdown": {
+      "1": 7,
+      "2": 5,
+      "4": 2,
+      "5": 4
+    },
+    "actionCategories": {
+      "no_action": 7,
+      "reroute": 3,
+      "other": 3,
+      "fiber_recovery": 1,
+      "splicing": 4
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-017",
+    "customerName": "PT. PERTAMINA HULU ENERGI OSES",
+    "customerId": "cust-0051",
+    "isInCRM": true,
+    "totalTickets": 18,
+    "rfoTickets": 13,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 72.2,
+    "pgncomCableTickets": 10,
+    "partnerCableTickets": 3,
+    "unknownCableTickets": 5,
+    "totalDowntimeMinutes": 17891,
+    "avgDowntimeMinutes": 994,
+    "maxDowntimeMinutes": 9260,
+    "serviceCodes": [
+      "INCT01",
+      "PTLP01",
+      "PTMP06",
+      "PTPL06",
+      "PTPM01"
+    ],
+    "cids": [
+      "15100109212386",
+      "15100208212379",
+      "15100622089249",
+      "15120604222619",
+      "15160108212380"
+    ],
+    "monthlyBreakdown": {
+      "1": 4,
+      "2": 3,
+      "3": 1,
+      "4": 5,
+      "5": 5
+    },
+    "actionCategories": {
+      "other": 5,
+      "no_action": 4,
+      "splicing": 7,
+      "patch_jumper": 1,
+      "reroute": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-018",
+    "customerName": "Mitra Lintas Multimedia",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 17,
+    "rfoTickets": 10,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 58.8,
+    "pgncomCableTickets": 5,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 12,
+    "totalDowntimeMinutes": 3838,
+    "avgDowntimeMinutes": 256,
+    "maxDowntimeMinutes": 773,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "02150121092387",
+      "0220306239650",
+      "0220321042248",
+      "0220321042249",
+      "0220321062296",
+      "022032509600279"
+    ],
+    "monthlyBreakdown": {
+      "1": 4,
+      "2": 4,
+      "3": 2,
+      "4": 5,
+      "5": 2
+    },
+    "actionCategories": {
+      "reroute": 4,
+      "no_action": 4,
+      "splicing": 7,
+      "fiber_recovery": 2
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-019",
+    "customerName": "Kemenangan Bersama Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 16,
+    "rfoTickets": 12,
+    "incidentReports": 0,
+    "notSetTickets": 1,
+    "rfoRate": 75,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 15,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 8755,
+    "avgDowntimeMinutes": 547,
+    "maxDowntimeMinutes": 2418,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022030725600247",
+      "022032510600287",
+      "022032510600290"
+    ],
+    "monthlyBreakdown": {
+      "1": 4,
+      "2": 4,
+      "3": 4,
+      "4": 1,
+      "5": 3
+    },
+    "actionCategories": {
+      "splicing": 6,
+      "other": 6,
+      "no_action": 4
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-020",
+    "customerName": "PT Kartika Siger Network",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 16,
+    "rfoTickets": 3,
+    "incidentReports": 4,
+    "notSetTickets": 0,
+    "rfoRate": 18.8,
+    "pgncomCableTickets": 16,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 25917,
+    "avgDowntimeMinutes": 1728,
+    "maxDowntimeMinutes": 6423,
+    "serviceCodes": [
+      "IPTR01"
+    ],
+    "cids": [
+      "023012509600281"
+    ],
+    "monthlyBreakdown": {
+      "1": 4,
+      "2": 2,
+      "4": 4,
+      "5": 6
+    },
+    "actionCategories": {
+      "other": 4,
+      "no_action": 9,
+      "splicing": 2,
+      "reroute": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-021",
+    "customerName": "PT . Izzinet Metro Multimedia",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 16,
+    "rfoTickets": 3,
+    "incidentReports": 5,
+    "notSetTickets": 0,
+    "rfoRate": 18.8,
+    "pgncomCableTickets": 16,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 8203,
+    "avgDowntimeMinutes": 513,
+    "maxDowntimeMinutes": 3323,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "02503240599957"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 3,
+      "3": 5,
+      "4": 3,
+      "5": 4
+    },
+    "actionCategories": {
+      "reroute": 2,
+      "other": 6,
+      "splicing": 1,
+      "no_action": 7
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-022",
+    "customerName": "PT. Sekar Solusi Abadi",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 16,
+    "rfoTickets": 4,
+    "incidentReports": 1,
+    "notSetTickets": 1,
+    "rfoRate": 25,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 3,
+    "unknownCableTickets": 13,
+    "totalDowntimeMinutes": 17479,
+    "avgDowntimeMinutes": 1092,
+    "maxDowntimeMinutes": 3929,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022031225600370",
+      "022031225600372",
+      "0220323039560"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 5,
+      "3": 2,
+      "4": 6,
+      "5": 2
+    },
+    "actionCategories": {
+      "no_action": 9,
+      "splicing": 4,
+      "other": 3
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-023",
+    "customerName": "HEXA TELEMATIKA INDONESIA",
+    "customerId": "cust-0027",
+    "isInCRM": true,
+    "totalTickets": 15,
+    "rfoTickets": 3,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 20,
+    "pgncomCableTickets": 10,
+    "partnerCableTickets": 3,
+    "unknownCableTickets": 2,
+    "totalDowntimeMinutes": 8029,
+    "avgDowntimeMinutes": 618,
+    "maxDowntimeMinutes": 2174,
+    "serviceCodes": [
+      "DPLC03",
+      "MIX03"
+    ],
+    "cids": [
+      "022032505600220",
+      "022032508600263",
+      "022032602600456",
+      "155032503600117"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 5,
+      "3": 1,
+      "4": 4,
+      "5": 4
+    },
+    "actionCategories": {
+      "other": 4,
+      "no_action": 8,
+      "splicing": 2,
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-024",
+    "customerName": "PT Trans Hybrid Communication",
+    "customerId": "cust-0019",
+    "isInCRM": true,
+    "totalTickets": 14,
+    "rfoTickets": 5,
+    "incidentReports": 1,
+    "notSetTickets": 1,
+    "rfoRate": 35.7,
+    "pgncomCableTickets": 14,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 9686,
+    "avgDowntimeMinutes": 692,
+    "maxDowntimeMinutes": 5140,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "012032505600163",
+      "012032505600164"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 2,
+      "4": 3,
+      "5": 8
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "splicing": 3,
+      "no_action": 8,
+      "other": 1,
+      "patch_jumper": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-025",
+    "customerName": "PT Djaya Sampoerna Net (DJASANET)",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 14,
+    "rfoTickets": 1,
+    "incidentReports": 4,
+    "notSetTickets": 0,
+    "rfoRate": 7.1,
+    "pgncomCableTickets": 8,
+    "partnerCableTickets": 1,
+    "unknownCableTickets": 5,
+    "totalDowntimeMinutes": 14900,
+    "avgDowntimeMinutes": 1146,
+    "maxDowntimeMinutes": 5379,
+    "serviceCodes": [
+      "DPLC03",
+      "MIX03"
+    ],
+    "cids": [
+      "02203240810012",
+      "022032603600484",
+      "025032601600443"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 3,
+      "3": 3,
+      "4": 6,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 7,
+      "other": 4,
+      "splicing": 1,
+      "fiber_recovery": 2
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-026",
+    "customerName": "Mitra Visioner Pratama",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 13,
+    "rfoTickets": 6,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 46.2,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 1,
+    "unknownCableTickets": 11,
+    "totalDowntimeMinutes": 5466,
+    "avgDowntimeMinutes": 456,
+    "maxDowntimeMinutes": 1697,
+    "serviceCodes": [
+      "DPLC03",
+      "IPLC03",
+      "VASS01"
+    ],
+    "cids": [
+      "0210308212378",
+      "022032412600086",
+      "0270122119336",
+      "22032412600086"
+    ],
+    "monthlyBreakdown": {
+      "1": 6,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 4
+    },
+    "actionCategories": {
+      "reroute": 2,
+      "no_action": 7,
+      "splicing": 3,
+      "other": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-027",
+    "customerName": "PT SINAR TECHNOLOGY JAYA",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 12,
+    "rfoTickets": 7,
+    "incidentReports": 3,
+    "notSetTickets": 0,
+    "rfoRate": 58.3,
+    "pgncomCableTickets": 12,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 2785,
+    "avgDowntimeMinutes": 232,
+    "maxDowntimeMinutes": 1071,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "152032505600216"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 8,
+      "4": 2,
+      "5": 1
+    },
+    "actionCategories": {
+      "reroute": 4,
+      "fiber_recovery": 1,
+      "other": 1,
+      "no_action": 2,
+      "splicing": 4
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-028",
+    "customerName": "PT. TELEKOMUNIKASI INTERNET Indonesia",
+    "customerId": "cust-0029",
+    "isInCRM": true,
+    "totalTickets": 12,
+    "rfoTickets": 6,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 50,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 9,
+    "unknownCableTickets": 3,
+    "totalDowntimeMinutes": 19819,
+    "avgDowntimeMinutes": 1652,
+    "maxDowntimeMinutes": 6747,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "02203072410000",
+      "022030824599959",
+      "02203240599956",
+      "022032410600008",
+      "022032411600037",
+      "022032412600070",
+      "022032412600072"
+    ],
+    "monthlyBreakdown": {
+      "1": 5,
+      "2": 1,
+      "3": 3,
+      "4": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "splicing": 2,
+      "no_action": 4,
+      "unknown": 1,
+      "other": 5
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-029",
+    "customerName": "PT Jalur Data Indonesia",
+    "customerId": "cust-0007",
+    "isInCRM": true,
+    "totalTickets": 11,
+    "rfoTickets": 0,
+    "incidentReports": 6,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 10,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 3835,
+    "avgDowntimeMinutes": 426,
+    "maxDowntimeMinutes": 1652,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "025032505600215"
+    ],
+    "monthlyBreakdown": {
+      "1": 2,
+      "2": 6,
+      "4": 3
+    },
+    "actionCategories": {
+      "splicing": 3,
+      "no_action": 5,
+      "fiber_recovery": 2,
+      "reroute": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-030",
+    "customerName": "PT Perusahaan Gas Negara Tbk (Persero)",
+    "customerId": "cust-0059",
+    "isInCRM": true,
+    "totalTickets": 11,
+    "rfoTickets": 3,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 27.3,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 3,
+    "unknownCableTickets": 8,
+    "totalDowntimeMinutes": 14809,
+    "avgDowntimeMinutes": 1481,
+    "maxDowntimeMinutes": 10020,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "0920312212538",
+      "096030525600202",
+      "1520312202073",
+      "PGND.00071",
+      "PGND.00074",
+      "PGND.00207",
+      "PGNG.00437",
+      "PGNG.01256"
+    ],
+    "monthlyBreakdown": {
+      "1": 3,
+      "2": 5,
+      "4": 3
+    },
+    "actionCategories": {
+      "other": 4,
+      "no_action": 6,
+      "splicing": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-031",
+    "customerName": "PT Ganesha Data Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 11,
+    "rfoTickets": 3,
+    "incidentReports": 4,
+    "notSetTickets": 0,
+    "rfoRate": 27.3,
+    "pgncomCableTickets": 7,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 4,
+    "totalDowntimeMinutes": 4147,
+    "avgDowntimeMinutes": 377,
+    "maxDowntimeMinutes": 894,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "023011025600289",
+      "02503240810013"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 3,
+      "4": 3,
+      "5": 4
+    },
+    "actionCategories": {
+      "other": 4,
+      "reroute": 1,
+      "fiber_recovery": 2,
+      "splicing": 2,
+      "no_action": 2
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-032",
+    "customerName": "Ryza Data Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 10,
+    "rfoTickets": 1,
+    "incidentReports": 3,
+    "notSetTickets": 1,
+    "rfoRate": 10,
+    "pgncomCableTickets": 9,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 5725,
+    "avgDowntimeMinutes": 573,
+    "maxDowntimeMinutes": 2521,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "023012508600267",
+      "025032509600274"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 3,
+      "5": 3
+    },
+    "actionCategories": {
+      "reroute": 3,
+      "no_action": 4,
+      "splicing": 1,
+      "fiber_recovery": 1,
+      "other": 1
+    },
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "ccust-033",
+    "customerName": "PT Indonesia trans Network, Lampung",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 9,
+    "rfoTickets": 8,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 88.9,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 9,
+    "totalDowntimeMinutes": 1556,
+    "avgDowntimeMinutes": 195,
+    "maxDowntimeMinutes": 461,
+    "serviceCodes": [
+      "DPLC01"
+    ],
+    "cids": [
+      "022012411600046"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 4,
+      "4": 2,
+      "5": 2
+    },
+    "actionCategories": {
+      "splicing": 4,
+      "no_action": 1,
+      "fiber_recovery": 1,
+      "reroute": 3
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-034",
+    "customerName": "PT Fiber Akses Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 9,
+    "rfoTickets": 2,
+    "incidentReports": 3,
+    "notSetTickets": 1,
+    "rfoRate": 22.2,
+    "pgncomCableTickets": 9,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 2315,
+    "avgDowntimeMinutes": 257,
+    "maxDowntimeMinutes": 568,
+    "serviceCodes": [
+      "MIX01"
+    ],
+    "cids": [
+      "025032511600349"
+    ],
+    "monthlyBreakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 1,
+      "4": 1,
+      "5": 2
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "splicing": 4,
+      "other": 1,
+      "no_action": 3
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-035",
+    "customerName": "PT. LINTAS JARINGAN TUNGKAL",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 9,
+    "rfoTickets": 0,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 9,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 3432,
+    "avgDowntimeMinutes": 490,
+    "maxDowntimeMinutes": 1176,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "025032509600278",
+      "025032511600338"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 3
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "no_action": 7,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-036",
+    "customerName": "PT MULTIMEDIA DATA SENTRA",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 9,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 11.1,
+    "pgncomCableTickets": 7,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 2,
+    "totalDowntimeMinutes": 10415,
+    "avgDowntimeMinutes": 1157,
+    "maxDowntimeMinutes": 5395,
+    "serviceCodes": [
+      "DPLC03",
+      "MIX03"
+    ],
+    "cids": [
+      "1.5503240399929153e+27",
+      "15203032499934",
+      "15503240399929"
+    ],
+    "monthlyBreakdown": {
+      "2": 1,
+      "3": 2,
+      "4": 6
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "no_action": 5,
+      "other": 2,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-037",
+    "customerName": "PT Sumatra Multimedia Solusi",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 8,
+    "rfoTickets": 7,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 87.5,
+    "pgncomCableTickets": 3,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 5,
+    "totalDowntimeMinutes": 1790,
+    "avgDowntimeMinutes": 224,
+    "maxDowntimeMinutes": 457,
+    "serviceCodes": [
+      "DPLC01",
+      "DPLC03"
+    ],
+    "cids": [
+      "022012411600042",
+      "022032601600439"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 2,
+      "5": 2
+    },
+    "actionCategories": {
+      "splicing": 4,
+      "fiber_recovery": 1,
+      "no_action": 1,
+      "reroute": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-038",
+    "customerName": "PT Merah Putih Telematika",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 8,
+    "rfoTickets": 3,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 37.5,
+    "pgncomCableTickets": 8,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 2235,
+    "avgDowntimeMinutes": 319,
+    "maxDowntimeMinutes": 638,
+    "serviceCodes": [
+      "IPTR01"
+    ],
+    "cids": [
+      "023010625600233"
+    ],
+    "monthlyBreakdown": {
+      "1": 4,
+      "2": 2,
+      "4": 2
+    },
+    "actionCategories": {
+      "splicing": 3,
+      "reroute": 2,
+      "no_action": 2,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-039",
+    "customerName": "PT. Kreatif Data Prima Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 8,
+    "rfoTickets": 0,
+    "incidentReports": 6,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 8,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 2137,
+    "avgDowntimeMinutes": 267,
+    "maxDowntimeMinutes": 952,
+    "serviceCodes": [
+      "IPTR01"
+    ],
+    "cids": [
+      "023010725600252"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 2,
+      "4": 3,
+      "5": 2
+    },
+    "actionCategories": {
+      "splicing": 3,
+      "reroute": 2,
+      "other": 1,
+      "fiber_recovery": 1,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-040",
+    "customerName": "PT Pertamina Hulu Energi ONWJ",
+    "customerId": "cust-0051",
+    "isInCRM": true,
+    "totalTickets": 8,
+    "rfoTickets": 5,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 62.5,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 8,
+    "totalDowntimeMinutes": 8207,
+    "avgDowntimeMinutes": 1026,
+    "maxDowntimeMinutes": 4309,
+    "serviceCodes": [
+      "DPLC03",
+      "PTLP01"
+    ],
+    "cids": [
+      "15100123059600",
+      "Muara Bekasi (MBK)"
+    ],
+    "monthlyBreakdown": {
+      "1": 3,
+      "2": 3,
+      "4": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 3,
+      "restart": 2,
+      "other": 3
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-041",
+    "customerName": "PT Gaisar Teknologi Bersama",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 8,
+    "rfoTickets": 2,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 25,
+    "pgncomCableTickets": 8,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 3857,
+    "avgDowntimeMinutes": 482,
+    "maxDowntimeMinutes": 942,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022031125600331",
+      "022032511600328",
+      "022032511600329"
+    ],
+    "monthlyBreakdown": {
+      "1": 2,
+      "2": 2,
+      "3": 1,
+      "4": 2,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 5,
+      "other": 2,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-042",
+    "customerName": "PT Fajar Media Abadi",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 8,
+    "rfoTickets": 6,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 75,
+    "pgncomCableTickets": 8,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1019,
+    "avgDowntimeMinutes": 127,
+    "maxDowntimeMinutes": 319,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022032507600244"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 3,
+      "3": 1,
+      "4": 1,
+      "5": 2
+    },
+    "actionCategories": {
+      "no_action": 2,
+      "patch_jumper": 1,
+      "reroute": 2,
+      "splicing": 2,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-043",
+    "customerName": "PT Andalan Dinamika Informatika",
+    "customerId": "cust-0032",
+    "isInCRM": true,
+    "totalTickets": 8,
+    "rfoTickets": 3,
+    "incidentReports": 3,
+    "notSetTickets": 0,
+    "rfoRate": 37.5,
+    "pgncomCableTickets": 8,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 3084,
+    "avgDowntimeMinutes": 386,
+    "maxDowntimeMinutes": 1007,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "0220323019456"
+    ],
+    "monthlyBreakdown": {
+      "2": 4,
+      "3": 1,
+      "4": 1,
+      "5": 2
+    },
+    "actionCategories": {
+      "fiber_recovery": 1,
+      "splicing": 3,
+      "no_action": 2,
+      "other": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-044",
+    "customerName": "ALSAVANET GLOBAL MEDIA",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 8,
+    "rfoTickets": 5,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 62.5,
+    "pgncomCableTickets": 8,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 3344,
+    "avgDowntimeMinutes": 418,
+    "maxDowntimeMinutes": 1027,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022032601600424"
+    ],
+    "monthlyBreakdown": {
+      "4": 8
+    },
+    "actionCategories": {
+      "other": 1,
+      "no_action": 2,
+      "splicing": 4,
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-045",
+    "customerName": "SIBAY GLOBAL NETWORK, PT",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 7,
+    "rfoTickets": 1,
+    "incidentReports": 5,
+    "notSetTickets": 0,
+    "rfoRate": 14.3,
+    "pgncomCableTickets": 7,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 8011,
+    "avgDowntimeMinutes": 1335,
+    "maxDowntimeMinutes": 6625,
+    "serviceCodes": [
+      "IPTR01"
+    ],
+    "cids": [
+      "023012510600300"
+    ],
+    "monthlyBreakdown": {
+      "1": 5,
+      "2": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "splicing": 2,
+      "reroute": 2,
+      "other": 2,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-046",
+    "customerName": "PT Tenggara Multimedia Gemilang",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 7,
+    "rfoTickets": 1,
+    "incidentReports": 5,
+    "notSetTickets": 0,
+    "rfoRate": 14.3,
+    "pgncomCableTickets": 7,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1977,
+    "avgDowntimeMinutes": 282,
+    "maxDowntimeMinutes": 584,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "023012508600270",
+      "025032510600297"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 3
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "splicing": 1,
+      "other": 4,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-047",
+    "customerName": "PT Andal Cipramedia Sarana",
+    "customerId": "cust-0043",
+    "isInCRM": true,
+    "totalTickets": 7,
+    "rfoTickets": 4,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 57.1,
+    "pgncomCableTickets": 7,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 3440,
+    "avgDowntimeMinutes": 491,
+    "maxDowntimeMinutes": 1579,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022030725600245",
+      "022030725600246"
+    ],
+    "monthlyBreakdown": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 1
+    },
+    "actionCategories": {
+      "splicing": 3,
+      "other": 1,
+      "reroute": 1,
+      "fiber_recovery": 1,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-048",
+    "customerName": "VESAKHA SECEPAT KILAT",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 7,
+    "rfoTickets": 0,
+    "incidentReports": 3,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 6,
+    "totalDowntimeMinutes": 1248,
+    "avgDowntimeMinutes": 250,
+    "maxDowntimeMinutes": 507,
+    "serviceCodes": [
+      "DPLC03",
+      "IPTR01"
+    ],
+    "cids": [
+      "022032507600243",
+      "023012508600259"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 2,
+      "4": 4
+    },
+    "actionCategories": {
+      "other": 4,
+      "splicing": 1,
+      "no_action": 1,
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-049",
+    "customerName": "PT Digital Komunikasi Lintas Sarana",
+    "customerId": "cust-0013",
+    "isInCRM": true,
+    "totalTickets": 7,
+    "rfoTickets": 0,
+    "incidentReports": 5,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 6,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 6416,
+    "avgDowntimeMinutes": 917,
+    "maxDowntimeMinutes": 4372,
+    "serviceCodes": [
+      "IPLC03"
+    ],
+    "cids": [
+      "011032412600075"
+    ],
+    "monthlyBreakdown": {
+      "2": 5,
+      "4": 2
+    },
+    "actionCategories": {
+      "fiber_recovery": 2,
+      "other": 1,
+      "splicing": 2,
+      "no_action": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-050",
+    "customerName": "PT HACI TELEKOMUNIKASI INDONESIA",
+    "customerId": "cust-0029",
+    "isInCRM": true,
+    "totalTickets": 7,
+    "rfoTickets": 5,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 71.4,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 7,
+    "totalDowntimeMinutes": 1486,
+    "avgDowntimeMinutes": 212,
+    "maxDowntimeMinutes": 440,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022032602600453",
+      "022032602600454",
+      "022032602600458"
+    ],
+    "monthlyBreakdown": {
+      "3": 3,
+      "4": 2,
+      "5": 2
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "splicing": 2,
+      "other": 3,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-051",
+    "customerName": "PT. BATANGHARI BAIK NET",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 6,
+    "rfoTickets": 0,
+    "incidentReports": 2,
+    "notSetTickets": 1,
+    "rfoRate": 0,
+    "pgncomCableTickets": 6,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 3222,
+    "avgDowntimeMinutes": 644,
+    "maxDowntimeMinutes": 1255,
+    "serviceCodes": [
+      "EXCH01"
+    ],
+    "cids": [
+      "024012508600264"
+    ],
+    "monthlyBreakdown": {
+      "1": 3,
+      "2": 3
+    },
+    "actionCategories": {
+      "no_action": 2,
+      "reroute": 1,
+      "other": 2,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-052",
+    "customerName": "PT. TIGA PUTRA PANDAWA",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 6,
+    "rfoTickets": 4,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 66.7,
+    "pgncomCableTickets": 5,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 1885,
+    "avgDowntimeMinutes": 314,
+    "maxDowntimeMinutes": 721,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "0220323079686",
+      "0220323079687"
+    ],
+    "monthlyBreakdown": {
+      "1": 4,
+      "2": 2
+    },
+    "actionCategories": {
+      "splicing": 3,
+      "no_action": 1,
+      "fiber_recovery": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-053",
+    "customerName": "PT. Atmega Telecomindo Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 6,
+    "rfoTickets": 2,
+    "incidentReports": 4,
+    "notSetTickets": 0,
+    "rfoRate": 33.3,
+    "pgncomCableTickets": 6,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1471,
+    "avgDowntimeMinutes": 245,
+    "maxDowntimeMinutes": 585,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "025030824599955"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 2,
+      "4": 1,
+      "5": 2
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "fiber_recovery": 2,
+      "splicing": 2,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-054",
+    "customerName": "PT Rackh Lintas Asia",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 5,
+    "rfoTickets": 3,
+    "incidentReports": 0,
+    "notSetTickets": 1,
+    "rfoRate": 60,
+    "pgncomCableTickets": 4,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 2900,
+    "avgDowntimeMinutes": 580,
+    "maxDowntimeMinutes": 1199,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "02503240399933"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "5": 4
+    },
+    "actionCategories": {
+      "no_action": 2,
+      "splicing": 2,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-055",
+    "customerName": "PT Indonesian Cloud",
+    "customerId": "cust-0004",
+    "isInCRM": true,
+    "totalTickets": 5,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 5,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 4447,
+    "avgDowntimeMinutes": 889,
+    "maxDowntimeMinutes": 1467,
+    "serviceCodes": [
+      "DPLC03",
+      "IPTR01"
+    ],
+    "cids": [
+      "IDCL.00270",
+      "IDCL.00308",
+      "IDCL.01034"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "3": 1,
+      "4": 3
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "no_action": 4
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-056",
+    "customerName": "PT Jakarta Infrastruktur Propertindo",
+    "customerId": "cust-0017",
+    "isInCRM": true,
+    "totalTickets": 5,
+    "rfoTickets": 0,
+    "incidentReports": 5,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 5,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1378,
+    "avgDowntimeMinutes": 276,
+    "maxDowntimeMinutes": 571,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "02503072410000"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 2,
+      "4": 2
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "fiber_recovery": 3,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-057",
+    "customerName": "PT Medialink Intercontinental",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 5,
+    "rfoTickets": 0,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 5,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 5454,
+    "avgDowntimeMinutes": 1091,
+    "maxDowntimeMinutes": 4403,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "025032508600265"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "3": 2,
+      "4": 2
+    },
+    "actionCategories": {
+      "other": 1,
+      "no_action": 3,
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-058",
+    "customerName": "PT. Network Center Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 5,
+    "rfoTickets": 2,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 40,
+    "pgncomCableTickets": 5,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1448,
+    "avgDowntimeMinutes": 290,
+    "maxDowntimeMinutes": 670,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "02503240810000"
+    ],
+    "monthlyBreakdown": {
+      "1": 2,
+      "2": 1,
+      "5": 2
+    },
+    "actionCategories": {
+      "other": 2,
+      "no_action": 1,
+      "splicing": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-059",
+    "customerName": "PT ALAM MEDIA DATA",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 5,
+    "rfoTickets": 1,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 20,
+    "pgncomCableTickets": 5,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1885,
+    "avgDowntimeMinutes": 377,
+    "maxDowntimeMinutes": 641,
+    "serviceCodes": [],
+    "cids": [
+      "022032509600285"
+    ],
+    "monthlyBreakdown": {
+      "1": 2,
+      "2": 1,
+      "4": 2
+    },
+    "actionCategories": {
+      "no_action": 3,
+      "splicing": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-060",
+    "customerName": "PT VARNION TECHNOLOGY SEMESTA",
+    "customerId": "cust-0033",
+    "isInCRM": true,
+    "totalTickets": 5,
+    "rfoTickets": 1,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 20,
+    "pgncomCableTickets": 5,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 640,
+    "avgDowntimeMinutes": 160,
+    "maxDowntimeMinutes": 400,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "0220305239617"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "4": 3,
+      "5": 1
+    },
+    "actionCategories": {
+      "splicing": 1,
+      "reroute": 1,
+      "other": 2,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-061",
+    "customerName": "PT Digital Network Antanusa",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 5,
+    "rfoTickets": 0,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 3,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 2,
+    "totalDowntimeMinutes": 3149,
+    "avgDowntimeMinutes": 630,
+    "maxDowntimeMinutes": 1647,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "​0250306201981"
+    ],
+    "monthlyBreakdown": {
+      "2": 3,
+      "4": 2
+    },
+    "actionCategories": {
+      "other": 3,
+      "fiber_recovery": 1,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-062",
+    "customerName": "PT. Jalur Net Infotek",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 5,
+    "rfoTickets": 5,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 5,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 573,
+    "avgDowntimeMinutes": 115,
+    "maxDowntimeMinutes": 293,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "02503240299915"
+    ],
+    "monthlyBreakdown": {
+      "2": 2,
+      "3": 2,
+      "5": 1
+    },
+    "actionCategories": {
+      "other": 4,
+      "reroute": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-063",
+    "customerName": "PT. JARINGAN SEJAHTERA SELALU",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 5,
+    "rfoTickets": 0,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 3,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 2,
+    "totalDowntimeMinutes": 211,
+    "avgDowntimeMinutes": 42,
+    "maxDowntimeMinutes": 81,
+    "serviceCodes": [
+      "IPTR01",
+      "MIX03"
+    ],
+    "cids": [
+      "02301082410000",
+      "025030625600232"
+    ],
+    "monthlyBreakdown": {
+      "2": 1,
+      "3": 3,
+      "4": 1
+    },
+    "actionCategories": {
+      "other": 4,
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-064",
+    "customerName": "Integra Kreasitama Solusindo",
+    "customerId": "cust-0031",
+    "isInCRM": true,
+    "totalTickets": 5,
+    "rfoTickets": 0,
+    "incidentReports": 4,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 5,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1148,
+    "avgDowntimeMinutes": 230,
+    "maxDowntimeMinutes": 540,
+    "serviceCodes": [
+      "IPTR01"
+    ],
+    "cids": [
+      "023011224600066"
+    ],
+    "monthlyBreakdown": {
+      "2": 1,
+      "3": 2,
+      "4": 2
+    },
+    "actionCategories": {
+      "no_action": 1,
+      "other": 2,
+      "reroute": 1,
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-065",
+    "customerName": "PT Telekomunikasi Indonesia",
+    "customerId": "cust-0029",
+    "isInCRM": true,
+    "totalTickets": 4,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 25,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 3,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 462,
+    "avgDowntimeMinutes": 231,
+    "maxDowntimeMinutes": 418,
+    "serviceCodes": [
+      "ACCS03",
+      "DPLC03"
+    ],
+    "cids": [
+      "032030325600122",
+      "036030325600120"
+    ],
+    "monthlyBreakdown": {
+      "1": 2,
+      "5": 2
+    },
+    "actionCategories": {
+      "no_action": 3,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-066",
+    "customerName": "Pertagas IP Phone",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 4,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 4,
+    "totalDowntimeMinutes": 50278,
+    "avgDowntimeMinutes": 12570,
+    "maxDowntimeMinutes": 31466,
+    "serviceCodes": [],
+    "cids": [],
+    "monthlyBreakdown": {
+      "1": 4
+    },
+    "actionCategories": {
+      "no_action": 1,
+      "other": 2,
+      "restart": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-067",
+    "customerName": "PT Gelam Net Solusi",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 4,
+    "rfoTickets": 0,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 4,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 8757,
+    "avgDowntimeMinutes": 2189,
+    "maxDowntimeMinutes": 7098,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "025032412600077"
+    ],
+    "monthlyBreakdown": {
+      "1": 3,
+      "2": 1
+    },
+    "actionCategories": {
+      "no_action": 3,
+      "reroute": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-068",
+    "customerName": "PT Bali Towerindo Sentra, Tbk",
+    "customerId": "cust-0018",
+    "isInCRM": true,
+    "totalTickets": 4,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 3,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 9151,
+    "avgDowntimeMinutes": 2288,
+    "maxDowntimeMinutes": 8290,
+    "serviceCodes": [
+      "IPLC03",
+      "IPTR01"
+    ],
+    "cids": [
+      "015010125600098",
+      "021032503600123"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "4": 2,
+      "5": 1
+    },
+    "actionCategories": {
+      "other": 2,
+      "no_action": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-069",
+    "customerName": "PT BAHAR MITRA NET",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 4,
+    "rfoTickets": 1,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 25,
+    "pgncomCableTickets": 4,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 3361,
+    "avgDowntimeMinutes": 840,
+    "maxDowntimeMinutes": 1706,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "15503240699996"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "3": 1,
+      "4": 2
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "no_action": 2,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-070",
+    "customerName": "PT BAKUNG JAYA NETWORK",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 4,
+    "rfoTickets": 0,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 4,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1815,
+    "avgDowntimeMinutes": 454,
+    "maxDowntimeMinutes": 856,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "02503240299920"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 2,
+      "3": 1
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "other": 1,
+      "no_action": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-071",
+    "customerName": "PT Nusantara Regas",
+    "customerId": "cust-0052",
+    "isInCRM": true,
+    "totalTickets": 4,
+    "rfoTickets": 2,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 50,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 4,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 4829,
+    "avgDowntimeMinutes": 1610,
+    "maxDowntimeMinutes": 2906,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "0420309180430",
+      "PGNR.01065",
+      "​0420309212417"
+    ],
+    "monthlyBreakdown": {
+      "1": 2,
+      "3": 2
+    },
+    "actionCategories": {
+      "other": 3,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-072",
+    "customerName": "PT Digital Omni Telekomunikasi",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 4,
+    "rfoTickets": 3,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 75,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 4,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 5079,
+    "avgDowntimeMinutes": 1270,
+    "maxDowntimeMinutes": 3623,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022032507600240",
+      "022032507600251"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "3": 1,
+      "4": 2
+    },
+    "actionCategories": {
+      "other": 3,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-073",
+    "customerName": "PT Chandra Asri Petrochemical Tbk",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 4,
+    "rfoTickets": 3,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 75,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 3,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 2180,
+    "avgDowntimeMinutes": 545,
+    "maxDowntimeMinutes": 1186,
+    "serviceCodes": [
+      "ACCS03"
+    ],
+    "cids": [
+      "1.5603091804181561e+27",
+      "CHRI.01035"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "splicing": 1,
+      "no_action": 1,
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-074",
+    "customerName": "Pertamina Gas",
+    "customerId": "cust-0047",
+    "isInCRM": true,
+    "totalTickets": 4,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 4,
+    "totalDowntimeMinutes": 72188,
+    "avgDowntimeMinutes": 18047,
+    "maxDowntimeMinutes": 34609,
+    "serviceCodes": [],
+    "cids": [],
+    "monthlyBreakdown": {
+      "1": 1,
+      "4": 2,
+      "5": 1
+    },
+    "actionCategories": {
+      "other": 4
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-075",
+    "customerName": "PT LOTTE DATA COMMUNICATION INDONESIA",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 4,
+    "rfoTickets": 3,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 75,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 4,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 759,
+    "avgDowntimeMinutes": 190,
+    "maxDowntimeMinutes": 305,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "04203231299866"
+    ],
+    "monthlyBreakdown": {
+      "2": 1,
+      "3": 1,
+      "5": 2
+    },
+    "actionCategories": {
+      "reroute": 2,
+      "other": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-076",
+    "customerName": "PT. INFOTAMA LINTAS GLOBAL",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 4,
+    "rfoTickets": 1,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 25,
+    "pgncomCableTickets": 4,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1239,
+    "avgDowntimeMinutes": 310,
+    "maxDowntimeMinutes": 958,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "0220323029546",
+      "022032410600007"
+    ],
+    "monthlyBreakdown": {
+      "2": 1,
+      "4": 3
+    },
+    "actionCategories": {
+      "splicing": 2,
+      "fiber_recovery": 1,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-077",
+    "customerName": "PT Kalimantan Jawa Gas",
+    "customerId": "cust-0058",
+    "isInCRM": true,
+    "totalTickets": 4,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 4,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 11262,
+    "avgDowntimeMinutes": 2816,
+    "maxDowntimeMinutes": 4189,
+    "serviceCodes": [
+      "DPLC02"
+    ],
+    "cids": [
+      "PKJG.00875"
+    ],
+    "monthlyBreakdown": {
+      "3": 1,
+      "5": 3
+    },
+    "actionCategories": {
+      "other": 4
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-078",
+    "customerName": "PT. INHQI MEDIA INFOTEK",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 3,
+    "rfoTickets": 2,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 66.7,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 2,
+    "totalDowntimeMinutes": 246,
+    "avgDowntimeMinutes": 82,
+    "maxDowntimeMinutes": 139,
+    "serviceCodes": [
+      "DPLC03",
+      "MIX03"
+    ],
+    "cids": [
+      "023010825600262",
+      "025032410599999"
+    ],
+    "monthlyBreakdown": {
+      "1": 2,
+      "4": 1
+    },
+    "actionCategories": {
+      "splicing": 2,
+      "reroute": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-079",
+    "customerName": "PT IFORTE SOLUSI INFOTEK",
+    "customerId": "cust-0034",
+    "isInCRM": true,
+    "totalTickets": 3,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 33.3,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 2,
+    "totalDowntimeMinutes": 1280,
+    "avgDowntimeMinutes": 427,
+    "maxDowntimeMinutes": 1094,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "02203032499940",
+      "0220308239711",
+      "0220308239712"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "other": 1,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-080",
+    "customerName": "PT INTI BANGUN SEJAHTERA",
+    "customerId": "cust-0036",
+    "isInCRM": true,
+    "totalTickets": 3,
+    "rfoTickets": 2,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 66.7,
+    "pgncomCableTickets": 3,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1931,
+    "avgDowntimeMinutes": 644,
+    "maxDowntimeMinutes": 958,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "03203112399773"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 1,
+      "splicing": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-081",
+    "customerName": "PT Media Sarana Data",
+    "customerId": "cust-0012",
+    "isInCRM": true,
+    "totalTickets": 3,
+    "rfoTickets": 0,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 3,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1244,
+    "avgDowntimeMinutes": 415,
+    "maxDowntimeMinutes": 631,
+    "serviceCodes": [
+      "MIX01"
+    ],
+    "cids": [
+      "0250101190596",
+      "0250101190597",
+      "​0250101190595"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 2
+    },
+    "actionCategories": {
+      "other": 1,
+      "no_action": 1,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-082",
+    "customerName": "PT. Jaringan Teknologi Sejahtera",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 3,
+    "rfoTickets": 1,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 33.3,
+    "pgncomCableTickets": 3,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 205,
+    "avgDowntimeMinutes": 68,
+    "maxDowntimeMinutes": 104,
+    "serviceCodes": [],
+    "cids": [
+      "025032509600272"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "3": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "other": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-083",
+    "customerName": "PT. ACEH DIGITAL FENAM",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 3,
+    "rfoTickets": 3,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 2,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 2776,
+    "avgDowntimeMinutes": 925,
+    "maxDowntimeMinutes": 1821,
+    "serviceCodes": [
+      "DPLC03",
+      "MIX03"
+    ],
+    "cids": [
+      "02203032499936",
+      "022032410599994",
+      "​02503240299921"
+    ],
+    "monthlyBreakdown": {
+      "1": 3
+    },
+    "actionCategories": {
+      "splicing": 3
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-084",
+    "customerName": "PT SAMUDERA KILAT INDONESIA",
+    "customerId": "cust-0005",
+    "isInCRM": true,
+    "totalTickets": 3,
+    "rfoTickets": 3,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 80,
+    "avgDowntimeMinutes": 27,
+    "maxDowntimeMinutes": 51,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022031025600311"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "3": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "other": 1,
+      "monitoring": 1,
+      "reroute": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-085",
+    "customerName": "PT JARINGAN INTERNET NUSANTARA",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 3,
+    "rfoTickets": 0,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 3,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1007,
+    "avgDowntimeMinutes": 336,
+    "maxDowntimeMinutes": 461,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022032511600327"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 2,
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-086",
+    "customerName": "PT ADI SANGGORO",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 3,
+    "rfoTickets": 3,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 3,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1946,
+    "avgDowntimeMinutes": 649,
+    "maxDowntimeMinutes": 1052,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "02203231199778"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "3": 2
+    },
+    "actionCategories": {
+      "splicing": 3
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-087",
+    "customerName": "PT Hanasta Dakara",
+    "customerId": "cust-0001",
+    "isInCRM": true,
+    "totalTickets": 3,
+    "rfoTickets": 2,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 66.7,
+    "pgncomCableTickets": 3,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1031,
+    "avgDowntimeMinutes": 344,
+    "maxDowntimeMinutes": 540,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "0220304180149"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "3": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "no_action": 1,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-088",
+    "customerName": "PT TANGARA MITRAKOM",
+    "customerId": "cust-0030",
+    "isInCRM": true,
+    "totalTickets": 3,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 3,
+    "totalDowntimeMinutes": 1194,
+    "avgDowntimeMinutes": 398,
+    "maxDowntimeMinutes": 634,
+    "serviceCodes": [
+      "VASS06"
+    ],
+    "cids": [
+      "0260309239983",
+      "0280209239984"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "no_action": 2,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-089",
+    "customerName": "PT Jelajah Data Semesta",
+    "customerId": "cust-0015",
+    "isInCRM": true,
+    "totalTickets": 3,
+    "rfoTickets": 0,
+    "incidentReports": 2,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 2,
+    "totalDowntimeMinutes": 758,
+    "avgDowntimeMinutes": 253,
+    "maxDowntimeMinutes": 461,
+    "serviceCodes": [
+      "MIX01"
+    ],
+    "cids": [
+      "025010924599963"
+    ],
+    "monthlyBreakdown": {
+      "2": 1,
+      "4": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "fiber_recovery": 2,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-090",
+    "customerName": "PT Sky Base Technology Digital",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 3,
+    "rfoTickets": 3,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 3,
+    "totalDowntimeMinutes": 139,
+    "avgDowntimeMinutes": 46,
+    "maxDowntimeMinutes": 90,
+    "serviceCodes": [
+      "IPTR01"
+    ],
+    "cids": [
+      "023012601600425"
+    ],
+    "monthlyBreakdown": {
+      "4": 1,
+      "5": 2
+    },
+    "actionCategories": {
+      "other": 2,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-091",
+    "customerName": "PT SOLNET INDONESIA",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 3438,
+    "avgDowntimeMinutes": 1719,
+    "maxDowntimeMinutes": 3334,
+    "serviceCodes": [
+      "DPLC01",
+      "IPLC03"
+    ],
+    "cids": [
+      "01103072410000",
+      "011501231299791"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-092",
+    "customerName": "CV. Total Solusi Teknologi",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 838,
+    "avgDowntimeMinutes": 419,
+    "maxDowntimeMinutes": 734,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "155032501600088"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "2": 1
+    },
+    "actionCategories": {
+      "reroute": 1,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-093",
+    "customerName": "PT MEDIA KERINCI NETWORK",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 1,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 1546,
+    "avgDowntimeMinutes": 773,
+    "maxDowntimeMinutes": 1501,
+    "serviceCodes": [
+      "MIX01"
+    ],
+    "cids": [
+      "155031024600020"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "no_action": 1,
+      "unknown": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-094",
+    "customerName": "PT Trik Media Data",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 50,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 147,
+    "avgDowntimeMinutes": 74,
+    "maxDowntimeMinutes": 95,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022032506600234",
+      "022032511600324"
+    ],
+    "monthlyBreakdown": {
+      "1": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "other": 1,
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-095",
+    "customerName": "JADESTONE",
+    "customerId": "cust-0041",
+    "isInCRM": true,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 1226,
+    "avgDowntimeMinutes": 613,
+    "maxDowntimeMinutes": 753,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "1.5203102460001014e+28"
+    ],
+    "monthlyBreakdown": {
+      "2": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 1,
+      "unknown": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-096",
+    "customerName": "PT Bank Tabungan Pensiun Nasional, Tbk",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 2117,
+    "avgDowntimeMinutes": 1059,
+    "maxDowntimeMinutes": 1597,
+    "serviceCodes": [
+      "IPTR01"
+    ],
+    "cids": [
+      "BTPN.00942"
+    ],
+    "monthlyBreakdown": {
+      "2": 2
+    },
+    "actionCategories": {
+      "no_action": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-097",
+    "customerName": "PT INDO TUNGKAL NET",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 50,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 974,
+    "avgDowntimeMinutes": 487,
+    "maxDowntimeMinutes": 884,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "1550322129380"
+    ],
+    "monthlyBreakdown": {
+      "2": 2
+    },
+    "actionCategories": {
+      "reroute": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-098",
+    "customerName": "PT. Seamless Pipe Indonesia Jaya (Tenaris SPIJ)",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 50,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 2,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 9971,
+    "avgDowntimeMinutes": 4986,
+    "maxDowntimeMinutes": 9876,
+    "serviceCodes": [
+      "ACCS03"
+    ],
+    "cids": [
+      "046031125600340"
+    ],
+    "monthlyBreakdown": {
+      "2": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "no_action": 1,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-099",
+    "customerName": "PT ARTA TELETAMA TEKNOLOGI",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 50,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 359,
+    "avgDowntimeMinutes": 180,
+    "maxDowntimeMinutes": 284,
+    "serviceCodes": [],
+    "cids": [
+      "022032509600277"
+    ],
+    "monthlyBreakdown": {
+      "2": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "no_action": 1,
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-100",
+    "customerName": "PT PGN LNG Indonesia",
+    "customerId": "cust-0057",
+    "isInCRM": true,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 2775,
+    "avgDowntimeMinutes": 1388,
+    "maxDowntimeMinutes": 2592,
+    "serviceCodes": [
+      "ACCS03",
+      "DPLC03"
+    ],
+    "cids": [
+      "0880222072625",
+      "PLNG.00395"
+    ],
+    "monthlyBreakdown": {
+      "2": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 1,
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-101",
+    "customerName": "JAVA INTERNET SOLUTION",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1457,
+    "avgDowntimeMinutes": 729,
+    "maxDowntimeMinutes": 1297,
+    "serviceCodes": [
+      "IPTR01"
+    ],
+    "cids": [
+      "023012510600296"
+    ],
+    "monthlyBreakdown": {
+      "3": 1,
+      "4": 1
+    },
+    "actionCategories": {
+      "other": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-102",
+    "customerName": "PT Indo Internet",
+    "customerId": "cust-0024",
+    "isInCRM": true,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 1,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 1,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 3644,
+    "avgDowntimeMinutes": 1822,
+    "maxDowntimeMinutes": 1910,
+    "serviceCodes": [
+      "DPLC03",
+      "IPLC03"
+    ],
+    "cids": [
+      "INDO.00312",
+      "INDO.00399"
+    ],
+    "monthlyBreakdown": {
+      "3": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-103",
+    "customerName": "PT Visioner Maju Bersama",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 2373,
+    "avgDowntimeMinutes": 1187,
+    "maxDowntimeMinutes": 2340,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "02203240720001"
+    ],
+    "monthlyBreakdown": {
+      "3": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-104",
+    "customerName": "Jaringan Keluarga Bersama",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1304,
+    "avgDowntimeMinutes": 652,
+    "maxDowntimeMinutes": 1088,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "0220312229346"
+    ],
+    "monthlyBreakdown": {
+      "3": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-105",
+    "customerName": "PT Awan Data Indonesia",
+    "customerId": "cust-0007",
+    "isInCRM": true,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 1105,
+    "avgDowntimeMinutes": 553,
+    "maxDowntimeMinutes": 707,
+    "serviceCodes": [
+      "IPTR01"
+    ],
+    "cids": [
+      "023011224600063"
+    ],
+    "monthlyBreakdown": {
+      "4": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-106",
+    "customerName": "PT Insan Sarana Telematika",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 2,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 2,
+    "totalDowntimeMinutes": 680,
+    "avgDowntimeMinutes": 340,
+    "maxDowntimeMinutes": 444,
+    "serviceCodes": [
+      "IPLC01"
+    ],
+    "cids": [
+      "Belum Ada CID"
+    ],
+    "monthlyBreakdown": {
+      "4": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "other": 1,
+      "reroute": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-107",
+    "customerName": "PT Cyber Satria Indonesia",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 1020,
+    "avgDowntimeMinutes": 510,
+    "maxDowntimeMinutes": 963,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "023012510600288"
+    ],
+    "monthlyBreakdown": {
+      "4": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-108",
+    "customerName": "PT Chakap Infrastruktur Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 2,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 2,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 764,
+    "avgDowntimeMinutes": 382,
+    "maxDowntimeMinutes": 722,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022030325600133",
+      "022032503600131"
+    ],
+    "monthlyBreakdown": {
+      "4": 1,
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 2
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-109",
+    "customerName": "ARAZ INTI LINE",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 131,
+    "avgDowntimeMinutes": 131,
+    "maxDowntimeMinutes": 131,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "02203240299923"
+    ],
+    "monthlyBreakdown": {
+      "1": 1
+    },
+    "actionCategories": {
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-110",
+    "customerName": "PT Exa Telekomunikasi Nusantara",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 10212,
+    "avgDowntimeMinutes": 10212,
+    "maxDowntimeMinutes": 10212,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022032601600422"
+    ],
+    "monthlyBreakdown": {
+      "1": 1
+    },
+    "actionCategories": {
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-111",
+    "customerName": "PT GADING BHAKTI UTAMA",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 788,
+    "avgDowntimeMinutes": 788,
+    "maxDowntimeMinutes": 788,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "152032410599993"
+    ],
+    "monthlyBreakdown": {
+      "1": 1
+    },
+    "actionCategories": {
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-112",
+    "customerName": "Rackh Lintas Asia",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 766,
+    "avgDowntimeMinutes": 766,
+    "maxDowntimeMinutes": 766,
+    "serviceCodes": [],
+    "cids": [],
+    "monthlyBreakdown": {
+      "2": 1
+    },
+    "actionCategories": {
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-113",
+    "customerName": "PT. HYDRIL INDONESIA ( TenarisHydril Batam )",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 15347,
+    "avgDowntimeMinutes": 15347,
+    "maxDowntimeMinutes": 15347,
+    "serviceCodes": [
+      "ACCS03"
+    ],
+    "cids": [
+      "156032601600438"
+    ],
+    "monthlyBreakdown": {
+      "2": 1
+    },
+    "actionCategories": {
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-114",
+    "customerName": "PT Telematika Media Solusi",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 878,
+    "avgDowntimeMinutes": 878,
+    "maxDowntimeMinutes": 878,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "025032410600001"
+    ],
+    "monthlyBreakdown": {
+      "2": 1
+    },
+    "actionCategories": {
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-115",
+    "customerName": "PT Pandeglang Akses Semesta",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 461,
+    "avgDowntimeMinutes": 461,
+    "maxDowntimeMinutes": 461,
+    "serviceCodes": [],
+    "cids": [],
+    "monthlyBreakdown": {
+      "2": 1
+    },
+    "actionCategories": {
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-116",
+    "customerName": "PT MAHAWIRA NUSANTARA GRUP",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 461,
+    "avgDowntimeMinutes": 461,
+    "maxDowntimeMinutes": 461,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022032505600153"
+    ],
+    "monthlyBreakdown": {
+      "2": 1
+    },
+    "actionCategories": {
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-117",
+    "customerName": "PT Indosat Tbk,",
+    "customerId": "cust-0025",
+    "isInCRM": true,
+    "totalTickets": 1,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 1,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 100,
+    "avgDowntimeMinutes": 100,
+    "maxDowntimeMinutes": 100,
+    "serviceCodes": [
+      "ACCS03"
+    ],
+    "cids": [
+      "012031024600030",
+      "016031024600028"
+    ],
+    "monthlyBreakdown": {
+      "4": 1
+    },
+    "actionCategories": {
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-118",
+    "customerName": "Mitra Media Data",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 284,
+    "avgDowntimeMinutes": 284,
+    "maxDowntimeMinutes": 284,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "022032507600256"
+    ],
+    "monthlyBreakdown": {
+      "4": 1
+    },
+    "actionCategories": {
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-119",
+    "customerName": "SANAK CYBER CONNECTIVITY, PT",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 28,
+    "avgDowntimeMinutes": 28,
+    "maxDowntimeMinutes": 28,
+    "serviceCodes": [
+      "IPTR01"
+    ],
+    "cids": [
+      "093012509600284"
+    ],
+    "monthlyBreakdown": {
+      "4": 1
+    },
+    "actionCategories": {
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-120",
+    "customerName": "CV. Softnetindo",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 1,
+    "totalDowntimeMinutes": 6,
+    "avgDowntimeMinutes": 6,
+    "maxDowntimeMinutes": 6,
+    "serviceCodes": [],
+    "cids": [],
+    "monthlyBreakdown": {
+      "4": 1
+    },
+    "actionCategories": {
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-121",
+    "customerName": "PT Arthatama Adhiprima Persada (Indocyber)",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 1,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 190,
+    "avgDowntimeMinutes": 190,
+    "maxDowntimeMinutes": 190,
+    "serviceCodes": [
+      "DPLC03"
+    ],
+    "cids": [
+      "0220301239474"
+    ],
+    "monthlyBreakdown": {
+      "4": 1
+    },
+    "actionCategories": {
+      "fiber_recovery": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-122",
+    "customerName": "PT Filltech Antar Nusa",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 853,
+    "avgDowntimeMinutes": 853,
+    "maxDowntimeMinutes": 853,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "02503231199777"
+    ],
+    "monthlyBreakdown": {
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-123",
+    "customerName": "PT. Chandra Asri Pacific Tbk",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 270,
+    "avgDowntimeMinutes": 270,
+    "maxDowntimeMinutes": 270,
+    "serviceCodes": [
+      "ACCS03"
+    ],
+    "cids": [
+      "046032511600356",
+      "1560309180418",
+      "156031224600081",
+      "CHRI.00995"
+    ],
+    "monthlyBreakdown": {
+      "5": 1
+    },
+    "actionCategories": {
+      "other": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-124",
+    "customerName": "INDOSAT SINGAPORE PTE LTD",
+    "customerId": "cust-0026",
+    "isInCRM": true,
+    "totalTickets": 1,
+    "rfoTickets": 1,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 100,
+    "pgncomCableTickets": 0,
+    "partnerCableTickets": 1,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 216,
+    "avgDowntimeMinutes": 216,
+    "maxDowntimeMinutes": 216,
+    "serviceCodes": [
+      "DPLC01"
+    ],
+    "cids": [
+      "0220106212318"
+    ],
+    "monthlyBreakdown": {
+      "5": 1
+    },
+    "actionCategories": {
+      "splicing": 1
+    },
+    "complaintClass": "Low"
+  },
+  {
+    "id": "ccust-125",
+    "customerName": "PT Aneka Teguh Jaya",
+    "customerId": null,
+    "isInCRM": false,
+    "totalTickets": 1,
+    "rfoTickets": 0,
+    "incidentReports": 0,
+    "notSetTickets": 0,
+    "rfoRate": 0,
+    "pgncomCableTickets": 1,
+    "partnerCableTickets": 0,
+    "unknownCableTickets": 0,
+    "totalDowntimeMinutes": 489,
+    "avgDowntimeMinutes": 489,
+    "maxDowntimeMinutes": 489,
+    "serviceCodes": [
+      "MIX03"
+    ],
+    "cids": [
+      "1550321042259"
+    ],
+    "monthlyBreakdown": {
+      "5": 1
+    },
+    "actionCategories": {
+      "no_action": 1
+    },
+    "complaintClass": "Low"
+  }
+]

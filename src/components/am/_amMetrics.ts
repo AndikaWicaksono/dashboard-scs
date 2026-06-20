@@ -1,4 +1,4 @@
-import { accountManagers, customers, contracts, crossSellTargets, industryName } from '@/data'
+import { accountManagers, customers, contracts, crossSellTargets, industryName, intelligenceIndex } from '@/data'
 
 const NOW = new Date('2026-06-17')
 
@@ -41,12 +41,15 @@ export interface AMMetrics {
   warningCount: number
   criticalHealthCount: number
   topIndustries: { name: string; count: number }[]
+  avgUnifiedHealthScore: number
+  avgServiceQualityScore: number
   scorecard: {
     revScore: number
     healthScore: number
     renewalScore: number
     winRateScore: number
     crossSellScore: number
+    serviceQualityScore: number
     finalScore: number
     tier: 'Elite' | 'Strong' | 'Developing' | 'Attention Required'
   }
@@ -64,6 +67,14 @@ export const AM_METRICS: AMMetrics[] = accountManagers
 
     const avgHealth = amCustomers.length > 0
       ? Math.round(amCustomers.reduce((s, c) => s + c.healthScore, 0) / amCustomers.length)
+      : 0
+
+    const amIntelligence = amCustomers.map(c => intelligenceIndex.get(c.id)).filter(Boolean)
+    const avgUnifiedHealthScore = amIntelligence.length > 0
+      ? Math.round(amIntelligence.reduce((s, i) => s + i!.scores.unifiedHealthScore, 0) / amIntelligence.length)
+      : avgHealth
+    const avgServiceQualityScore = amIntelligence.length > 0
+      ? Math.round(amIntelligence.reduce((s, i) => s + i!.scores.serviceQualityScore, 0) / amIntelligence.length)
       : 0
 
     const criticalCount = amCustomers.filter(c => c.riskLevel === 'Critical').length
@@ -106,12 +117,14 @@ export const AM_METRICS: AMMetrics[] = accountManagers
       : 100
     const winRateScore = DIV_WIN_RATE[am.divisionId] ?? 70
     const crossSellScore = Math.min(100, amCustomers.length > 0 ? (amCrossSell.length / amCustomers.length) * 100 : 0)
+    // 25% Revenue + 20% Health (unified) + 20% Renewal + 15% Win Rate + 10% Cross-Sell + 10% Service Quality
     const finalScore = Math.round(
-      0.30 * revScore +
-      0.25 * avgHealth +
+      0.25 * revScore +
+      0.20 * avgUnifiedHealthScore +
       0.20 * renewalScore +
       0.15 * winRateScore +
-      0.10 * crossSellScore
+      0.10 * crossSellScore +
+      0.10 * avgServiceQualityScore
     )
     const tier: AMMetrics['scorecard']['tier'] =
       finalScore >= 80 ? 'Elite' : finalScore >= 60 ? 'Strong' : finalScore >= 40 ? 'Developing' : 'Attention Required'
@@ -128,10 +141,13 @@ export const AM_METRICS: AMMetrics[] = accountManagers
       expiringIn90: countExpiring(90), expiringIn180: countExpiring(180),
       expiringMRC30: mrcExpiring(30), expiringMRC90: mrcExpiring(90),
       excellentCount, goodCount, warningCount, criticalHealthCount, topIndustries,
+      avgUnifiedHealthScore, avgServiceQualityScore,
       scorecard: {
-        revScore: Math.round(revScore), healthScore: avgHealth,
+        revScore: Math.round(revScore), healthScore: avgUnifiedHealthScore,
         renewalScore: Math.round(renewalScore), winRateScore,
-        crossSellScore: Math.round(crossSellScore), finalScore, tier,
+        crossSellScore: Math.round(crossSellScore),
+        serviceQualityScore: avgServiceQualityScore,
+        finalScore, tier,
       },
     }
   })

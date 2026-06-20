@@ -1,0 +1,149 @@
+[
+  {
+    "id": "tech-001",
+    "name": "Haqqi Ilmaniar",
+    "role": "NOC Engineer",
+    "ticketsSubmitted": 451,
+    "ticketsClosed": 408,
+    "submitterShare": 34.6,
+    "closerShare": 31.3,
+    "monthlyActivity": {
+      "1": {
+        "submitted": 112,
+        "closed": 136
+      },
+      "2": {
+        "submitted": 160,
+        "closed": 70
+      },
+      "3": {
+        "submitted": 26,
+        "closed": 40
+      },
+      "4": {
+        "submitted": 90,
+        "closed": 85
+      },
+      "5": {
+        "submitted": 63,
+        "closed": 77
+      }
+    }
+  },
+  {
+    "id": "tech-002",
+    "name": "AHMAD FACHRURROZI",
+    "role": "NOC Engineer",
+    "ticketsSubmitted": 295,
+    "ticketsClosed": 286,
+    "submitterShare": 22.7,
+    "closerShare": 22,
+    "monthlyActivity": {
+      "1": {
+        "submitted": 57,
+        "closed": 48
+      },
+      "2": {
+        "submitted": 92,
+        "closed": 122
+      },
+      "3": {
+        "submitted": 20,
+        "closed": 22
+      },
+      "4": {
+        "submitted": 80,
+        "closed": 68
+      },
+      "5": {
+        "submitted": 46,
+        "closed": 26
+      }
+    }
+  },
+  {
+    "id": "tech-003",
+    "name": "ANGGA SAPUTRA",
+    "role": "NOC Engineer",
+    "ticketsSubmitted": 285,
+    "ticketsClosed": 331,
+    "submitterShare": 21.9,
+    "closerShare": 25.4,
+    "monthlyActivity": {
+      "1": {
+        "submitted": 63,
+        "closed": 55
+      },
+      "2": {
+        "submitted": 66,
+        "closed": 74
+      },
+      "3": {
+        "submitted": 34,
+        "closed": 37
+      },
+      "4": {
+        "submitted": 71,
+        "closed": 104
+      },
+      "5": {
+        "submitted": 51,
+        "closed": 61
+      }
+    }
+  },
+  {
+    "id": "tech-004",
+    "name": "Helmi Adji",
+    "role": "NOC Engineer",
+    "ticketsSubmitted": 268,
+    "ticketsClosed": 274,
+    "submitterShare": 20.6,
+    "closerShare": 21,
+    "monthlyActivity": {
+      "1": {
+        "submitted": 52,
+        "closed": 46
+      },
+      "2": {
+        "submitted": 56,
+        "closed": 108
+      },
+      "3": {
+        "submitted": 47,
+        "closed": 28
+      },
+      "4": {
+        "submitted": 60,
+        "closed": 43
+      },
+      "5": {
+        "submitted": 52,
+        "closed": 48
+      }
+    }
+  },
+  {
+    "id": "tech-005",
+    "name": "FETRIKA",
+    "role": "NOC Engineer",
+    "ticketsSubmitted": 3,
+    "ticketsClosed": 2,
+    "submitterShare": 0.2,
+    "closerShare": 0.2,
+    "monthlyActivity": {
+      "1": {
+        "submitted": 1,
+        "closed": 0
+      },
+      "4": {
+        "submitted": 1,
+        "closed": 2
+      },
+      "5": {
+        "submitted": 1,
+        "closed": 0
+      }
+    }
+  }
+]

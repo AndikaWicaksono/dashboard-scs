@@ -1,0 +1,743 @@
+{
+  "generatedAt": "2026-06-19T14:09:04.846Z",
+  "sourceFile": "Complaint ALL Pelanggan Januari - Mei 2026.xlsx",
+  "referenceDate": "2026-06-17",
+  "dataRange": "January 2026 – May 2026",
+  "fileSummary": {
+    "complaints.json": 1302,
+    "complaint-customers.json": 125,
+    "complaint-services.json": 20,
+    "complaint-segments.json": 39,
+    "complaint-technicians.json": 5,
+    "complaint-customer-map.json": 125,
+    "customer-monitoring.json": 162
+  },
+  "complaints": {
+    "totalRecords": 1302,
+    "nullCustomerName": 2,
+    "nullServiceCode": 91,
+    "nullSegmentId": 896,
+    "unknownSegment": 13,
+    "nullDowntime": 43,
+    "hasDowntime": 1259,
+    "nullCids": 81,
+    "linkedToCRM": 584,
+    "faultTypes": {
+      "RFO": 576,
+      "IncidentReport": 255,
+      "NotSet": 19,
+      "Unknown": 452
+    },
+    "actionCategories": {
+      "no_action": 369,
+      "other": 256,
+      "splicing": 363,
+      "reroute": 173,
+      "restart": 7,
+      "fiber_recovery": 89,
+      "monitoring": 32,
+      "patch_jumper": 9,
+      "unknown": 4
+    },
+    "cableOwners": {
+      "PGNCOM": 711,
+      "PARTNER": 208,
+      "Unknown": 383
+    },
+    "serviceCategories": {
+      "DPLC": 671,
+      "Access": 25,
+      "Mixed": 168,
+      "IP Transit": 72,
+      "Unknown": 91,
+      "IPLC": 241,
+      "Exchange": 11,
+      "Wireless": 9,
+      "Value Added": 3,
+      "IEPL": 2,
+      "Other": 8,
+      "Internet": 1
+    },
+    "monthlyDistribution": {
+      "1": 285,
+      "2": 374,
+      "3": 127,
+      "4": 302,
+      "5": 213
+    },
+    "maxDowntime": 71146,
+    "avgDowntime": 813,
+    "totalDowntimeHours": 17070,
+    "downtimeBuckets": {
+      "<1h": 308,
+      "1-4h": 302,
+      "4-8h": 251,
+      "8-24h": 283,
+      "1-3d": 73,
+      ">3d": 42
+    },
+    "top10LongestIncidents": [
+      {
+        "id": "cmpl-00361",
+        "ticketId": 714574,
+        "customerName": "PT. Mitra Bestari Prima Solusi",
+        "downtimeMinutes": 71146,
+        "downtimeHours": 1185.77,
+        "serviceCode": "DPLC03",
+        "faultType": "Unknown",
+        "openDate": "2026-02-08T22:41:06"
+      },
+      {
+        "id": "cmpl-01272",
+        "ticketId": 591428,
+        "customerName": "Pertamina Gas",
+        "downtimeMinutes": 34609,
+        "downtimeHours": 576.82,
+        "serviceCode": null,
+        "faultType": "Unknown",
+        "openDate": "2026-05-25T12:00:48"
+      },
+      {
+        "id": "cmpl-00580",
+        "ticketId": 591710,
+        "customerName": "PT Mega Akses Persada",
+        "downtimeMinutes": 31872,
+        "downtimeHours": 531.2,
+        "serviceCode": "IPLC01",
+        "faultType": "NotSet",
+        "openDate": "2026-02-25T12:33:26"
+      },
+      {
+        "id": "cmpl-00135",
+        "ticketId": 573737,
+        "customerName": "Pertagas IP Phone",
+        "downtimeMinutes": 31466,
+        "downtimeHours": 524.43,
+        "serviceCode": null,
+        "faultType": "Unknown",
+        "openDate": "2026-01-15T14:17:09"
+      },
+      {
+        "id": "cmpl-00156",
+        "ticketId": 534490,
+        "customerName": "PT Cyberindo Aditama",
+        "downtimeMinutes": 20356,
+        "downtimeHours": 339.27,
+        "serviceCode": "DPLC03",
+        "faultType": "Unknown",
+        "openDate": "2026-01-17T11:34:08"
+      },
+      {
+        "id": "cmpl-00490",
+        "ticketId": 929310,
+        "customerName": "PT Lintas Data Multimedia",
+        "downtimeMinutes": 17425,
+        "downtimeHours": 290.42,
+        "serviceCode": "DPLC03",
+        "faultType": "Unknown",
+        "openDate": "2026-02-20T13:26:22"
+      },
+      {
+        "id": "cmpl-00399",
+        "ticketId": 775728,
+        "customerName": "PT. HYDRIL INDONESIA ( TenarisHydril Batam )",
+        "downtimeMinutes": 15347,
+        "downtimeHours": 255.78,
+        "serviceCode": "ACCS03",
+        "faultType": "Unknown",
+        "openDate": "2026-02-12T19:50:19"
+      },
+      {
+        "id": "cmpl-00952",
+        "ticketId": 984149,
+        "customerName": "Pertamina Gas",
+        "downtimeMinutes": 14672,
+        "downtimeHours": 244.53,
+        "serviceCode": null,
+        "faultType": "Unknown",
+        "openDate": "2026-04-21T10:17:04"
+      },
+      {
+        "id": "cmpl-00042",
+        "ticketId": 609764,
+        "customerName": "Pertagas IP Phone",
+        "downtimeMinutes": 14299,
+        "downtimeHours": 238.32,
+        "serviceCode": null,
+        "faultType": "Unknown",
+        "openDate": "2026-01-05T15:09:38"
+      },
+      {
+        "id": "cmpl-00805",
+        "ticketId": 934224,
+        "customerName": "PT. Mitra Bestari Prima Solusi",
+        "downtimeMinutes": 13541,
+        "downtimeHours": 225.68,
+        "serviceCode": "DPLC03",
+        "faultType": "Unknown",
+        "openDate": "2026-04-05T22:23:58"
+      }
+    ]
+  },
+  "customerMatching": {
+    "totalUniqueComplaintCustomers": 125,
+    "matchedToCRM": 41,
+    "unmatchedFromCRM": 84,
+    "matchMethods": {
+      "unmatched": 84,
+      "exact_name": 27,
+      "word_overlap": 6,
+      "substring": 8
+    },
+    "highConfidence": 27,
+    "medConfidence": 8,
+    "lowConfidence": 6,
+    "unmatched": 84,
+    "ticketsLinkedToCRM": 584,
+    "ticketsUnlinkedToCRM": 718
+  },
+  "segmentNormalization": {
+    "totalWithSegmentData": 523,
+    "totalNullSegment": 779,
+    "successfullyNormalized": 393,
+    "unknownSegments": 13,
+    "nullSegmentId": 896,
+    "canonicalSegmentsUsed": 39,
+    "normalizationRate": 75.1
+  },
+  "monitoring": {
+    "totalCustomers": 162,
+    "inCRM": 78,
+    "notInCRM": 84,
+    "statusBreakdown": {
+      "Critical": 0,
+      "Alert": 5,
+      "Watch": 57,
+      "Green": 100
+    },
+    "complaintClassBreakdown": {
+      "High": 9,
+      "Medium": 23,
+      "Low": 130
+    },
+    "downtimeClassBreakdown": {
+      "Critical": 43,
+      "High": 59,
+      "Medium": 18,
+      "Low": 42
+    },
+    "flaggedIPLC": 13,
+    "flaggedIEPL": 1,
+    "flaggedHighComplaint": 9,
+    "flaggedExpiringContract": 3,
+    "flaggedHighDowntime": 102,
+    "topByMonitoringScore": [
+      {
+        "customerName": "PT Mega Akses Persada",
+        "monitoringScore": 60,
+        "monitoringStatus": "Alert",
+        "complaintCount": 86,
+        "downtimeClass": "Critical",
+        "isInCRM": true
+      },
+      {
+        "customerName": "PGAS TELECOMMUNICATION INTERNATIONAL, PTE LTD",
+        "monitoringScore": 56,
+        "monitoringStatus": "Alert",
+        "complaintCount": 53,
+        "downtimeClass": "Critical",
+        "isInCRM": true
+      },
+      {
+        "customerName": "PT Telemedia Dinamika Sarana",
+        "monitoringScore": 55,
+        "monitoringStatus": "Alert",
+        "complaintCount": 138,
+        "downtimeClass": "Critical",
+        "isInCRM": false
+      },
+      {
+        "customerName": "PT Cyberindo Aditama",
+        "monitoringScore": 55,
+        "monitoringStatus": "Alert",
+        "complaintCount": 49,
+        "downtimeClass": "Critical",
+        "isInCRM": true
+      },
+      {
+        "customerName": "PT Dwi Tunggal Putra",
+        "monitoringScore": 55,
+        "monitoringStatus": "Alert",
+        "complaintCount": 36,
+        "downtimeClass": "High",
+        "isInCRM": true
+      },
+      {
+        "customerName": "PT Indonesia Comnet Plus",
+        "monitoringScore": 50,
+        "monitoringStatus": "Watch",
+        "complaintCount": 43,
+        "downtimeClass": "High",
+        "isInCRM": true
+      },
+      {
+        "customerName": "PT. PERTAMINA HULU ENERGI OSES",
+        "monitoringScore": 47,
+        "monitoringStatus": "Watch",
+        "complaintCount": 18,
+        "downtimeClass": "Critical",
+        "isInCRM": true
+      },
+      {
+        "customerName": "Mora Telematika Indonesia",
+        "monitoringScore": 45,
+        "monitoringStatus": "Watch",
+        "complaintCount": 72,
+        "downtimeClass": "High",
+        "isInCRM": true
+      },
+      {
+        "customerName": "PT Aplikanusa Lintasarta",
+        "monitoringScore": 45,
+        "monitoringStatus": "Watch",
+        "complaintCount": 38,
+        "downtimeClass": "High",
+        "isInCRM": false
+      },
+      {
+        "customerName": "PT Supra Prima Tama Nusantara",
+        "monitoringScore": 45,
+        "monitoringStatus": "Watch",
+        "complaintCount": 33,
+        "downtimeClass": "High",
+        "isInCRM": false
+      },
+      {
+        "customerName": "PT Perusahaan Gas Negara Tbk (Persero)",
+        "monitoringScore": 44,
+        "monitoringStatus": "Watch",
+        "complaintCount": 11,
+        "downtimeClass": "Critical",
+        "isInCRM": true
+      },
+      {
+        "customerName": "PT Lintas Data Multimedia",
+        "monitoringScore": 40,
+        "monitoringStatus": "Watch",
+        "complaintCount": 30,
+        "downtimeClass": "Critical",
+        "isInCRM": false
+      },
+      {
+        "customerName": "Eka Mas Republik",
+        "monitoringScore": 40,
+        "monitoringStatus": "Watch",
+        "complaintCount": 28,
+        "downtimeClass": "Critical",
+        "isInCRM": true
+      },
+      {
+        "customerName": "PT. Mitra Bestari Prima Solusi",
+        "monitoringScore": 40,
+        "monitoringStatus": "Watch",
+        "complaintCount": 27,
+        "downtimeClass": "Critical",
+        "isInCRM": false
+      },
+      {
+        "customerName": "PT Kartika Siger Network",
+        "monitoringScore": 40,
+        "monitoringStatus": "Watch",
+        "complaintCount": 16,
+        "downtimeClass": "Critical",
+        "isInCRM": false
+      }
+    ]
+  },
+  "warnings": [
+    "CUSTOMER LINKAGE: 84 complaint customers not found in CRM — consider manual mapping additions",
+    "OUTLIER DOWNTIME: max single downtime is 1186h — verify data quality",
+    "HIGH UNKNOWN FAULT TYPE: 34.7% of tickets have null/unknown RFO classification"
+  ],
+  "topComplaintCustomers": [
+    {
+      "customerName": "PT Telemedia Dinamika Sarana",
+      "isInCRM": false,
+      "totalTickets": 138,
+      "complaintClass": "High",
+      "rfoRate": 53.6,
+      "totalDowntimeMinutes": 103750,
+      "avgDowntimeMinutes": 798
+    },
+    {
+      "customerName": "PT Mega Akses Persada",
+      "isInCRM": true,
+      "totalTickets": 86,
+      "complaintClass": "High",
+      "rfoRate": 81.4,
+      "totalDowntimeMinutes": 59735,
+      "avgDowntimeMinutes": 711
+    },
+    {
+      "customerName": "Mora Telematika Indonesia",
+      "isInCRM": true,
+      "totalTickets": 72,
+      "complaintClass": "High",
+      "rfoRate": 38.9,
+      "totalDowntimeMinutes": 15228,
+      "avgDowntimeMinutes": 218
+    },
+    {
+      "customerName": "PGAS TELECOMMUNICATION INTERNATIONAL, PTE LTD",
+      "isInCRM": true,
+      "totalTickets": 53,
+      "complaintClass": "High",
+      "rfoRate": 52.8,
+      "totalDowntimeMinutes": 39637,
+      "avgDowntimeMinutes": 777
+    },
+    {
+      "customerName": "PT Cyberindo Aditama",
+      "isInCRM": true,
+      "totalTickets": 49,
+      "complaintClass": "High",
+      "rfoRate": 32.7,
+      "totalDowntimeMinutes": 39381,
+      "avgDowntimeMinutes": 856
+    },
+    {
+      "customerName": "PT Indonesia Comnet Plus",
+      "isInCRM": true,
+      "totalTickets": 43,
+      "complaintClass": "High",
+      "rfoRate": 88.4,
+      "totalDowntimeMinutes": 11954,
+      "avgDowntimeMinutes": 278
+    },
+    {
+      "customerName": "PT Aplikanusa Lintasarta",
+      "isInCRM": false,
+      "totalTickets": 38,
+      "complaintClass": "High",
+      "rfoRate": 50,
+      "totalDowntimeMinutes": 17129,
+      "avgDowntimeMinutes": 451
+    },
+    {
+      "customerName": "PT Dwi Tunggal Putra",
+      "isInCRM": true,
+      "totalTickets": 36,
+      "complaintClass": "High",
+      "rfoRate": 36.1,
+      "totalDowntimeMinutes": 7970,
+      "avgDowntimeMinutes": 228
+    },
+    {
+      "customerName": "PT Supra Prima Tama Nusantara",
+      "isInCRM": false,
+      "totalTickets": 33,
+      "complaintClass": "High",
+      "rfoRate": 51.5,
+      "totalDowntimeMinutes": 6520,
+      "avgDowntimeMinutes": 198
+    },
+    {
+      "customerName": "PT Lintas Data Multimedia",
+      "isInCRM": false,
+      "totalTickets": 30,
+      "complaintClass": "Medium",
+      "rfoRate": 33.3,
+      "totalDowntimeMinutes": 24967,
+      "avgDowntimeMinutes": 861
+    },
+    {
+      "customerName": "PT Transportasi Gas Indonesia",
+      "isInCRM": true,
+      "totalTickets": 28,
+      "complaintClass": "Medium",
+      "rfoRate": 71.4,
+      "totalDowntimeMinutes": 17949,
+      "avgDowntimeMinutes": 665
+    },
+    {
+      "customerName": "Eka Mas Republik",
+      "isInCRM": true,
+      "totalTickets": 28,
+      "complaintClass": "Medium",
+      "rfoRate": 39.3,
+      "totalDowntimeMinutes": 16507,
+      "avgDowntimeMinutes": 590
+    },
+    {
+      "customerName": "PT. Mitra Bestari Prima Solusi",
+      "isInCRM": false,
+      "totalTickets": 27,
+      "complaintClass": "Medium",
+      "rfoRate": 18.5,
+      "totalDowntimeMinutes": 130558,
+      "avgDowntimeMinutes": 4835
+    },
+    {
+      "customerName": "PT Speed Network Indonesia",
+      "isInCRM": false,
+      "totalTickets": 22,
+      "complaintClass": "Medium",
+      "rfoRate": 54.5,
+      "totalDowntimeMinutes": 5770,
+      "avgDowntimeMinutes": 262
+    },
+    {
+      "customerName": "Java Digital Nusantara",
+      "isInCRM": false,
+      "totalTickets": 18,
+      "complaintClass": "Medium",
+      "rfoRate": 50,
+      "totalDowntimeMinutes": 1953,
+      "avgDowntimeMinutes": 109
+    },
+    {
+      "customerName": "PT Giga Patra Multimedia",
+      "isInCRM": false,
+      "totalTickets": 18,
+      "complaintClass": "Medium",
+      "rfoRate": 44.4,
+      "totalDowntimeMinutes": 4726,
+      "avgDowntimeMinutes": 278
+    },
+    {
+      "customerName": "PT. PERTAMINA HULU ENERGI OSES",
+      "isInCRM": true,
+      "totalTickets": 18,
+      "complaintClass": "Medium",
+      "rfoRate": 72.2,
+      "totalDowntimeMinutes": 17891,
+      "avgDowntimeMinutes": 994
+    },
+    {
+      "customerName": "Mitra Lintas Multimedia",
+      "isInCRM": false,
+      "totalTickets": 17,
+      "complaintClass": "Medium",
+      "rfoRate": 58.8,
+      "totalDowntimeMinutes": 3838,
+      "avgDowntimeMinutes": 256
+    },
+    {
+      "customerName": "Kemenangan Bersama Nusantara",
+      "isInCRM": false,
+      "totalTickets": 16,
+      "complaintClass": "Medium",
+      "rfoRate": 75,
+      "totalDowntimeMinutes": 8755,
+      "avgDowntimeMinutes": 547
+    },
+    {
+      "customerName": "PT Kartika Siger Network",
+      "isInCRM": false,
+      "totalTickets": 16,
+      "complaintClass": "Medium",
+      "rfoRate": 18.8,
+      "totalDowntimeMinutes": 25917,
+      "avgDowntimeMinutes": 1728
+    }
+  ],
+  "serviceCodeDistribution": [
+    {
+      "code": "DPLC03",
+      "category": "DPLC",
+      "ticketCount": 621,
+      "avgDowntimeMinutes": 834
+    },
+    {
+      "code": "IPLC01",
+      "category": "IPLC",
+      "ticketCount": 213,
+      "avgDowntimeMinutes": 421
+    },
+    {
+      "code": "MIX03",
+      "category": "Mixed",
+      "ticketCount": 144,
+      "avgDowntimeMinutes": 614
+    },
+    {
+      "code": "IPTR01",
+      "category": "IP Transit",
+      "ticketCount": 72,
+      "avgDowntimeMinutes": 878
+    },
+    {
+      "code": "DPLC01",
+      "category": "DPLC",
+      "ticketCount": 46,
+      "avgDowntimeMinutes": 287
+    },
+    {
+      "code": "IPLC03",
+      "category": "IPLC",
+      "ticketCount": 28,
+      "avgDowntimeMinutes": 617
+    },
+    {
+      "code": "ACCS03",
+      "category": "Access",
+      "ticketCount": 24,
+      "avgDowntimeMinutes": 1590
+    },
+    {
+      "code": "MIX01",
+      "category": "Mixed",
+      "ticketCount": 24,
+      "avgDowntimeMinutes": 368
+    },
+    {
+      "code": "EXCH01",
+      "category": "Exchange",
+      "ticketCount": 9,
+      "avgDowntimeMinutes": 501
+    },
+    {
+      "code": "PTPM01",
+      "category": "Other",
+      "ticketCount": 8,
+      "avgDowntimeMinutes": 1638
+    },
+    {
+      "code": "PTLP01",
+      "category": "Wireless",
+      "ticketCount": 5,
+      "avgDowntimeMinutes": 763
+    },
+    {
+      "code": "DPLC02",
+      "category": "DPLC",
+      "ticketCount": 4,
+      "avgDowntimeMinutes": 2816
+    },
+    {
+      "code": "PTPL06",
+      "category": "Wireless",
+      "ticketCount": 3,
+      "avgDowntimeMinutes": 454
+    },
+    {
+      "code": "VASS06",
+      "category": "Value Added",
+      "ticketCount": 2,
+      "avgDowntimeMinutes": 280
+    },
+    {
+      "code": "EPLC02",
+      "category": "IEPL",
+      "ticketCount": 2,
+      "avgDowntimeMinutes": 1680
+    }
+  ],
+  "topSegmentsByTickets": [
+    {
+      "id": "seg-unknown",
+      "name": "Unknown / Other",
+      "region": "Unknown",
+      "ticketCount": 909,
+      "avgDowntimeMinutes": 1060
+    },
+    {
+      "id": "seg-bojonegara-labuhan",
+      "name": "Bojonegara – Labuhan Maringgai",
+      "region": "Sumatera Selatan",
+      "ticketCount": 83,
+      "avgDowntimeMinutes": 166
+    },
+    {
+      "id": "seg-grissik-pagardewa",
+      "name": "Grissik – Pagardewa",
+      "region": "Sumatera Selatan",
+      "ticketCount": 45,
+      "avgDowntimeMinutes": 532
+    },
+    {
+      "id": "seg-ketapang-bojonegara",
+      "name": "Ketapang – Bojonegara",
+      "region": "Banten",
+      "ticketCount": 41,
+      "avgDowntimeMinutes": 65
+    },
+    {
+      "id": "seg-labuhan-bandarlampung",
+      "name": "Labuhan Maringgai – Bandar Lampung",
+      "region": "Lampung",
+      "ticketCount": 38,
+      "avgDowntimeMinutes": 59
+    },
+    {
+      "id": "seg-ketapang-cyber",
+      "name": "Ketapang / Bitung – Cyber / Serpong",
+      "region": "Jakarta",
+      "ticketCount": 24,
+      "avgDowntimeMinutes": 184
+    },
+    {
+      "id": "seg-jakarta-bojonegara",
+      "name": "Jakarta – Bojonegara",
+      "region": "Banten",
+      "ticketCount": 14,
+      "avgDowntimeMinutes": 178
+    },
+    {
+      "id": "seg-jakarta-metro",
+      "name": "Jakarta Metro (IDC / Ancol / CBD)",
+      "region": "Jakarta",
+      "ticketCount": 14,
+      "avgDowntimeMinutes": 304
+    },
+    {
+      "id": "seg-bitung-serpong",
+      "name": "Bitung – Serpong / Cikande",
+      "region": "Tangerang",
+      "ticketCount": 13,
+      "avgDowntimeMinutes": 494
+    },
+    {
+      "id": "seg-bandarlampung-kalianda",
+      "name": "Bandar Lampung – Kalianda",
+      "region": "Lampung",
+      "ticketCount": 13,
+      "avgDowntimeMinutes": 242
+    },
+    {
+      "id": "seg-batam-local",
+      "name": "Batam (Local)",
+      "region": "Batam",
+      "ticketCount": 11,
+      "avgDowntimeMinutes": 170
+    },
+    {
+      "id": "seg-palembang-local",
+      "name": "Palembang (Local)",
+      "region": "Palembang",
+      "ticketCount": 8,
+      "avgDowntimeMinutes": 330
+    },
+    {
+      "id": "seg-lastmile",
+      "name": "Last Mile (Generic)",
+      "region": "Various",
+      "ticketCount": 8,
+      "avgDowntimeMinutes": 259
+    },
+    {
+      "id": "seg-batam-btc-tanjungpinggir",
+      "name": "Batam BTC – Tanjung Pinggir",
+      "region": "Batam",
+      "ticketCount": 7,
+      "avgDowntimeMinutes": 293
+    },
+    {
+      "id": "seg-medan-aceh",
+      "name": "Medan – Aceh",
+      "region": "Sumatera Utara",
+      "ticketCount": 7,
+      "avgDowntimeMinutes": 696
+    }
+  ]
+}

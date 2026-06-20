@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "cmap-001",
+    "complaintCustomerId": "ccust-001",
+    "customerName": "PT Telemedia Dinamika Sarana",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "PTDS.00601",
+      "0220304212256",
+      "0250303180086",
+      "0220323089699",
+      "0220323089700",
+      "0220304180126",
+      "PTDS.00652",
+      "0240111229316",
+      "0220303212213",
+      "0220307190760",
+      "0220307190752",
+      "0240301190557",
+      "025032412600082",
+      "0220311202052",
+      "02203240599979",
+      "PTDS.00881",
+      "0220323099986",
+      "0220308201948",
+      "0220311202068",
+      "0220304212257",
+      "0230101190557",
+      "0220312212504",
+      "0220312170016",
+      "0220303180098",
+      "0220310212459",
+      "PTDS.01074",
+      "0220308180375",
+      "0220310180455",
+      "0220302180042",
+      "02503240399937",
+      "PTDS.00967",
+      "022032410600009",
+      "PTDS.00616",
+      "0220322032597",
+      "PTDS.01000",
+      "0220303212208",
+      "PTDS.20058",
+      "02203072410001",
+      "0220303190642",
+      "0220303180069",
+      "095030525600198",
+      "02203240899969",
+      "022031225600364",
+      "0250323079664",
+      "0220304180147",
+      "0220311190900",
+      "0220312202081",
+      "0220305190693",
+      "PTDS.01022",
+      "PTDS.00941",
+      "0220312229344",
+      "PTDS.00614",
+      "02203231299868",
+      "PTDS.01062",
+      "PTDS.00989",
+      "02403231299876",
+      "022032411600047",
+      "0220323099769",
+      "0220303212190",
+      "0250301201003",
+      "022032512600358",
+      "0220302180051",
+      "0220302190625",
+      "0220303180071",
+      "PTDS.20003",
+      "02503231299804",
+      "022032505600222",
+      "0220301180024",
+      "022032412600069",
+      "0220306190731"
+    ],
+    "totalTickets": 138,
+    "complaintClass": "High"
+  },
+  {
+    "id": "cmap-002",
+    "complaintCustomerId": "ccust-002",
+    "customerName": "PT Mega Akses Persada",
+    "customerId": "cust-0008",
+    "crmCustomerName": "MEGA AKSES PERSADA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "02203072410005",
+      "021011225600418",
+      "021011225600419",
+      "021012512600417",
+      "021011225600420"
+    ],
+    "totalTickets": 86,
+    "complaintClass": "High"
+  },
+  {
+    "id": "cmap-003",
+    "complaintCustomerId": "ccust-003",
+    "customerName": "Mora Telematika Indonesia",
+    "customerId": "cust-0027",
+    "crmCustomerName": "MORA TELEMATIKA INDONESIA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "01203240699990",
+      "0110108212383",
+      "0120307239683",
+      "0120305239611"
+    ],
+    "totalTickets": 72,
+    "complaintClass": "High"
+  },
+  {
+    "id": "cmap-004",
+    "complaintCustomerId": "ccust-004",
+    "customerName": "PGAS TELECOMMUNICATION INTERNATIONAL, PTE LTD",
+    "customerId": "cust-0073",
+    "crmCustomerName": "PGAS INTERNATIONAL",
+    "isInCRM": true,
+    "confidence": 0.47,
+    "matchMethod": "word_overlap",
+    "cidsInComplaints": [
+      "0420303201184",
+      "0420303201185",
+      "04101240299917",
+      "0410102239531",
+      "021011025600303",
+      "01101240710000",
+      "0210107212323",
+      "0210107212324",
+      "0210107212325",
+      "0210107212326",
+      "0410101212111",
+      "041012411600040",
+      "0250308201946",
+      "0420303201182",
+      "0420303201183",
+      "0220307190738",
+      "0420303201181",
+      "0420303201180",
+      "0220303180060",
+      "04101240810000",
+      "0220304190678",
+      "0450311202044"
+    ],
+    "totalTickets": 53,
+    "complaintClass": "High"
+  },
+  {
+    "id": "cmap-005",
+    "complaintCustomerId": "ccust-005",
+    "customerName": "PT Cyberindo Aditama",
+    "customerId": "cust-0009",
+    "crmCustomerName": "CYBERINDO ADITAMA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "022032411600051",
+      "0220101239508",
+      "022032411600053",
+      "022032411600049",
+      "PCBN.00896",
+      "022032411600050",
+      "022030326600467"
+    ],
+    "totalTickets": 49,
+    "complaintClass": "High"
+  },
+  {
+    "id": "cmap-006",
+    "complaintCustomerId": "ccust-006",
+    "customerName": "PT Indonesia Comnet Plus",
+    "customerId": "cust-0022",
+    "crmCustomerName": "INDONESIA COMNET PLUS",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "011012511600348",
+      "011012412600068",
+      "011011025600319"
+    ],
+    "totalTickets": 43,
+    "complaintClass": "High"
+  },
+  {
+    "id": "cmap-007",
+    "complaintCustomerId": "ccust-007",
+    "customerName": "PT Aplikanusa Lintasarta",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "0120103201159",
+      "0120323059579",
+      "011010924599985",
+      "011010824599957",
+      "0120103201174",
+      "0120323059580",
+      "012032411600048",
+      "0120304212240",
+      "011010824599985",
+      "0120323069663"
+    ],
+    "totalTickets": 38,
+    "complaintClass": "High"
+  },
+  {
+    "id": "cmap-008",
+    "complaintCustomerId": "ccust-008",
+    "customerName": "PT Dwi Tunggal Putra",
+    "customerId": "cust-0028",
+    "crmCustomerName": "DWI TUNGGAL PUTRA (DTP)",
+    "isInCRM": true,
+    "confidence": 0.85,
+    "matchMethod": "substring",
+    "cidsInComplaints": [
+      "0210309212407",
+      "022012510600311"
+    ],
+    "totalTickets": 36,
+    "complaintClass": "High"
+  },
+  {
+    "id": "cmap-009",
+    "complaintCustomerId": "ccust-009",
+    "customerName": "PT Supra Prima Tama Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032505600218",
+      "022031125600347",
+      "022031125600346",
+      "022031125600345",
+      "022031125600344",
+      "022031125600343",
+      "022031125600342",
+      "0220310202031",
+      "0220310229311",
+      "0210112190912",
+      "0210123019522",
+      "022032505600219",
+      "0220304190666",
+      "0220302190612"
+    ],
+    "totalTickets": 33,
+    "complaintClass": "High"
+  },
+  {
+    "id": "cmap-010",
+    "complaintCustomerId": "ccust-010",
+    "customerName": "PT Lintas Data Multimedia",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02203240599980"
+    ],
+    "totalTickets": 30,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-011",
+    "complaintCustomerId": "ccust-011",
+    "customerName": "PT Transportasi Gas Indonesia",
+    "customerId": "cust-0053",
+    "crmCustomerName": "TRANSPORTASI GAS INDONESIA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "0460308239726",
+      "0460308239742",
+      "0460308239719",
+      "0460308239721",
+      "0460308239740",
+      "0460308239717",
+      "PTGI.00295",
+      "0460308239731",
+      "PTGI.00282",
+      "PTGI.00252",
+      "0460308239723"
+    ],
+    "totalTickets": 28,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-012",
+    "complaintCustomerId": "ccust-012",
+    "customerName": "Eka Mas Republik",
+    "customerId": "cust-0023",
+    "crmCustomerName": "EKA MAS REPUBLIK",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "0220310229290",
+      "025030725600253",
+      "0220308229262",
+      "02203082499970",
+      "0220322119319",
+      "0220322119318"
+    ],
+    "totalTickets": 28,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-013",
+    "complaintCustomerId": "ccust-013",
+    "customerName": "PT. Mitra Bestari Prima Solusi",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02503082409970",
+      "1.5203250460013815e+29",
+      "152030425600141",
+      "1.5203241060003416e+59",
+      "152032504600140",
+      "024012507600257",
+      "1.5203042560014115e+29",
+      "022032507600237",
+      "1.5203042560014115e+44",
+      "152032410600034"
+    ],
+    "totalTickets": 27,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-014",
+    "complaintCustomerId": "ccust-014",
+    "customerName": "PT Speed Network Indonesia",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032410600011",
+      "022032501600094",
+      "025032505600224",
+      "02203230810000",
+      "022032504600142"
+    ],
+    "totalTickets": 22,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-015",
+    "complaintCustomerId": "ccust-015",
+    "customerName": "Java Digital Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "0220321072322",
+      "02203240199877"
+    ],
+    "totalTickets": 18,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-016",
+    "complaintCustomerId": "ccust-016",
+    "customerName": "PT Giga Patra Multimedia",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "0250123069659",
+      "0220323069657"
+    ],
+    "totalTickets": 18,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-017",
+    "complaintCustomerId": "ccust-017",
+    "customerName": "PT. PERTAMINA HULU ENERGI OSES",
+    "customerId": "cust-0051",
+    "crmCustomerName": "PERTAMINA PERSERO",
+    "isInCRM": true,
+    "confidence": 0.85,
+    "matchMethod": "substring",
+    "cidsInComplaints": [
+      "15120604222619",
+      "15100109212386",
+      "15100622089249",
+      "15100208212379",
+      "15160108212380"
+    ],
+    "totalTickets": 18,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-018",
+    "complaintCustomerId": "ccust-018",
+    "customerName": "Mitra Lintas Multimedia",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "0220321042249",
+      "022032509600279",
+      "0220321042248",
+      "0220306239650",
+      "0220321062296",
+      "02150121092387"
+    ],
+    "totalTickets": 17,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-019",
+    "complaintCustomerId": "ccust-019",
+    "customerName": "Kemenangan Bersama Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022030725600247",
+      "022032510600287",
+      "022032510600290"
+    ],
+    "totalTickets": 16,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-020",
+    "complaintCustomerId": "ccust-020",
+    "customerName": "PT Kartika Siger Network",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "023012509600281"
+    ],
+    "totalTickets": 16,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-021",
+    "complaintCustomerId": "ccust-021",
+    "customerName": "PT . Izzinet Metro Multimedia",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02503240599957"
+    ],
+    "totalTickets": 16,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-022",
+    "complaintCustomerId": "ccust-022",
+    "customerName": "PT. Sekar Solusi Abadi",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022031225600370",
+      "0220323039560",
+      "022031225600372"
+    ],
+    "totalTickets": 16,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-023",
+    "complaintCustomerId": "ccust-023",
+    "customerName": "HEXA TELEMATIKA INDONESIA",
+    "customerId": "cust-0027",
+    "crmCustomerName": "MORA TELEMATIKA INDONESIA",
+    "isInCRM": true,
+    "confidence": 0.47,
+    "matchMethod": "word_overlap",
+    "cidsInComplaints": [
+      "022032505600220",
+      "155032503600117",
+      "022032602600456",
+      "022032508600263"
+    ],
+    "totalTickets": 15,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-024",
+    "complaintCustomerId": "ccust-024",
+    "customerName": "PT Trans Hybrid Communication",
+    "customerId": "cust-0019",
+    "crmCustomerName": "TRANS HYBRID COMMUNICATION",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "012032505600163",
+      "012032505600164"
+    ],
+    "totalTickets": 14,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-025",
+    "complaintCustomerId": "ccust-025",
+    "customerName": "PT Djaya Sampoerna Net (DJASANET)",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02203240810012",
+      "025032601600443",
+      "022032603600484"
+    ],
+    "totalTickets": 14,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-026",
+    "complaintCustomerId": "ccust-026",
+    "customerName": "Mitra Visioner Pratama",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "0210308212378",
+      "22032412600086",
+      "022032412600086",
+      "0270122119336"
+    ],
+    "totalTickets": 13,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-027",
+    "complaintCustomerId": "ccust-027",
+    "customerName": "PT SINAR TECHNOLOGY JAYA",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "152032505600216"
+    ],
+    "totalTickets": 12,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-028",
+    "complaintCustomerId": "ccust-028",
+    "customerName": "PT. TELEKOMUNIKASI INTERNET Indonesia",
+    "customerId": "cust-0029",
+    "crmCustomerName": "TELEKOMUNIKASI INDONESIA",
+    "isInCRM": true,
+    "confidence": 0.47,
+    "matchMethod": "word_overlap",
+    "cidsInComplaints": [
+      "022030824599959",
+      "022032411600037",
+      "02203072410000",
+      "02203240599956",
+      "022032412600072",
+      "022032412600070",
+      "022032410600008"
+    ],
+    "totalTickets": 12,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-029",
+    "complaintCustomerId": "ccust-029",
+    "customerName": "PT Jalur Data Indonesia",
+    "customerId": "cust-0007",
+    "crmCustomerName": "AWAN DATA INDONESIA",
+    "isInCRM": true,
+    "confidence": 0.47,
+    "matchMethod": "word_overlap",
+    "cidsInComplaints": [
+      "025032505600215"
+    ],
+    "totalTickets": 11,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-030",
+    "complaintCustomerId": "ccust-030",
+    "customerName": "PT Perusahaan Gas Negara Tbk (Persero)",
+    "customerId": "cust-0059",
+    "crmCustomerName": "PERUSAHAAN GAS NEGARA - IOGM",
+    "isInCRM": true,
+    "confidence": 0.85,
+    "matchMethod": "substring",
+    "cidsInComplaints": [
+      "PGNG.01256",
+      "096030525600202",
+      "PGNG.00437",
+      "1520312202073",
+      "PGND.00207",
+      "0920312212538",
+      "PGND.00074",
+      "PGND.00071"
+    ],
+    "totalTickets": 11,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-031",
+    "complaintCustomerId": "ccust-031",
+    "customerName": "PT Ganesha Data Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02503240810013",
+      "023011025600289"
+    ],
+    "totalTickets": 11,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-032",
+    "complaintCustomerId": "ccust-032",
+    "customerName": "Ryza Data Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "025032509600274",
+      "023012508600267"
+    ],
+    "totalTickets": 10,
+    "complaintClass": "Medium"
+  },
+  {
+    "id": "cmap-033",
+    "complaintCustomerId": "ccust-033",
+    "customerName": "PT Indonesia trans Network, Lampung",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022012411600046"
+    ],
+    "totalTickets": 9,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-034",
+    "complaintCustomerId": "ccust-034",
+    "customerName": "PT Fiber Akses Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "025032511600349"
+    ],
+    "totalTickets": 9,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-035",
+    "complaintCustomerId": "ccust-035",
+    "customerName": "PT. LINTAS JARINGAN TUNGKAL",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "025032509600278",
+      "025032511600338"
+    ],
+    "totalTickets": 9,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-036",
+    "complaintCustomerId": "ccust-036",
+    "customerName": "PT MULTIMEDIA DATA SENTRA",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "15203032499934",
+      "1.5503240399929153e+27",
+      "15503240399929"
+    ],
+    "totalTickets": 9,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-037",
+    "complaintCustomerId": "ccust-037",
+    "customerName": "PT Sumatra Multimedia Solusi",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022012411600042",
+      "022032601600439"
+    ],
+    "totalTickets": 8,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-038",
+    "complaintCustomerId": "ccust-038",
+    "customerName": "PT Merah Putih Telematika",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "023010625600233"
+    ],
+    "totalTickets": 8,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-039",
+    "complaintCustomerId": "ccust-039",
+    "customerName": "PT. Kreatif Data Prima Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "023010725600252"
+    ],
+    "totalTickets": 8,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-040",
+    "complaintCustomerId": "ccust-040",
+    "customerName": "PT Pertamina Hulu Energi ONWJ",
+    "customerId": "cust-0051",
+    "crmCustomerName": "PERTAMINA PERSERO",
+    "isInCRM": true,
+    "confidence": 0.85,
+    "matchMethod": "substring",
+    "cidsInComplaints": [
+      "15100123059600",
+      "Muara Bekasi (MBK)"
+    ],
+    "totalTickets": 8,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-041",
+    "complaintCustomerId": "ccust-041",
+    "customerName": "PT Gaisar Teknologi Bersama",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032511600329",
+      "022031125600331",
+      "022032511600328"
+    ],
+    "totalTickets": 8,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-042",
+    "complaintCustomerId": "ccust-042",
+    "customerName": "PT Fajar Media Abadi",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032507600244"
+    ],
+    "totalTickets": 8,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-043",
+    "complaintCustomerId": "ccust-043",
+    "customerName": "PT Andalan Dinamika Informatika",
+    "customerId": "cust-0032",
+    "crmCustomerName": "ANDALAN DINAMIKA INFORMATIKA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "0220323019456"
+    ],
+    "totalTickets": 8,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-044",
+    "complaintCustomerId": "ccust-044",
+    "customerName": "ALSAVANET GLOBAL MEDIA",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032601600424"
+    ],
+    "totalTickets": 8,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-045",
+    "complaintCustomerId": "ccust-045",
+    "customerName": "SIBAY GLOBAL NETWORK, PT",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "023012510600300"
+    ],
+    "totalTickets": 7,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-046",
+    "complaintCustomerId": "ccust-046",
+    "customerName": "PT Tenggara Multimedia Gemilang",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "025032510600297",
+      "023012508600270"
+    ],
+    "totalTickets": 7,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-047",
+    "complaintCustomerId": "ccust-047",
+    "customerName": "PT Andal Cipramedia Sarana",
+    "customerId": "cust-0043",
+    "crmCustomerName": "ANDAL CIPTAMEDIA SARANA",
+    "isInCRM": true,
+    "confidence": 0.47,
+    "matchMethod": "word_overlap",
+    "cidsInComplaints": [
+      "022030725600245",
+      "022030725600246"
+    ],
+    "totalTickets": 7,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-048",
+    "complaintCustomerId": "ccust-048",
+    "customerName": "VESAKHA SECEPAT KILAT",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "023012508600259",
+      "022032507600243"
+    ],
+    "totalTickets": 7,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-049",
+    "complaintCustomerId": "ccust-049",
+    "customerName": "PT Digital Komunikasi Lintas Sarana",
+    "customerId": "cust-0013",
+    "crmCustomerName": "DIGITAL KOMUNIKASI LINTAS SARANA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "011032412600075"
+    ],
+    "totalTickets": 7,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-050",
+    "complaintCustomerId": "ccust-050",
+    "customerName": "PT HACI TELEKOMUNIKASI INDONESIA",
+    "customerId": "cust-0029",
+    "crmCustomerName": "TELEKOMUNIKASI INDONESIA",
+    "isInCRM": true,
+    "confidence": 0.85,
+    "matchMethod": "substring",
+    "cidsInComplaints": [
+      "022032602600453",
+      "022032602600454",
+      "022032602600458"
+    ],
+    "totalTickets": 7,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-051",
+    "complaintCustomerId": "ccust-051",
+    "customerName": "PT. BATANGHARI BAIK NET",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "024012508600264"
+    ],
+    "totalTickets": 6,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-052",
+    "complaintCustomerId": "ccust-052",
+    "customerName": "PT. TIGA PUTRA PANDAWA",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "0220323079687",
+      "0220323079686"
+    ],
+    "totalTickets": 6,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-053",
+    "complaintCustomerId": "ccust-053",
+    "customerName": "PT. Atmega Telecomindo Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "025030824599955"
+    ],
+    "totalTickets": 6,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-054",
+    "complaintCustomerId": "ccust-054",
+    "customerName": "PT Rackh Lintas Asia",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02503240399933"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-055",
+    "complaintCustomerId": "ccust-055",
+    "customerName": "PT Indonesian Cloud",
+    "customerId": "cust-0004",
+    "crmCustomerName": "INDONESIAN CLOUD",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "IDCL.01034",
+      "IDCL.00308",
+      "IDCL.00270"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-056",
+    "complaintCustomerId": "ccust-056",
+    "customerName": "PT Jakarta Infrastruktur Propertindo",
+    "customerId": "cust-0017",
+    "crmCustomerName": "JAKARTA INFRASTRUKTUR PROPERTINDO",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "02503072410000"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-057",
+    "complaintCustomerId": "ccust-057",
+    "customerName": "PT Medialink Intercontinental",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "025032508600265"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-058",
+    "complaintCustomerId": "ccust-058",
+    "customerName": "PT. Network Center Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02503240810000"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-059",
+    "complaintCustomerId": "ccust-059",
+    "customerName": "PT ALAM MEDIA DATA",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032509600285"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-060",
+    "complaintCustomerId": "ccust-060",
+    "customerName": "PT VARNION TECHNOLOGY SEMESTA",
+    "customerId": "cust-0033",
+    "crmCustomerName": "VARNION TECHNOLOGY SEMESTA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "0220305239617"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-061",
+    "complaintCustomerId": "ccust-061",
+    "customerName": "PT Digital Network Antanusa",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "​0250306201981"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-062",
+    "complaintCustomerId": "ccust-062",
+    "customerName": "PT. Jalur Net Infotek",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02503240299915"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-063",
+    "complaintCustomerId": "ccust-063",
+    "customerName": "PT. JARINGAN SEJAHTERA SELALU",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02301082410000",
+      "025030625600232"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-064",
+    "complaintCustomerId": "ccust-064",
+    "customerName": "Integra Kreasitama Solusindo",
+    "customerId": "cust-0031",
+    "crmCustomerName": "INTEGRA KREASITAMA SOLUSIINDO",
+    "isInCRM": true,
+    "confidence": 0.47,
+    "matchMethod": "word_overlap",
+    "cidsInComplaints": [
+      "023011224600066"
+    ],
+    "totalTickets": 5,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-065",
+    "complaintCustomerId": "ccust-065",
+    "customerName": "PT Telekomunikasi Indonesia",
+    "customerId": "cust-0029",
+    "crmCustomerName": "TELEKOMUNIKASI INDONESIA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "032030325600122",
+      "036030325600120"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-066",
+    "complaintCustomerId": "ccust-066",
+    "customerName": "Pertagas IP Phone",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-067",
+    "complaintCustomerId": "ccust-067",
+    "customerName": "PT Gelam Net Solusi",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "025032412600077"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-068",
+    "complaintCustomerId": "ccust-068",
+    "customerName": "PT Bali Towerindo Sentra, Tbk",
+    "customerId": "cust-0018",
+    "crmCustomerName": "BALI TOWERINDO SENTRA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "021032503600123",
+      "015010125600098"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-069",
+    "complaintCustomerId": "ccust-069",
+    "customerName": "PT BAHAR MITRA NET",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "15503240699996"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-070",
+    "complaintCustomerId": "ccust-070",
+    "customerName": "PT BAKUNG JAYA NETWORK",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02503240299920"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-071",
+    "complaintCustomerId": "ccust-071",
+    "customerName": "PT Nusantara Regas",
+    "customerId": "cust-0052",
+    "crmCustomerName": "NUSANTARA REGAS",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "0420309180430",
+      "PGNR.01065",
+      "​0420309212417"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-072",
+    "complaintCustomerId": "ccust-072",
+    "customerName": "PT Digital Omni Telekomunikasi",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032507600251",
+      "022032507600240"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-073",
+    "complaintCustomerId": "ccust-073",
+    "customerName": "PT Chandra Asri Petrochemical Tbk",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "CHRI.01035",
+      "1.5603091804181561e+27"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-074",
+    "complaintCustomerId": "ccust-074",
+    "customerName": "Pertamina Gas",
+    "customerId": "cust-0047",
+    "crmCustomerName": "PERTAMINA GAS",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-075",
+    "complaintCustomerId": "ccust-075",
+    "customerName": "PT LOTTE DATA COMMUNICATION INDONESIA",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "04203231299866"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-076",
+    "complaintCustomerId": "ccust-076",
+    "customerName": "PT. INFOTAMA LINTAS GLOBAL",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "0220323029546",
+      "022032410600007"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-077",
+    "complaintCustomerId": "ccust-077",
+    "customerName": "PT Kalimantan Jawa Gas",
+    "customerId": "cust-0058",
+    "crmCustomerName": "KALIMANTAN JAWA GAS",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "PKJG.00875"
+    ],
+    "totalTickets": 4,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-078",
+    "complaintCustomerId": "ccust-078",
+    "customerName": "PT. INHQI MEDIA INFOTEK",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "025032410599999",
+      "023010825600262"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-079",
+    "complaintCustomerId": "ccust-079",
+    "customerName": "PT IFORTE SOLUSI INFOTEK",
+    "customerId": "cust-0034",
+    "crmCustomerName": "IFORTE SOLUSI INFOTEK",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "02203032499940",
+      "0220308239711",
+      "0220308239712"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-080",
+    "complaintCustomerId": "ccust-080",
+    "customerName": "PT INTI BANGUN SEJAHTERA",
+    "customerId": "cust-0036",
+    "crmCustomerName": "INTI BANGUN SEJAHTERA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "03203112399773"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-081",
+    "complaintCustomerId": "ccust-081",
+    "customerName": "PT Media Sarana Data",
+    "customerId": "cust-0012",
+    "crmCustomerName": "MEDIA SARANA DATA (G-MEDIA)",
+    "isInCRM": true,
+    "confidence": 0.85,
+    "matchMethod": "substring",
+    "cidsInComplaints": [
+      "​0250101190595",
+      "0250101190597",
+      "0250101190596"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-082",
+    "complaintCustomerId": "ccust-082",
+    "customerName": "PT. Jaringan Teknologi Sejahtera",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "025032509600272"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-083",
+    "complaintCustomerId": "ccust-083",
+    "customerName": "PT. ACEH DIGITAL FENAM",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02203032499936",
+      "​02503240299921",
+      "022032410599994"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-084",
+    "complaintCustomerId": "ccust-084",
+    "customerName": "PT SAMUDERA KILAT INDONESIA",
+    "customerId": "cust-0005",
+    "crmCustomerName": "SAMUDERA KILAT INDONESIA (ZEUSS)",
+    "isInCRM": true,
+    "confidence": 0.85,
+    "matchMethod": "substring",
+    "cidsInComplaints": [
+      "022031025600311"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-085",
+    "complaintCustomerId": "ccust-085",
+    "customerName": "PT JARINGAN INTERNET NUSANTARA",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032511600327"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-086",
+    "complaintCustomerId": "ccust-086",
+    "customerName": "PT ADI SANGGORO",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02203231199778"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-087",
+    "complaintCustomerId": "ccust-087",
+    "customerName": "PT Hanasta Dakara",
+    "customerId": "cust-0001",
+    "crmCustomerName": "HANASTA DAKARA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "0220304180149"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-088",
+    "complaintCustomerId": "ccust-088",
+    "customerName": "PT TANGARA MITRAKOM",
+    "customerId": "cust-0030",
+    "crmCustomerName": "TANGARA MITRAKOM",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "0280209239984",
+      "0260309239983"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-089",
+    "complaintCustomerId": "ccust-089",
+    "customerName": "PT Jelajah Data Semesta",
+    "customerId": "cust-0015",
+    "crmCustomerName": "JELAJAH DATA SEMESTA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "025010924599963"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-090",
+    "complaintCustomerId": "ccust-090",
+    "customerName": "PT Sky Base Technology Digital",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "023012601600425"
+    ],
+    "totalTickets": 3,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-091",
+    "complaintCustomerId": "ccust-091",
+    "customerName": "PT SOLNET INDONESIA",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "011501231299791",
+      "01103072410000"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-092",
+    "complaintCustomerId": "ccust-092",
+    "customerName": "CV. Total Solusi Teknologi",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "155032501600088"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-093",
+    "complaintCustomerId": "ccust-093",
+    "customerName": "PT MEDIA KERINCI NETWORK",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "155031024600020"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-094",
+    "complaintCustomerId": "ccust-094",
+    "customerName": "PT Trik Media Data",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032506600234",
+      "022032511600324"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-095",
+    "complaintCustomerId": "ccust-095",
+    "customerName": "JADESTONE",
+    "customerId": "cust-0041",
+    "crmCustomerName": "JADESTONE",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "1.5203102460001014e+28"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-096",
+    "complaintCustomerId": "ccust-096",
+    "customerName": "PT Bank Tabungan Pensiun Nasional, Tbk",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "BTPN.00942"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-097",
+    "complaintCustomerId": "ccust-097",
+    "customerName": "PT INDO TUNGKAL NET",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "1550322129380"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-098",
+    "complaintCustomerId": "ccust-098",
+    "customerName": "PT. Seamless Pipe Indonesia Jaya (Tenaris SPIJ)",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "046031125600340"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-099",
+    "complaintCustomerId": "ccust-099",
+    "customerName": "PT ARTA TELETAMA TEKNOLOGI",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032509600277"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-100",
+    "complaintCustomerId": "ccust-100",
+    "customerName": "PT PGN LNG Indonesia",
+    "customerId": "cust-0057",
+    "crmCustomerName": "LNG INDONESIA",
+    "isInCRM": true,
+    "confidence": 0.85,
+    "matchMethod": "substring",
+    "cidsInComplaints": [
+      "PLNG.00395",
+      "0880222072625"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-101",
+    "complaintCustomerId": "ccust-101",
+    "customerName": "JAVA INTERNET SOLUTION",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "023012510600296"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-102",
+    "complaintCustomerId": "ccust-102",
+    "customerName": "PT Indo Internet",
+    "customerId": "cust-0024",
+    "crmCustomerName": "INDO INTERNET",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "INDO.00399",
+      "INDO.00312"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-103",
+    "complaintCustomerId": "ccust-103",
+    "customerName": "PT Visioner Maju Bersama",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02203240720001"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-104",
+    "complaintCustomerId": "ccust-104",
+    "customerName": "Jaringan Keluarga Bersama",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "0220312229346"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-105",
+    "complaintCustomerId": "ccust-105",
+    "customerName": "PT Awan Data Indonesia",
+    "customerId": "cust-0007",
+    "crmCustomerName": "AWAN DATA INDONESIA",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "023011224600063"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-106",
+    "complaintCustomerId": "ccust-106",
+    "customerName": "PT Insan Sarana Telematika",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "Belum Ada CID"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-107",
+    "complaintCustomerId": "ccust-107",
+    "customerName": "PT Cyber Satria Indonesia",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "023012510600288"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-108",
+    "complaintCustomerId": "ccust-108",
+    "customerName": "PT Chakap Infrastruktur Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032503600131",
+      "022030325600133"
+    ],
+    "totalTickets": 2,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-109",
+    "complaintCustomerId": "ccust-109",
+    "customerName": "ARAZ INTI LINE",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02203240299923"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-110",
+    "complaintCustomerId": "ccust-110",
+    "customerName": "PT Exa Telekomunikasi Nusantara",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032601600422"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-111",
+    "complaintCustomerId": "ccust-111",
+    "customerName": "PT GADING BHAKTI UTAMA",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "152032410599993"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-112",
+    "complaintCustomerId": "ccust-112",
+    "customerName": "Rackh Lintas Asia",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-113",
+    "complaintCustomerId": "ccust-113",
+    "customerName": "PT. HYDRIL INDONESIA ( TenarisHydril Batam )",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "156032601600438"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-114",
+    "complaintCustomerId": "ccust-114",
+    "customerName": "PT Telematika Media Solusi",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "025032410600001"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-115",
+    "complaintCustomerId": "ccust-115",
+    "customerName": "PT Pandeglang Akses Semesta",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-116",
+    "complaintCustomerId": "ccust-116",
+    "customerName": "PT MAHAWIRA NUSANTARA GRUP",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032505600153"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-117",
+    "complaintCustomerId": "ccust-117",
+    "customerName": "PT Indosat Tbk,",
+    "customerId": "cust-0025",
+    "crmCustomerName": "INDOSAT (TBK)",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "012031024600030",
+      "016031024600028"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-118",
+    "complaintCustomerId": "ccust-118",
+    "customerName": "Mitra Media Data",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "022032507600256"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-119",
+    "complaintCustomerId": "ccust-119",
+    "customerName": "SANAK CYBER CONNECTIVITY, PT",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "093012509600284"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-120",
+    "complaintCustomerId": "ccust-120",
+    "customerName": "CV. Softnetindo",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-121",
+    "complaintCustomerId": "ccust-121",
+    "customerName": "PT Arthatama Adhiprima Persada (Indocyber)",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "0220301239474"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-122",
+    "complaintCustomerId": "ccust-122",
+    "customerName": "PT Filltech Antar Nusa",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "02503231199777"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-123",
+    "complaintCustomerId": "ccust-123",
+    "customerName": "PT. Chandra Asri Pacific Tbk",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "1560309180418",
+      "046032511600356",
+      "156031224600081",
+      "CHRI.00995"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-124",
+    "complaintCustomerId": "ccust-124",
+    "customerName": "INDOSAT SINGAPORE PTE LTD",
+    "customerId": "cust-0026",
+    "crmCustomerName": "INDOSAT SINGAPORE PTE LTD",
+    "isInCRM": true,
+    "confidence": 1,
+    "matchMethod": "exact_name",
+    "cidsInComplaints": [
+      "0220106212318"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  },
+  {
+    "id": "cmap-125",
+    "complaintCustomerId": "ccust-125",
+    "customerName": "PT Aneka Teguh Jaya",
+    "customerId": null,
+    "crmCustomerName": null,
+    "isInCRM": false,
+    "confidence": 0,
+    "matchMethod": "unmatched",
+    "cidsInComplaints": [
+      "1550321042259"
+    ],
+    "totalTickets": 1,
+    "complaintClass": "Low"
+  }
+]

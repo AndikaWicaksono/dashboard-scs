@@ -55,6 +55,7 @@ export const NAV_ITEMS: NavItem[] = [
     icon: 'ShieldAlert',
     path: '/customer-risk',
     children: [
+      { id: 'customer-monitoring', label: 'Customer Monitoring', icon: 'Monitor', path: '/customer-risk/monitoring', badge: 5 },
       { id: 'retention-intelligence', label: 'Retention Intelligence', icon: 'Shield', path: '/customer-risk/retention', badge: 1 },
       { id: 'health-score', label: 'Health Score', icon: 'HeartPulse', path: '/customer-risk/health-score' },
       { id: 'risk-matrix', label: 'Risk Matrix', icon: 'Grid3X3', path: '/customer-risk/risk-matrix' },

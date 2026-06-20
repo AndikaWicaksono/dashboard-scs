@@ -9,7 +9,7 @@ import {
   Users, TrendingUp, FileText, ShieldAlert, Zap, Target,
   ArrowUpRight, ArrowDownRight, TrendingDown, Trophy,
   AlertTriangle, CheckCircle2, Clock, Lightbulb, Activity,
-  Building2, Award, Info,
+  Building2, Award, Info, AlertCircle,
 } from 'lucide-react'
 import { PageContainer, ChartCard } from '@/components/common'
 import { Badge, Avatar, Progress, Button } from '@/components/ui'
@@ -25,6 +25,7 @@ import {
   monthlySummary,
   productMap,
   industryMap,
+  customerIntelligence,
 } from '@/data'
 import { cn } from '@/utils/formatters'
 import { COLORS, CHART_COLORS } from '@/constants/colors'
@@ -937,6 +938,29 @@ function generateInsights(): Insight[] {
       detail: `Total potential MRC uplift across all ${crossSellTargets.length} targets: ${fmtBil(totalUplift)}/month if converted.`,
       value: fmtBil(totalUplift) + '/mo',
     },
+    (() => {
+      const totalTickets = customerIntelligence.reduce((s, c) => s + c.complaints.count, 0)
+      const totalDowntimeHours = Math.round(customerIntelligence.reduce((s, c) => s + c.complaints.totalDowntimeMinutes, 0) / 60)
+      const highComplaintCount = customerIntelligence.filter(c => c.flags.hasHighComplaint).length
+      return {
+        type: highComplaintCount > 5 ? ('danger' as const) : ('warning' as const),
+        icon: <AlertCircle size={15} />,
+        title: `${totalTickets} complaint tickets and ${totalDowntimeHours}h total downtime Jan–May 2026`,
+        detail: `${highComplaintCount} customer${highComplaintCount !== 1 ? 's' : ''} with high complaint volume. Service quality incidents represent hidden churn risk not visible in legacy health scores.`,
+        value: `${totalTickets} tickets`,
+      }
+    })(),
+    (() => {
+      const avgSQ = Math.round(customerIntelligence.reduce((s, c) => s + c.scores.serviceQualityScore, 0) / Math.max(1, customerIntelligence.length))
+      const belowThreshold = customerIntelligence.filter(c => c.scores.serviceQualityScore < 60).length
+      return {
+        type: avgSQ >= 70 ? ('positive' as const) : avgSQ >= 50 ? ('warning' as const) : ('danger' as const),
+        icon: <Activity size={15} />,
+        title: `Portfolio service quality score: ${avgSQ}/100 — ${belowThreshold} accounts below 60-point threshold`,
+        detail: `Unified score integrates complaint frequency, downtime impact, and resolution performance. Average legacy health score was 87; unified average is 72 (−15 pts after service quality integration).`,
+        value: `${avgSQ}/100`,
+      }
+    })(),
   ].filter(Boolean) as Insight[]
 
   return insights
@@ -1063,6 +1087,46 @@ export function ExecutiveDashboard() {
       changeLabel: 'Potential: ' + fmtBil(crossSellTargets.reduce((s, t) => s + (t.estimatedMRCUplift ?? 0), 0)) + '/mo',
       icon: <Zap size={18} />,
       color: COLORS.accent,
+      sparkData,
+    },
+    {
+      title: 'Total Complaint Tickets',
+      value: String(customerIntelligence.reduce((s, c) => s + c.complaints.count, 0)),
+      subtitle: `${customerIntelligence.filter(c => c.flags.hasHighComplaint).length} customers with high volume`,
+      change: null,
+      changeLabel: 'Jan–May 2026 across all accounts',
+      icon: <AlertTriangle size={18} />,
+      color: '#F97316',
+      sparkData: customerIntelligence.reduce((acc, c) => {
+        c.complaints.monthlyTrend.forEach((v, i) => { acc[i] = (acc[i] ?? 0) + v })
+        return acc
+      }, [] as number[]),
+    },
+    {
+      title: 'Total Downtime',
+      value: `${Math.round(customerIntelligence.reduce((s, c) => s + c.complaints.totalDowntimeMinutes, 0) / 60)}h`,
+      subtitle: `${customerIntelligence.filter(c => c.flags.hasHighDowntime).length} customers with high downtime`,
+      change: null,
+      changeLabel: 'Cumulative network downtime Jan–May 2026',
+      icon: <Activity size={18} />,
+      color: '#EF4444',
+      sparkData: customerIntelligence.reduce((acc, c) => {
+        c.complaints.monthlyTrend.forEach((v, i) => { acc[i] = (acc[i] ?? 0) + v })
+        return acc
+      }, [] as number[]),
+      isNegativeGood: true,
+    },
+    {
+      title: 'Portfolio Service Quality',
+      value: `${Math.round(customerIntelligence.reduce((s, c) => s + c.scores.serviceQualityScore, 0) / Math.max(1, customerIntelligence.length))}/100`,
+      subtitle: `${customerIntelligence.filter(c => c.scores.serviceQualityScore < 60).length} accounts below threshold`,
+      change: null,
+      changeLabel: 'Avg service quality across all 73 accounts',
+      icon: <CheckCircle2 size={18} />,
+      color: (() => {
+        const avg = Math.round(customerIntelligence.reduce((s, c) => s + c.scores.serviceQualityScore, 0) / Math.max(1, customerIntelligence.length))
+        return avg >= 75 ? COLORS.success : avg >= 50 ? COLORS.warning : COLORS.danger
+      })(),
       sparkData,
     },
   ]

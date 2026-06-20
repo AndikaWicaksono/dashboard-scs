@@ -1,0 +1,1084 @@
+[
+  {
+    "id": "seg-unknown",
+    "name": "Unknown / Other",
+    "region": "Unknown",
+    "routeType": "unknown",
+    "ticketCount": 909,
+    "totalDowntimeMinutes": 919291,
+    "avgDowntimeMinutes": 1060,
+    "faultTypeBreakdown": {
+      "Unknown": 447,
+      "RFO": 301,
+      "IncidentReport": 142,
+      "NotSet": 19
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 154,
+      "Unknown": 259,
+      "PGNCOM": 496
+    },
+    "monthlyBreakdown": {
+      "1": 285,
+      "2": 316,
+      "3": 72,
+      "4": 130,
+      "5": 105
+    },
+    "aliasCount": 11,
+    "aliases": [
+      "Bitung - Bojonegara",
+      "Bukit Tambi - Telanai pura",
+      "CYber <> Bitung",
+      "Cikande <> Cyber",
+      "Cyber 1",
+      "Equinix <> POP Lampung Sukadana",
+      "Equinix <> Pop Labuhan Maringgai",
+      "Global Switch - Equinix",
+      "Jakarta <> Bitung",
+      "Kposco <> Bojonegara",
+      "Ruas Langkapura - Pringsewu"
+    ]
+  },
+  {
+    "id": "seg-bojonegara-labuhan",
+    "name": "Bojonegara – Labuhan Maringgai",
+    "region": "Sumatera Selatan",
+    "routeType": "backbone",
+    "ticketCount": 83,
+    "totalDowntimeMinutes": 13592,
+    "avgDowntimeMinutes": 166,
+    "faultTypeBreakdown": {
+      "IncidentReport": 39,
+      "RFO": 42,
+      "Unknown": 2
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 23,
+      "PGNCOM": 59,
+      "PARTNER": 1
+    },
+    "monthlyBreakdown": {
+      "2": 3,
+      "4": 78,
+      "5": 2
+    },
+    "aliasCount": 8,
+    "aliases": [
+      "Bojonegara - Labuhan  Maringgai",
+      "Bojonegara - Labuhan Maringgai",
+      "Bojonegara - Labuhan maringgai",
+      "Bojonegara - labuhan maringgai & Bojonegara - Jakarta",
+      "Bojonegara -- Labuhan Maringgai",
+      "Bojonegara <> Labuan Maringgai",
+      "Bojonegara <> Labuhan Maringgai",
+      "Bojonegara <> Labuhan Maringgai."
+    ]
+  },
+  {
+    "id": "seg-grissik-pagardewa",
+    "name": "Grissik – Pagardewa",
+    "region": "Sumatera Selatan",
+    "routeType": "backbone",
+    "ticketCount": 45,
+    "totalDowntimeMinutes": 23957,
+    "avgDowntimeMinutes": 532,
+    "faultTypeBreakdown": {
+      "IncidentReport": 22,
+      "RFO": 23
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 34,
+      "Unknown": 11
+    },
+    "monthlyBreakdown": {
+      "2": 42,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "aliasCount": 6,
+    "aliases": [
+      "Grissik - Pagardewa",
+      "Grissik <> Pagardewa",
+      "Pagardewa - Palembang",
+      "Pagardewa <> Grissik",
+      "Palembang <> Pagardewa",
+      "Terbangi Besar <> Pagardewa"
+    ]
+  },
+  {
+    "id": "seg-ketapang-bojonegara",
+    "name": "Ketapang – Bojonegara",
+    "region": "Banten",
+    "routeType": "backbone",
+    "ticketCount": 41,
+    "totalDowntimeMinutes": 2658,
+    "avgDowntimeMinutes": 65,
+    "faultTypeBreakdown": {
+      "RFO": 23,
+      "IncidentReport": 18
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 13,
+      "PGNCOM": 26,
+      "PARTNER": 2
+    },
+    "monthlyBreakdown": {
+      "3": 4,
+      "4": 12,
+      "5": 25
+    },
+    "aliasCount": 3,
+    "aliases": [
+      "Ketapang - Bojonegara",
+      "Ketapang <> Bojonegara",
+      "Ketapang<>Bojonegara"
+    ]
+  },
+  {
+    "id": "seg-labuhan-bandarlampung",
+    "name": "Labuhan Maringgai – Bandar Lampung",
+    "region": "Lampung",
+    "routeType": "backbone",
+    "ticketCount": 38,
+    "totalDowntimeMinutes": 2229,
+    "avgDowntimeMinutes": 59,
+    "faultTypeBreakdown": {
+      "RFO": 26,
+      "IncidentReport": 12
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 12,
+      "PGNCOM": 26
+    },
+    "monthlyBreakdown": {
+      "3": 1,
+      "4": 23,
+      "5": 14
+    },
+    "aliasCount": 9,
+    "aliases": [
+      "BLP - LBM",
+      "Bandar Lampung - Labuan Maringgai",
+      "Bandar Lampung - Labuhan Maringgai",
+      "Bandar Lampung <> Labuan Maringgai",
+      "Labuan Maringgai <> Bandar Lampung",
+      "Labuhan Maringgai -  Bandar Lampung",
+      "Labuhan Maringgai - Bandar Lampung",
+      "Labuhan Maringgai <> Bandar Lampung",
+      "Lampung"
+    ]
+  },
+  {
+    "id": "seg-ketapang-cyber",
+    "name": "Ketapang / Bitung – Cyber / Serpong",
+    "region": "Jakarta",
+    "routeType": "metro",
+    "ticketCount": 24,
+    "totalDowntimeMinutes": 4408,
+    "avgDowntimeMinutes": 184,
+    "faultTypeBreakdown": {
+      "RFO": 18,
+      "IncidentReport": 6
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 12,
+      "PGNCOM": 11,
+      "PARTNER": 1
+    },
+    "monthlyBreakdown": {
+      "2": 4,
+      "4": 7,
+      "5": 13
+    },
+    "aliasCount": 7,
+    "aliases": [
+      "Cyber - Ketapang",
+      "Cyber <> Ketapang",
+      "Cyber <> Ketapang Jakarta",
+      "KPPTI <> CYBER",
+      "Ketapang - Cyber",
+      "Ketapang - bitung",
+      "Ketapang <> Bitung"
+    ]
+  },
+  {
+    "id": "seg-jakarta-bojonegara",
+    "name": "Jakarta – Bojonegara",
+    "region": "Banten",
+    "routeType": "backbone",
+    "ticketCount": 14,
+    "totalDowntimeMinutes": 2488,
+    "avgDowntimeMinutes": 178,
+    "faultTypeBreakdown": {
+      "RFO": 10,
+      "IncidentReport": 3,
+      "Unknown": 1
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 7,
+      "Unknown": 7
+    },
+    "monthlyBreakdown": {
+      "2": 2,
+      "3": 6,
+      "4": 6
+    },
+    "aliasCount": 6,
+    "aliases": [
+      "BJN - CKD",
+      "Bojonegara",
+      "Jakarta  <> Bojonegara",
+      "Jakarta - Bojonegara",
+      "Jakarta <> Bojonegara",
+      "Jakarta – Bojonegara"
+    ]
+  },
+  {
+    "id": "seg-jakarta-metro",
+    "name": "Jakarta Metro (IDC / Ancol / CBD)",
+    "region": "Jakarta",
+    "routeType": "metro",
+    "ticketCount": 14,
+    "totalDowntimeMinutes": 4254,
+    "avgDowntimeMinutes": 304,
+    "faultTypeBreakdown": {
+      "RFO": 13,
+      "IncidentReport": 1
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 8,
+      "PGNCOM": 4,
+      "Unknown": 2
+    },
+    "monthlyBreakdown": {
+      "3": 3,
+      "4": 5,
+      "5": 6
+    },
+    "aliasCount": 13,
+    "aliases": [
+      "Ancol - Kalideres",
+      "Ancol - Kalideres and Ancol - Cyber3",
+      "Cyber 3 - Ancol & Ancol - Kalideres",
+      "IDC Duren 3 - Lastmile",
+      "IDC Duren 3 - Mangkuluhur",
+      "Kebon Jeruk - Thamrin",
+      "Merak <> Mangkuluhur",
+      "ORF Muara Karang",
+      "POP APT melati - MCS Surabaya",
+      "POP Pekayon",
+      "Pademangan - Ancol",
+      "Wisma77 <> Barito Pacific",
+      "Wisma77 <> Wisma Barito"
+    ]
+  },
+  {
+    "id": "seg-bitung-serpong",
+    "name": "Bitung – Serpong / Cikande",
+    "region": "Tangerang",
+    "routeType": "metro",
+    "ticketCount": 13,
+    "totalDowntimeMinutes": 6419,
+    "avgDowntimeMinutes": 494,
+    "faultTypeBreakdown": {
+      "RFO": 12,
+      "Unknown": 1
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 4,
+      "Unknown": 9
+    },
+    "monthlyBreakdown": {
+      "3": 5,
+      "4": 6,
+      "5": 2
+    },
+    "aliasCount": 8,
+    "aliases": [
+      "Bitung - Serpong",
+      "Bitung <> Astra Tol",
+      "Bitung <> Cikande",
+      "Bitung <> Cikupa",
+      "Bitung <> Mitsuba",
+      "Bitung <> Serpong",
+      "Cikande - Bitung",
+      "Serpong <> Bitung"
+    ]
+  },
+  {
+    "id": "seg-bandarlampung-kalianda",
+    "name": "Bandar Lampung – Kalianda",
+    "region": "Lampung",
+    "routeType": "lastmile",
+    "ticketCount": 13,
+    "totalDowntimeMinutes": 3140,
+    "avgDowntimeMinutes": 242,
+    "faultTypeBreakdown": {
+      "RFO": 13
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 10,
+      "Unknown": 3
+    },
+    "monthlyBreakdown": {
+      "4": 1,
+      "5": 12
+    },
+    "aliasCount": 5,
+    "aliases": [
+      "Bandar Lampung",
+      "Bandar Lampung - Kalianda",
+      "Bandar Lampung <> Lastmile",
+      "Kalianda <> Labuhan maringgai",
+      "Labuhan Maringgai - Kalianda"
+    ]
+  },
+  {
+    "id": "seg-batam-local",
+    "name": "Batam (Local)",
+    "region": "Batam",
+    "routeType": "metro",
+    "ticketCount": 11,
+    "totalDowntimeMinutes": 1870,
+    "avgDowntimeMinutes": 170,
+    "faultTypeBreakdown": {
+      "RFO": 11
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 5,
+      "Unknown": 1,
+      "PGNCOM": 5
+    },
+    "monthlyBreakdown": {
+      "3": 5,
+      "4": 1,
+      "5": 5
+    },
+    "aliasCount": 6,
+    "aliases": [
+      "Batam",
+      "Nagoya <> Vetco",
+      "Panaran - Kuala Tungkal",
+      "Simpang Kepri Mall",
+      "SungaiLiat HUT - Kuala Tungkal",
+      "muka kuning - Kepri Mall"
+    ]
+  },
+  {
+    "id": "seg-palembang-local",
+    "name": "Palembang (Local)",
+    "region": "Palembang",
+    "routeType": "lastmile",
+    "ticketCount": 8,
+    "totalDowntimeMinutes": 2639,
+    "avgDowntimeMinutes": 330,
+    "faultTypeBreakdown": {
+      "RFO": 8
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 2,
+      "PGNCOM": 5,
+      "Unknown": 1
+    },
+    "monthlyBreakdown": {
+      "4": 8
+    },
+    "aliasCount": 4,
+    "aliases": [
+      "Palembang <> Kayulabu",
+      "Palembang <> Lastmile",
+      "Palembang <> Neucentrix Palembang",
+      "Palembang <> Tugumulyo"
+    ]
+  },
+  {
+    "id": "seg-lastmile",
+    "name": "Last Mile (Generic)",
+    "region": "Various",
+    "routeType": "lastmile",
+    "ticketCount": 8,
+    "totalDowntimeMinutes": 2074,
+    "avgDowntimeMinutes": 259,
+    "faultTypeBreakdown": {
+      "IncidentReport": 3,
+      "RFO": 5
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 2,
+      "PARTNER": 1,
+      "Unknown": 5
+    },
+    "monthlyBreakdown": {
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 4
+    },
+    "aliasCount": 8,
+    "aliases": [
+      "Bitung <> Lastmile",
+      "Cyber<> Lastmile",
+      "Equinix <> Pop sukadana",
+      "Ipuh <> lastmile",
+      "Muara Labuh",
+      "POP Cikande <> lastmile",
+      "POP Sukadana",
+      "Sungai Penuh - Lastmile"
+    ]
+  },
+  {
+    "id": "seg-batam-btc-tanjungpinggir",
+    "name": "Batam BTC – Tanjung Pinggir",
+    "region": "Batam",
+    "routeType": "metro",
+    "ticketCount": 7,
+    "totalDowntimeMinutes": 2049,
+    "avgDowntimeMinutes": 293,
+    "faultTypeBreakdown": {
+      "RFO": 7
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 5,
+      "PGNCOM": 2
+    },
+    "monthlyBreakdown": {
+      "3": 4,
+      "5": 3
+    },
+    "aliasCount": 6,
+    "aliases": [
+      "BTC <> Panaran",
+      "Batam BTC <> Tanjung Pinggir",
+      "Nagoya <> Batam Center",
+      "Neucentrix - Tanjung Pinggir",
+      "Tanjung Pinggir - BTC",
+      "Tanjung Pinggir – Batam Centre"
+    ]
+  },
+  {
+    "id": "seg-medan-aceh",
+    "name": "Medan – Aceh",
+    "region": "Sumatera Utara",
+    "routeType": "backbone",
+    "ticketCount": 7,
+    "totalDowntimeMinutes": 4870,
+    "avgDowntimeMinutes": 696,
+    "faultTypeBreakdown": {
+      "RFO": 7
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 4,
+      "Unknown": 2,
+      "PGNCOM": 1
+    },
+    "monthlyBreakdown": {
+      "3": 2,
+      "4": 5
+    },
+    "aliasCount": 5,
+    "aliases": [
+      "Aceh Langsa <> Medan APJII Uniland",
+      "Medan - Site Luaeng Bata",
+      "Medan <> Aceh Timur",
+      "NEUCENTRIX MEDAN - GAYO LUES ACEH TENGGARA",
+      "NIX Medan <> Dusun Tiga"
+    ]
+  },
+  {
+    "id": "seg-jakarta-singapore",
+    "name": "Jakarta – Singapore",
+    "region": "International",
+    "routeType": "international",
+    "ticketCount": 6,
+    "totalDowntimeMinutes": 546,
+    "avgDowntimeMinutes": 91,
+    "faultTypeBreakdown": {
+      "RFO": 5,
+      "IncidentReport": 1
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 2,
+      "Unknown": 2,
+      "PARTNER": 2
+    },
+    "monthlyBreakdown": {
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 2
+    },
+    "aliasCount": 3,
+    "aliases": [
+      "Cyber APJII JKT <> Equinix SG",
+      "Jakarta <> Singapore",
+      "Jakarta – Singapore"
+    ]
+  },
+  {
+    "id": "seg-riau-local",
+    "name": "Riau (Duri / Dumai / Siak / Perawang)",
+    "region": "Riau",
+    "routeType": "lastmile",
+    "ticketCount": 6,
+    "totalDowntimeMinutes": 2380,
+    "avgDowntimeMinutes": 397,
+    "faultTypeBreakdown": {
+      "RFO": 6
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 1,
+      "PARTNER": 5
+    },
+    "monthlyBreakdown": {
+      "4": 2,
+      "5": 4
+    },
+    "aliasCount": 6,
+    "aliases": [
+      "Duri - Lastmile",
+      "POP Duri - end user",
+      "POP Siak <> Lastmile",
+      "Ruas Duri - Dumai",
+      "Siak",
+      "Site TGI Perawang"
+    ]
+  },
+  {
+    "id": "seg-batam-gsw-btc",
+    "name": "Batam GSW – Batam Center",
+    "region": "Batam",
+    "routeType": "metro",
+    "ticketCount": 5,
+    "totalDowntimeMinutes": 683,
+    "avgDowntimeMinutes": 137,
+    "faultTypeBreakdown": {
+      "RFO": 5
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 5
+    },
+    "monthlyBreakdown": {
+      "3": 4,
+      "4": 1
+    },
+    "aliasCount": 4,
+    "aliases": [
+      "BTC-GSW",
+      "Batam Center -  Global Switch",
+      "GSW - Batam Center",
+      "GSW-BTC."
+    ]
+  },
+  {
+    "id": "seg-batam-jambi",
+    "name": "Batam – Jambi",
+    "region": "Riau / Jambi",
+    "routeType": "backbone",
+    "ticketCount": 4,
+    "totalDowntimeMinutes": 2373,
+    "avgDowntimeMinutes": 593,
+    "faultTypeBreakdown": {
+      "IncidentReport": 3,
+      "RFO": 1
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 4
+    },
+    "monthlyBreakdown": {
+      "3": 3,
+      "5": 1
+    },
+    "aliasCount": 3,
+    "aliases": [
+      "Batam - Jambi",
+      "Batam <> Jambi",
+      "Segment Batam <> Jambi"
+    ]
+  },
+  {
+    "id": "seg-riau-kuantan",
+    "name": "Riau – Kuantan (Malaysia)",
+    "region": "Riau / Malaysia",
+    "routeType": "international",
+    "ticketCount": 4,
+    "totalDowntimeMinutes": 512,
+    "avgDowntimeMinutes": 128,
+    "faultTypeBreakdown": {
+      "RFO": 4
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 4
+    },
+    "monthlyBreakdown": {
+      "2": 1,
+      "3": 2,
+      "5": 1
+    },
+    "aliasCount": 3,
+    "aliases": [
+      "Kuantan - Peranap",
+      "Kuantan tengah <> Lastmile",
+      "Singapore - Kuantan Singingi"
+    ]
+  },
+  {
+    "id": "seg-jambi-local",
+    "name": "Jambi (Local)",
+    "region": "Jambi",
+    "routeType": "lastmile",
+    "ticketCount": 4,
+    "totalDowntimeMinutes": 835,
+    "avgDowntimeMinutes": 209,
+    "faultTypeBreakdown": {
+      "RFO": 4
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 2,
+      "PGNCOM": 1,
+      "PARTNER": 1
+    },
+    "monthlyBreakdown": {
+      "3": 1,
+      "4": 2,
+      "5": 1
+    },
+    "aliasCount": 4,
+    "aliases": [
+      "Innercity Jambi ( FO cut di segmen Pelanggan)",
+      "Jambi - Kerinci",
+      "Jambi <> Batang",
+      "Jambi <> Kerinci Sungai Bendung"
+    ]
+  },
+  {
+    "id": "seg-kotabaru",
+    "name": "Kotabaru – Tempino",
+    "region": "Kalimantan / Jambi",
+    "routeType": "backbone",
+    "ticketCount": 4,
+    "totalDowntimeMinutes": 1976,
+    "avgDowntimeMinutes": 494,
+    "faultTypeBreakdown": {
+      "RFO": 4
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 4
+    },
+    "monthlyBreakdown": {
+      "4": 1,
+      "5": 3
+    },
+    "aliasCount": 4,
+    "aliases": [
+      "Kota Baru - Tempino",
+      "Kotabaru <> User",
+      "Mestong <> POP Kota Baru",
+      "POP Kotabaru <> Lastmile"
+    ]
+  },
+  {
+    "id": "seg-aceh-kutacane",
+    "name": "Aceh – Kutacane / Blangkejeren",
+    "region": "Aceh",
+    "routeType": "backbone",
+    "ticketCount": 4,
+    "totalDowntimeMinutes": 725,
+    "avgDowntimeMinutes": 181,
+    "faultTypeBreakdown": {
+      "RFO": 4
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 2,
+      "PARTNER": 2
+    },
+    "monthlyBreakdown": {
+      "3": 1,
+      "4": 1,
+      "5": 2
+    },
+    "aliasCount": 4,
+    "aliases": [
+      "Blangkejeren - Aceh",
+      "Blangkejeren <> Gumpang",
+      "Kutacane - Gumpang",
+      "Kutacane <> Lastmile"
+    ]
+  },
+  {
+    "id": "seg-bojonegara-cikande",
+    "name": "Bojonegara – Cikande",
+    "region": "Banten",
+    "routeType": "backbone",
+    "ticketCount": 3,
+    "totalDowntimeMinutes": 807,
+    "avgDowntimeMinutes": 269,
+    "faultTypeBreakdown": {
+      "RFO": 3
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 3
+    },
+    "monthlyBreakdown": {
+      "3": 3
+    },
+    "aliasCount": 2,
+    "aliases": [
+      "Bojonegara <> CIkande",
+      "Cikande - Bojonegara"
+    ]
+  },
+  {
+    "id": "seg-bojonegara-anyer",
+    "name": "Bojonegara – Anyer",
+    "region": "Banten",
+    "routeType": "lastmile",
+    "ticketCount": 3,
+    "totalDowntimeMinutes": 1342,
+    "avgDowntimeMinutes": 447,
+    "faultTypeBreakdown": {
+      "RFO": 3
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 3
+    },
+    "monthlyBreakdown": {
+      "2": 1,
+      "4": 2
+    },
+    "aliasCount": 2,
+    "aliases": [
+      "Bojonegara - Anyer",
+      "Bojonegara <> Anyer"
+    ]
+  },
+  {
+    "id": "seg-cilegon-merak",
+    "name": "Cilegon – Merak",
+    "region": "Banten",
+    "routeType": "lastmile",
+    "ticketCount": 3,
+    "totalDowntimeMinutes": 1432,
+    "avgDowntimeMinutes": 477,
+    "faultTypeBreakdown": {
+      "RFO": 3
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 1,
+      "PGNCOM": 2
+    },
+    "monthlyBreakdown": {
+      "3": 1,
+      "5": 2
+    },
+    "aliasCount": 3,
+    "aliases": [
+      "Cilegon",
+      "Cilegon <> Merak",
+      "ODP pulomerak <> lastmile"
+    ]
+  },
+  {
+    "id": "seg-bandung-cibatu",
+    "name": "Bandung – Cibatu",
+    "region": "Jawa Barat",
+    "routeType": "backbone",
+    "ticketCount": 3,
+    "totalDowntimeMinutes": 962,
+    "avgDowntimeMinutes": 321,
+    "faultTypeBreakdown": {
+      "RFO": 2,
+      "IncidentReport": 1
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 2,
+      "PARTNER": 1
+    },
+    "monthlyBreakdown": {
+      "3": 1,
+      "5": 2
+    },
+    "aliasCount": 3,
+    "aliases": [
+      "Bandung",
+      "Bandung - Cibatu",
+      "Pegaden <> Terisi & Bandung <> Cibatu"
+    ]
+  },
+  {
+    "id": "seg-batupayung-pabelokan",
+    "name": "Batupayung – Pabelokan",
+    "region": "Riau",
+    "routeType": "lastmile",
+    "ticketCount": 3,
+    "totalDowntimeMinutes": 2044,
+    "avgDowntimeMinutes": 681,
+    "faultTypeBreakdown": {
+      "RFO": 3
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 2,
+      "Unknown": 1
+    },
+    "monthlyBreakdown": {
+      "4": 2,
+      "5": 1
+    },
+    "aliasCount": 3,
+    "aliases": [
+      "Batupayung fc - Pabelokan",
+      "Cyber <> Batupayung",
+      "Pabelokan <> Batupayung"
+    ]
+  },
+  {
+    "id": "seg-cikande-rangkas",
+    "name": "Cikande – Rangkasbitung",
+    "region": "Banten",
+    "routeType": "backbone",
+    "ticketCount": 2,
+    "totalDowntimeMinutes": 616,
+    "avgDowntimeMinutes": 308,
+    "faultTypeBreakdown": {
+      "RFO": 2
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 1,
+      "PARTNER": 1
+    },
+    "monthlyBreakdown": {
+      "3": 1,
+      "4": 1
+    },
+    "aliasCount": 2,
+    "aliases": [
+      "Cikande <> Rangkas",
+      "Jasinga <> Rangkas dan Cikupa <> Cikande"
+    ]
+  },
+  {
+    "id": "seg-karawang",
+    "name": "Karawang",
+    "region": "Jawa Barat",
+    "routeType": "lastmile",
+    "ticketCount": 2,
+    "totalDowntimeMinutes": 7802,
+    "avgDowntimeMinutes": 3901,
+    "faultTypeBreakdown": {
+      "RFO": 2
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 2
+    },
+    "monthlyBreakdown": {
+      "2": 1,
+      "3": 1
+    },
+    "aliasCount": 1,
+    "aliases": [
+      "Karawang"
+    ]
+  },
+  {
+    "id": "seg-batam-medan",
+    "name": "Batam – Medan",
+    "region": "Sumatera Utara",
+    "routeType": "backbone",
+    "ticketCount": 2,
+    "totalDowntimeMinutes": 775,
+    "avgDowntimeMinutes": 388,
+    "faultTypeBreakdown": {
+      "IncidentReport": 2
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 2
+    },
+    "monthlyBreakdown": {
+      "3": 2
+    },
+    "aliasCount": 2,
+    "aliases": [
+      "Batam - Medan",
+      "Batam <> Medan"
+    ]
+  },
+  {
+    "id": "seg-batam-aceh",
+    "name": "Batam – Aceh",
+    "region": "Sumatera",
+    "routeType": "backbone",
+    "ticketCount": 2,
+    "totalDowntimeMinutes": 1285,
+    "avgDowntimeMinutes": 643,
+    "faultTypeBreakdown": {
+      "RFO": 2
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 2
+    },
+    "monthlyBreakdown": {
+      "3": 1,
+      "4": 1
+    },
+    "aliasCount": 2,
+    "aliases": [
+      "Batam - Aceh",
+      "Kutacane Aceh - Omni DC Batam"
+    ]
+  },
+  {
+    "id": "seg-cyber-serpong",
+    "name": "Cyber – Serpong",
+    "region": "Jakarta",
+    "routeType": "metro",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 254,
+    "avgDowntimeMinutes": 254,
+    "faultTypeBreakdown": {
+      "IncidentReport": 1
+    },
+    "cableOwnerBreakdown": {
+      "PGNCOM": 1
+    },
+    "monthlyBreakdown": {
+      "2": 1
+    },
+    "aliasCount": 1,
+    "aliases": [
+      "Cyber <> Serpong"
+    ]
+  },
+  {
+    "id": "seg-jakarta-palembang",
+    "name": "Jakarta – Palembang",
+    "region": "Sumatera Selatan",
+    "routeType": "backbone",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 427,
+    "avgDowntimeMinutes": 427,
+    "faultTypeBreakdown": {
+      "Unknown": 1
+    },
+    "cableOwnerBreakdown": {
+      "Unknown": 1
+    },
+    "monthlyBreakdown": {
+      "4": 1
+    },
+    "aliasCount": 1,
+    "aliases": [
+      "Jakarta <> Palembang"
+    ]
+  },
+  {
+    "id": "seg-jasinga-rangkas",
+    "name": "Jasinga – Rangkasbitung",
+    "region": "Banten",
+    "routeType": "backbone",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 251,
+    "avgDowntimeMinutes": 251,
+    "faultTypeBreakdown": {
+      "RFO": 1
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 1
+    },
+    "monthlyBreakdown": {
+      "5": 1
+    },
+    "aliasCount": 1,
+    "aliases": [
+      "Jasinga <> Rangkas"
+    ]
+  },
+  {
+    "id": "seg-surabaya",
+    "name": "Surabaya (Local)",
+    "region": "Jawa Timur",
+    "routeType": "lastmile",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 12,
+    "avgDowntimeMinutes": 12,
+    "faultTypeBreakdown": {
+      "RFO": 1
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 1
+    },
+    "monthlyBreakdown": {
+      "4": 1
+    },
+    "aliasCount": 1,
+    "aliases": [
+      "Surabaya"
+    ]
+  },
+  {
+    "id": "seg-medan-singapore",
+    "name": "Medan – Singapore",
+    "region": "International",
+    "routeType": "international",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 49,
+    "avgDowntimeMinutes": 49,
+    "faultTypeBreakdown": {
+      "IncidentReport": 1
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 1
+    },
+    "monthlyBreakdown": {
+      "4": 1
+    },
+    "aliasCount": 1,
+    "aliases": [
+      "Medan <> Singapore"
+    ]
+  },
+  {
+    "id": "seg-medan-equinix",
+    "name": "Medan – Equinix",
+    "region": "Sumatera Utara",
+    "routeType": "international",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 70,
+    "avgDowntimeMinutes": 70,
+    "faultTypeBreakdown": {
+      "RFO": 1
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 1
+    },
+    "monthlyBreakdown": {
+      "5": 1
+    },
+    "aliasCount": 1,
+    "aliases": [
+      "Medan - Equinix"
+    ]
+  },
+  {
+    "id": "seg-pakis-mentigi",
+    "name": "Pakis – Mentigi",
+    "region": "Bangka / Kalimantan",
+    "routeType": "backbone",
+    "ticketCount": 1,
+    "totalDowntimeMinutes": 80,
+    "avgDowntimeMinutes": 80,
+    "faultTypeBreakdown": {
+      "RFO": 1
+    },
+    "cableOwnerBreakdown": {
+      "PARTNER": 1
+    },
+    "monthlyBreakdown": {
+      "2": 1
+    },
+    "aliasCount": 1,
+    "aliases": [
+      "Pakis <> Mentigi"
+    ]
+  }
+]
